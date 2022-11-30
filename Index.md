@@ -1,4 +1,10 @@
-#Index
+- Types of sensors with devices is able to connect
+  - Temperature sensors
+  - Humidity sensors
+  - Pressure sensors
+  - CO2 sensors
+  - ...
+
 - Upload for the first time firmware code
 
 - Setup Hardware for LIVE monitoring
