@@ -1,16 +1,19 @@
 - Smart Device Hardware Specifications
   - Mode of operation (power requirements)
 
+<br>
 
 - Data Measurements Accuracy
   - 12Bit Smart DAQ
   - 24Bit Smart DAQ
   - oversampling and digitization sampling optimizations
 
+<br>
 
 - Data Integrity and Data Authenticity 
   - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
+<br>
 
 - Onboard sensors
   - Temperature & Humidity
@@ -19,6 +22,8 @@
     - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
+
+<br>
 
 - Types of external sensors this devices is able to connect
   - Temperature & Humidity
@@ -34,11 +39,13 @@
   - Luminosity
     - [TEMT6000](https://s.click.aliexpress.com/e/_DE8K0kT) [[Datasheet with sensor specs](https://www.vishay.com/docs/81579/temt6000.pdf)]
 
+<br>
 
 - Firmware Code
   - upload for the first time
   - Custom firmware code
 
+<br>
 
 - Setup Hardware for LIVE monitoring
   - Setup Electrical Resistance Measurements
@@ -46,6 +53,7 @@
   - Other ADC Measurements Setup
   - I2C Setup for external sensor DAQ
 
+<br>
 
 - Setup and configure software
   - GBRL $ commands
@@ -55,22 +63,26 @@
     - CSV file format
     - SQLite database 
 
+<br>
 
 - Connect Multiple DAQ devices for the same experimental setup / project 
   - Experimental Data Redundancy
   - Experimental Data sharing across nearby connected devices on the same experimental setup / project
 
+<br>
 
 - Connect DAQ devices with other Experimental setups / other projects
   - Configure Data sharing
   - Manage connections to other nearby devices in the laboratory  
 
+<br>
 
 - Setup LIVE data upload to a Datavserse repository
   - API Token
   - Repository ID
   - Admin authorisations
 
+<br>
 
 - Access remotely LIVE experimental data
   - MS Excel Power Query
