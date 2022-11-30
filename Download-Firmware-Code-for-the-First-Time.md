@@ -10,6 +10,8 @@ if the reader opts for any of the ones above (or other), make sure the programme
 
 <br>
 
+## See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub. 
+
 [![Firmware download using a USB to UART TTL Burner](https://res.cloudinary.com/marcomontalbano/image/upload/v1653811888/video_to_markdown/images/youtube--EkAStzBm8CE-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=EkAStzBm8CE "First Firmware download of AeonLabs's USB to UART TTL Burner")
 
 ## Q&A WhatsApp Group
