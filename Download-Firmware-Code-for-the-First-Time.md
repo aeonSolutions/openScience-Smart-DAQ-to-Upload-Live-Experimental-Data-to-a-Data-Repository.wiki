@@ -13,6 +13,8 @@ if the reader opts for any of the ones above (or other), make sure the programme
 ## How to connect
 This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB.
 
+<br>
+
 ## Firmware Programmer Serial Drivers
 In order for the firmware programmer to be detected on Windows is required installation of the corresponding chip IC driver. For chip ICs based on the CH340x has been tested on:
 
@@ -35,6 +37,17 @@ These operating systems have the CDC drivers pre-installed, which means you shou
 - [Linux (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_LINUX.ZIP) : Driver v1.5 (2018-03-18)
 
 The CH340 is made by WCH. You can find the latest version of their drivers in their [English translated website](http://www.wch-ic.com/downloads/CH341SER_ZIP.html).
+
+<br>
+ 
+## Compatible Software Studio
+The firmware code available can be opened on the following software studios
+
+- Arduino Studio
+- Visual Code
+- Platform IO
+ 
+There are a plethora of tutorials on Google on how to do firmware download for each of the studios above. 
 
 <br>
  
