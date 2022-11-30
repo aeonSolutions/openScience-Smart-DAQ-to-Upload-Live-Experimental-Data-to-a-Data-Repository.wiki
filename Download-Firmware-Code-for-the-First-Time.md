@@ -7,7 +7,9 @@ Features voltage selection : 3.0V 250mA/500mA or 5.0V 500mA and automatic reset 
 if the reader opts for any of the ones above (or other), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. The Smart DAQ requires the connector below:
  
 - [Programmer Testing Clip](https://s.click.aliexpress.com/e/_DkctWzV)
- 
+
+<br>
+
 [![Firmware download using a USB to UART TTL Burner](https://res.cloudinary.com/marcomontalbano/image/upload/v1653811888/video_to_markdown/images/youtube--EkAStzBm8CE-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=EkAStzBm8CE "First Firmware download of AeonLabs's USB to UART TTL Burner")
 
 ## Q&A WhatsApp Group
