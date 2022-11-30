@@ -1,0 +1,11 @@
+#Index
+- Upload for the first time firmware code
+- Setup Hardware for LIVE monitoring
+  - Setup Electrical Resistance Measurements
+  - Setup Voltage Difference Measurements
+  - Other Setup ADC setup
+  - I2C Setup for external sensor DAQ
+- Setup and configure software
+  - GBRL $ commands
+  - WIFI Setup
+  - Bluetooth & BLE Setup 
