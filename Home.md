@@ -25,3 +25,9 @@
   - Experimental Data Redundancy
 
 - Setup LIVE data upload to a Datavserse repository
+
+- Access remotely LIVE experimental data
+  - MS Excel Power Query
+  - Jupiter Notebooks
+  - Python Code
+  
