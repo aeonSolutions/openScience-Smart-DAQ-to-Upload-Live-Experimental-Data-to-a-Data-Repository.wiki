@@ -1,13 +1,16 @@
 - Smart Device Hardware Specifications
   - Mode of operation (power requirements)
 
+
 - Data Measurements Accuracy
   - 12Bit Smart DAQ
   - 24Bit Smart DAQ
   - oversampling and digitization sampling optimizations
 
+
 - Data Integrity and Data Authenticity 
   - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
+
 
 - Onboard sensors
   - Temperature & Humidity
@@ -31,15 +34,18 @@
   - Luminosity
     - [TEMT6000](https://s.click.aliexpress.com/e/_DE8K0kT) [[Datasheet with sensor specs](https://www.vishay.com/docs/81579/temt6000.pdf)]
 
+
 - Firmware Code
   - upload for the first time
   - Custom firmware code
+
 
 - Setup Hardware for LIVE monitoring
   - Setup Electrical Resistance Measurements
   - Setup Voltage Difference Measurements
   - Other ADC Measurements Setup
   - I2C Setup for external sensor DAQ
+
 
 - Setup and configure software
   - GBRL $ commands
@@ -49,18 +55,22 @@
     - CSV file format
     - SQLite database 
 
+
 - Connect Multiple DAQ devices for the same experimental setup / project 
   - Experimental Data Redundancy
   - Experimental Data sharing across nearby connected devices on the same experimental setup / project
+
 
 - Connect DAQ devices with other Experimental setups / other projects
   - Configure Data sharing
   - Manage connections to other nearby devices in the laboratory  
 
+
 - Setup LIVE data upload to a Datavserse repository
   - API Token
   - Repository ID
   - Admin authorisations
+
 
 - Access remotely LIVE experimental data
   - MS Excel Power Query
