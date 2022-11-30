@@ -31,6 +31,7 @@
     - ...
   - Temperature
     - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
+    - [MCP9808](https://s.click.aliexpress.com/e/_Dk9YRgf) [[Datasheet with sensor specs](https://ww1.microchip.com/downloads/en/DeviceDoc/25095A.pdf)]
     - ...
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
