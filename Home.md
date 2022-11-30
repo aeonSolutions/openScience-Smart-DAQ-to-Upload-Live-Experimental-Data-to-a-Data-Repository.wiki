@@ -1,5 +1,5 @@
 - Data Integrity and Data Authenticity 
-  - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique communication between devices
+  - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
 - Onboard sensors
   - Temperature
