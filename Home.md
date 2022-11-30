@@ -52,6 +52,7 @@
 - Firmware Code
   - [Download for the first time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
   - Custom firmware code
+  - Over the Air (OTA) firmware update
 
 <br>
 
