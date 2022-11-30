@@ -13,6 +13,28 @@ if the reader opts for any of the ones above (or other), make sure the programme
 ## How to connect
 This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB.
 
+## Firmware Programmer Serial Drivers
+In order for the firmware programmer to be detected on Windows is required installation of the corresponding chip IC driver. For chip ICs based on the CH340x has been tested on:
+
+- Windows 7/10
+- Mac OSX
+  - v10.10.5 (Yosemite)
+  - v10.11.6 (El Capitan)
+  - v10.13.0 (High Sierra)
+  - v10.14.5 (Mojave)
+- Linux
+- Raspbian Stretch (11-13-2018 release) for the Raspberry Pi
+- Raspbian Buster (2019-07-10 release) for the Raspberry Pi
+- Ubuntu v18.04.2, 64-bit
+
+These operating systems have the CDC drivers pre-installed, which means you shouldn't need to install any extra software. 
+
+- [Windows (EXE)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER.EXE) -- Driver executable
+- [Windows (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/5/9/7/Windows-CH340-Driver.zip) : Driver v3.4 (2016-09-27)
+- [Mac (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_MAC.ZIP) : Driver v1.5 (2018-07-04)
+- [Linux (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_LINUX.ZIP) : Driver v1.5 (2018-03-18)
+
+The CH340 is made by WCH. You can find the latest version of their drivers in their [English translated website](http://www.wch-ic.com/downloads/CH341SER_ZIP.html).
  
 ## See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub. 
 
