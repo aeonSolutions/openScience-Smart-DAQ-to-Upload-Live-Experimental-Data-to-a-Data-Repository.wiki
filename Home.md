@@ -1,4 +1,4 @@
-- Smart Devices Hardware specifications
+- Smart Device Hardware Specifications
   - Mode of operation (power requirements)
 
 - Data Measurements Accuracy
