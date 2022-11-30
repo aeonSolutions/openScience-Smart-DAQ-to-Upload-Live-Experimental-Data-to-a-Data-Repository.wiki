@@ -2,8 +2,7 @@ To do firmware download is required a USB to UART TTL device. There's a purposel
 Features voltage selection : 3.0V 250mA/500mA or 5.0V 500mA and automatic reset and automatic boot. It can fit an enclosure with dimensions of 35x35x4 mm. Other devices are available and are compatible with the Smart DAQ.
 
 - [CP2102 Programmer ](https://s.click.aliexpress.com/e/_Dname6B)
-- [FTDI Programmer]()
-- [CH340x Programmer]()
+- [CH340x Programmer](https://s.click.aliexpress.com/e/_DCwUzgB)
 
 if the reader opts for any of the ones above (or other), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. The Smart DAQ requires the connector below:
  
