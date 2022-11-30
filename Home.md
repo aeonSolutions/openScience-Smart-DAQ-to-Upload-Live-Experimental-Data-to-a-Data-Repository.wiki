@@ -14,7 +14,9 @@
   - CO2 sensors
   - ...
 
-- Upload for the first time firmware code
+- Firmware Code
+  - upload for the first time
+  - Custom firmware code
 
 - Setup Hardware for LIVE monitoring
   - Setup Electrical Resistance Measurements
