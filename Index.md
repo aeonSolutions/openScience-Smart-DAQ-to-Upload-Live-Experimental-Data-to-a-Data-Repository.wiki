@@ -4,7 +4,7 @@
 - Setup Hardware for LIVE monitoring
   - Setup Electrical Resistance Measurements
   - Setup Voltage Difference Measurements
-  - Other Setup ADC setup
+  - Other ADC Measurements Setup
   - I2C Setup for external sensor DAQ
 
 - Setup and configure software
