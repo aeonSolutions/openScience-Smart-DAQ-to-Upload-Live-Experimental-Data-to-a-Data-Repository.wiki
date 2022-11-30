@@ -10,14 +10,18 @@
   - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
 - Onboard sensors
-  - Temperature
-  - Humidity
+- Temperature & Humidity
+  - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
+- Temperature
+  - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
   - Accelerometer
   - Gyroscope
 
 - Types of external sensors this devices is able to connect
-  - Temperature sensors
-  - Humidity sensors
+  - Temperature & Humidity
+    - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
+  - Temperature
+    - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
   - Pressure sensors
   - CO2 sensors
   - ...
