@@ -37,10 +37,13 @@
   - Experimental Data sharing across nearby connected devices on the same experimental setup / project
 
 - Connect DAQ devices with other Experimental setups / other projects
- - Configure Data sharing
- - Manage connections to other nearby devices in the laboratory  
+  - Configure Data sharing
+  - Manage connections to other nearby devices in the laboratory  
 
 - Setup LIVE data upload to a Datavserse repository
+  - API Token
+  - Repository ID
+  - Admin authorisations
 
 - Access remotely LIVE experimental data
   - MS Excel Power Query
