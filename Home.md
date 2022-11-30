@@ -43,6 +43,7 @@
     - ...
   - Luminosity
     - [TEMT6000](https://s.click.aliexpress.com/e/_DE8K0kT) [[Datasheet with sensor specs](https://www.vishay.com/docs/81579/temt6000.pdf)]
+    - [BH1750](https://s.click.aliexpress.com/e/_Dmre6EB) [[Dataseet with sensor specs](https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf)]
     - ...
 
 <br>
