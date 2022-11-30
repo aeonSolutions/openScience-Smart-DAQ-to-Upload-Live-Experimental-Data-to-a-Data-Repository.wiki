@@ -1,3 +1,11 @@
+- Smart Devices Hardware specifications
+  - Mode of operation (power requirements)
+
+- Data Measurements Accuracy
+  - 12Bit Smart DAQ
+  - 24Bit Smart DAQ
+  - oversampling and digitization sampling optimizations
+
 - Data Integrity and Data Authenticity 
   - The ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
