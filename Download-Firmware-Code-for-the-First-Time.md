@@ -35,10 +35,14 @@ These operating systems have the CDC drivers pre-installed, which means you shou
 - [Linux (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_LINUX.ZIP) : Driver v1.5 (2018-03-18)
 
 The CH340 is made by WCH. You can find the latest version of their drivers in their [English translated website](http://www.wch-ic.com/downloads/CH341SER_ZIP.html).
+
+<br>
  
 ## See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub. 
 
 [![Firmware download using a USB to UART TTL Burner](https://res.cloudinary.com/marcomontalbano/image/upload/v1653811888/video_to_markdown/images/youtube--EkAStzBm8CE-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=EkAStzBm8CE "First Firmware download of AeonLabs's USB to UART TTL Burner")
+
+<br>
 
 ## Q&A WhatsApp Group
 If you have any Questions or simply  like this kind of projects and want to stay updated with the latest research ideas and prototypes during the day and week, join the WhatsApp Group
