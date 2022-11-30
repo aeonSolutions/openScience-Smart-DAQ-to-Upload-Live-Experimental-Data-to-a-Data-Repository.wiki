@@ -33,7 +33,7 @@
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
   - Pressure sensors
-  
+    - [BMP180](https://s.click.aliexpress.com/e/_DB99uX1) [[Datasheet with sensor specs](https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf)]
   - CO2 sensors
     - [BME280](https://s.click.aliexpress.com/e/_DEmaShd) [[Datasheet with sensor specs](https://www.bosch-sensortec.com/media/boschsensortec/downloads/product_flyer/bst-bme280-fl000.pdf)]
   - Luminosity
