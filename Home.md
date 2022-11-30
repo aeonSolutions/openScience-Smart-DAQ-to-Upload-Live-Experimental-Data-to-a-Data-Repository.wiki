@@ -7,7 +7,7 @@
   - Accelerometer
   - Gyroscope
 
-- Types of external sensors with devices is able to connect
+- Types of external sensors this devices is able to connect
   - Temperature sensors
   - Humidity sensors
   - Pressure sensors
