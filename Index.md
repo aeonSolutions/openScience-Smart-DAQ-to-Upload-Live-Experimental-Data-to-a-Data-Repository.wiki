@@ -16,7 +16,10 @@
 - Setup and configure software
   - GBRL $ commands
   - WIFI Setup
-  - Bluetooth & BLE Setup 
+  - Bluetooth & BLE Setup
+  - Configure the type of dataset file
+    - CSV file format
+    - SQLite database 
 
 - Connect Multiple DAQ devices for the same experimental setup / project 
   - Experimental Data Redundancy
