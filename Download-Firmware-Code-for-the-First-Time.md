@@ -64,5 +64,5 @@ If you have any Questions or simply  like this kind of projects and want to stay
 There are useful answers on stack Exchange about this topic I recommend reading. One is [ESP-WROOM-32 layout USB-UART](https://electronics.stackexchange.com/questions/429812/esp-wroom-32-layout-usb-uart/601827#601827) and [ESP32 with FTDI programmer](https://electronics.stackexchange.com/questions/448187/esp32-with-ftdi-programmer/601761#601761)
 
 ## Fully assembled PCB
-### alternatively, and if you do not want to build a PCB by yourself, you can buy here:
+alternatively, and if you do not want to build a PCB by yourself, you can buy here:
 [![](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/tindie_sell.png)](https://www.tindie.com/stores/aeonlabs/)
