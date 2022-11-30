@@ -25,8 +25,11 @@
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
   - Pressure sensors
+  
   - CO2 sensors
-  - ...
+    - [BME280](https://s.click.aliexpress.com/e/_DEmaShd) [[Datasheet with sensor specs](https://www.bosch-sensortec.com/media/boschsensortec/downloads/product_flyer/bst-bme280-fl000.pdf)]
+  - Luminosity
+    - [TEMT6000](https://s.click.aliexpress.com/e/_DE8K0kT) [[Datasheet with sensor specs](https://www.vishay.com/docs/81579/temt6000.pdf)]
 
 - Firmware Code
   - upload for the first time
