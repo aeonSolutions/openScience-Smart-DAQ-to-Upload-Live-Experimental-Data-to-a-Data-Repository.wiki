@@ -14,9 +14,13 @@ if the reader opts for any of the ones above (or other), make sure the programme
 This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB where is available a 8 PIN. $ on the top and 4 on the bottom of the PCB. Silkscreen marking indicates the 3V3 Pin. See clamp pinout below.  
 
 ### ICSP UART Clamp pinout
+
 TX  RX  GND  5V0  TOP
+
  4   3    2    1
+
 RST DTR  -   3V3  Bottom
+
  5   6    7    8
 
 <br>
