@@ -1,4 +1,4 @@
-The smart DAQ has an onboard high security data authentication chip. The  IC ATSHA204A uses SHA-256 encryption to do experimental data authentication and validation. This is necessary so any sensor data measurements made with this smart DAQ can be traced back to its origins ( Unique 72-bit Serial Number) on the laboratory where experimental testing was made.  Some features of the ATSHA204A  chip:
+The smart DAQ has an onboard high security data authentication chip. The  IC ATSHA204A uses SHA-256 encryption to do experimental data authentication and validation. This is necessary so any sensor data measurements made with this smart DAQ can be traced back to its origins on the laboratory where experimental testing was made, combined with a Unique 72-bit Serial Number.  Some features of the ATSHA204A  chip:
 
 - Crypto Element with Protected Hardware-Based Key Storage
 - Secure Symmetric Authentication Device Host and Client Operations
