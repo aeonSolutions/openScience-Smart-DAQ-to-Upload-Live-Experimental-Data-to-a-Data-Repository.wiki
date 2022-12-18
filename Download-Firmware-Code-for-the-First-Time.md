@@ -15,13 +15,13 @@ This firmware programmer connects via USB-A to any USB port available on a compu
 
 ### ICSP UART Clamp pinout
 
-TX  RX  GND  5V0  TOP
+TX &emsp; RX &emsp; GND &emsp; 5V0 &emsp; TOP
 
- 4   3    2    1
+ 4  &emsp; 3  &emsp;  2  &emsp;  1
 
-RST DTR  -   3V3  Bottom
+RST &emsp; DTR &emsp;  5V0 &emsp; 3V3 &emsp; Bottom
 
- 5   6    7    8
+ 5 &emsp;  6  &emsp;  7  &emsp;  8
 
 <br>
 
