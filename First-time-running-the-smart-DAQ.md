@@ -2,7 +2,7 @@ When running for the first time running the smart DAQ is need to do initial conf
 - via a Bluetooth BLE connection 
 - via the onboard mciro-usb port
 
-## connect via a Bluetooth BLE connection
+## Connect via a Bluetooth BLE connection
 To connect via Bluetooth BLE simple browse the smart DAQ device on any Bluetooth BLE enabled computer, laptop, smartphone or tablet.  You will need a serial UART to Bluetooth BLE software / app to send GBRL configuration commands. (more soon)
 
 ## Connect via the onboard micro-usb port 
