@@ -37,14 +37,6 @@
 
 <br>
 
-- Setup Hardware for LIVE monitoring
-  - Setup Electrical Resistance Measurements
-  - Setup Voltage Difference Measurements
-  - Other ADC Measurements Setup
-  - I2C Setup for external sensor DAQ
-
-<br>
-
 - Setup and configure the firmware
   - [First time running the smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - GBRL $ commands
@@ -53,6 +45,21 @@
   - Configure the type of dataset file
     - CSV file format
     - SQLite database 
+
+<br>
+
+- Setup Hardware for LIVE monitoring
+  - Setup Electrical Resistance Measurements
+  - Setup Voltage Difference Measurements
+  - Other ADC Measurements Setup
+  - I2C Setup for external sensor DAQ
+
+<br>
+
+- Setup LIVE data upload to a Datavserse repository
+  - API Token
+  - Repository ID
+  - Admin authorisations
 
 <br>
 
@@ -66,12 +73,6 @@
   - Configure Data sharing
   - Manage connections to other nearby devices in the laboratory  
 
-<br>
-
-- Setup LIVE data upload to a Datavserse repository
-  - API Token
-  - Repository ID
-  - Admin authorisations
 
 <br>
 
