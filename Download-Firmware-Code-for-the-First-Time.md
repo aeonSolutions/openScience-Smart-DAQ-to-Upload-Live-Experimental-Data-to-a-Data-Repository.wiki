@@ -17,7 +17,7 @@ This firmware programmer connects via USB-A to any USB port available on a compu
 
 TX &emsp; RX &emsp; GND &emsp; 5V0 &emsp; TOP
 
- 4&nbsp;  &emsp; &nbsp;3&nbsp;  &emsp;  &nbsp;2&nbsp;&nbsp;  &emsp;  &nbsp;&nbsp;&nbsp;1
+ 4&nbsp;  &emsp; &nbsp;3&nbsp;  &emsp;  &nbsp;2&nbsp;&nbsp;  &emsp;  &nbsp;&nbsp;&nbsp;&nbsp;1
 
 RST &emsp; DTR &emsp;  - &emsp; 3V3 &emsp; Bottom
 
