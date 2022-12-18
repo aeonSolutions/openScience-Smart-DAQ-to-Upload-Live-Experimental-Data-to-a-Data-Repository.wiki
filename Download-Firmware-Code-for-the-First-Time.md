@@ -78,6 +78,7 @@ There are useful answers on stack Exchange about this topic I recommend reading.
 
 <br>
 
-## Fully assembled PCB
-alternatively, and if you do not want to build a PCB by yourself, you can buy here:
+## Fully assembled ready to use Smart DAQ device
+Alternatively, and if you do not want to build a PCB by yourself, you can buy here:
+
 [![](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/tindie_sell.png)](https://www.tindie.com/stores/aeonlabs/)
