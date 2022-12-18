@@ -1,4 +1,5 @@
-- Smart Device Hardware Specifications
+- 12bit Smart DAQ Device 
+  - Hardware Specifications
   - Mode of operation (power requirements)
 
 <br>
