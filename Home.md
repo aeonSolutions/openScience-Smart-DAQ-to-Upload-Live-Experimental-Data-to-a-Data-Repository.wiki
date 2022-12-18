@@ -64,7 +64,8 @@
 
 <br>
 
-- Setup and configure software
+- Setup and configure the firmware
+  - [First time running the smart DAQ]()
   - GBRL $ commands
   - WIFI Setup
   - Bluetooth & BLE Setup
