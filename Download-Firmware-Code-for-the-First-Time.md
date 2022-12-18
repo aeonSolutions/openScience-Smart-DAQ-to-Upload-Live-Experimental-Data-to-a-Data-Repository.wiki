@@ -25,6 +25,10 @@ RST &emsp; DTR &emsp;  - &emsp; 3V3 &emsp; Bottom
 
 <br>
 
+**See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub**
+
+<br>
+
 ## Firmware Programmer Serial Drivers
 In order for the firmware programmer to be detected on Windows is required installation of the corresponding chip IC driver. For chip ICs based on the CH340x has been tested on:
 
@@ -61,16 +65,12 @@ There are a plethora of tutorials on Google on how to do firmware download for e
 
 <br>
  
-## See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub. 
-
-<br>
-
 [![Firmware download using a USB to UART TTL Burner](https://res.cloudinary.com/marcomontalbano/image/upload/v1653811888/video_to_markdown/images/youtube--EkAStzBm8CE-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=EkAStzBm8CE "First Firmware download of AeonLabs's USB to UART TTL Burner")
 
 <br>
 
 ## Q&A WhatsApp Group
-If you have any Questions or simply  like this kind of projects and want to stay updated with the latest research ideas and prototypes during the day and week, join the WhatsApp Group
+If you have any Questions join the WhatsApp Group for a quicker response
 [LDAD Lab & Prototyping](https://chat.whatsapp.com/FkNC7u83kuy2QRA5sqjBVg)
 
 
