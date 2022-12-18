@@ -25,7 +25,7 @@
 
 <br>
 
-- [Types of external sensors this devices is able to connect]()
+- [Types of external sensors this devices is able to connect](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Types-of-external-sensors-this-devices-is-able-to-connect)
 
 <br>
 
