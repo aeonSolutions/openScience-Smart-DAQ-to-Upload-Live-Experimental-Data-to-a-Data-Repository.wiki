@@ -4,14 +4,20 @@ Features voltage selection : 3.0V 250mA/500mA or 5.0V 500mA and automatic reset 
 - [CP2102 Programmer ](https://s.click.aliexpress.com/e/_Dname6B)
 - [CH340x Programmer](https://s.click.aliexpress.com/e/_DCwUzgB)
 
-if the reader opts for any of the ones above (or other), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. The Smart DAQ requires the connector below:
+if the reader opts for any of the ones above (or other), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. This clip has dimensions of a SOIC 8.  One can buy one on AliExpress (below) or elsewhere:
  
 - [Programmer Testing Clip](https://s.click.aliexpress.com/e/_DkctWzV)
 
 <br>
 
 ## How to connect
-This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB.
+This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB where is available a 8 PIN. $ on the top and 4 on the bottom of the PCB. Silkscreen marking indicates the 3V3 Pin. See clamp pinout below.  
+
+### ICSP UART Clamp pinout
+TX  RX  GND  5V0  TOP
+ 4   3    2    1
+RST DTR  -   3V3  Bottom
+ 5   6    7    8
 
 <br>
 
