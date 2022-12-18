@@ -65,6 +65,7 @@
 <br>
 
 - Setup and configure the firmware
+  - [upload the firmware for the first time]()
   - [First time running the smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - GBRL $ commands
   - WIFI Setup
