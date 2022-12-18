@@ -25,7 +25,7 @@ RST &emsp; DTR &emsp;  - &emsp; 3V3 &emsp; Bottom
 
 <br>
 
-**See a video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub**
+**See the video below showing a firmware download with the programmer available [here](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) on GitHub**
 
 <br>
 
