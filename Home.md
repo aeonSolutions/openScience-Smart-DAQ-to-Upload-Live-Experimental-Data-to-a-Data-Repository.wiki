@@ -1,5 +1,5 @@
 - 12bit Smart DAQ Device 
-  - Hardware Specifications
+  - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
   - Mode of operation (power requirements)
 
 <br>
