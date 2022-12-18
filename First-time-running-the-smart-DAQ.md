@@ -7,3 +7,7 @@ To connect via Bluetooth BLE simple browse the smart DAQ device on any Bluetooth
 
 ## Connect via the onboard micro-usb port 
 To connect using the onboard micro-usb port connect a compatible USB cable to you computer, laptop, smartphone or tablet.  You will need a serial UART to USB software / app to send GBRL configuration commands. (more soon)
+
+<br>
+<br>
+<br>
