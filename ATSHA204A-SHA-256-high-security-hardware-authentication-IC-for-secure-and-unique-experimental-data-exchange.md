@@ -14,3 +14,7 @@ The smart DAQ has an onboard high security data authentication chip. The  IC ATS
 – Anti-Cloning
 
 more information about this high security data authentication chip can be found [here](https://ww1.microchip.com/downloads/en/DeviceDoc/ATSHA204A-Data-Sheet-40002025A.pdf).
+
+<br>
+<br>
+<br>
