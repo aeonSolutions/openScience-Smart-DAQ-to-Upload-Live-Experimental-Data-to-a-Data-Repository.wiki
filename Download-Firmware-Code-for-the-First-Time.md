@@ -21,7 +21,7 @@ TX &emsp; RX &emsp; GND &emsp; 5V0 &emsp; TOP
 
 RST &emsp; DTR &emsp;  - &emsp; 3V3 &emsp; Bottom
 
- 5&nbsp;&nbsp; &emsp;  &nbsp;6&nbsp;&nbsp;  &emsp;  &nbsp;7&nbsp;&nbsp;  &emsp; &nbsp; 8
+ 5&nbsp;&nbsp; &emsp;  &nbsp;&nbsp;6&nbsp;&nbsp;  &emsp;  &nbsp;&nbsp;7&nbsp;&nbsp;  &emsp; &nbsp;&nbsp; 8
 
 <br>
 
