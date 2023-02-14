@@ -1,4 +1,4 @@
-**Open Science Networks Worth Mention**
+**Open Science Data repositories Worth Mention**
 
 <br>
 <br>
@@ -10,6 +10,11 @@
 
 | [<img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/Design/figshare_com.png" alt="" width="150">](https://figshare.com) | figshare is a repository where users can make all of their research outputs available in a citable, shareable and discoverable manner |
 |-------------|------|
+
+The State of Open data are a series of surveys and reports analysing the current trends in open research data. They are a result of a collaboration between Figshare, Digital Science, Springer Nature and other leading industry and academic representatives.
+
+This collection groups together the surveys, the data, the code the reports, infographics and posters relating to State of Open Data.
+[Hyndman, Alan (2018): State of Open Data. figshare. Collection. https://doi.org/10.6084/m9.figshare.c.4046897.v6](https://doi.org/10.6084/m9.figshare.c.4046897.v6) 
 
 <br>
 <br>
