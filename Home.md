@@ -103,11 +103,7 @@ OpenAIRE's vision is to transform society through validated scientific knowledge
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Data-Repositories)
 - [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
-- [Open Science Projects Worth Mention]()
-
-- [EnzymeML](https://enzymeml.org)
-
-EnzymeML is a freely accessible, open standard XML-based format, imbued with the principles of data fairness and transparency. Its primary purpose is to facilitate the storage and transfer of enzyme kinetics data across a diverse range of electronic laboratory notebooks, software tools, and databases.
+- [Open Science Projects Worth Mention](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Projects-Worth-Mention)
 
 <br>
 <br>
