@@ -84,9 +84,28 @@
 <br>
 
 ------------------------------------------------------------------------------------
-#### Other Open Science Projects Worth Mention
+#### Open Science Networks worth mention
 
-  - [EnzymeML](https://enzymeml.org)
+- [Research Data Alliance](https://rd-alliance.org/)
+
+With over 10000 members from 145 countries, Research Data Alliance provides a neutral space where its members can come together to develop and adopt infrastructure that promotes data-sharing and data-driven research
+
+<br>
+
+- [OpenAIRE](https://www.openaire.eu/)
+
+OpenAIRE's vision is to transform society through validated scientific knowledge and allows citizens, educators, funders, civil servants, and industry to find ways to make science useful for themselves, their working environments, and society.
+
+<br>
+
+------------------------------------------------------------------------------------
+#### Open Science 
+
+- [Data Repositories]()
+- [Open Science Networks]()
+- [Open Science Projects Worth Mention]()
+
+- [EnzymeML](https://enzymeml.org)
 
 EnzymeML is a freely accessible, open standard XML-based format, imbued with the principles of data fairness and transparency. Its primary purpose is to facilitate the storage and transfer of enzyme kinetics data across a diverse range of electronic laboratory notebooks, software tools, and databases.
 
