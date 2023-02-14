@@ -9,6 +9,7 @@
 In the link [here](https://dataverse.org/publications) the reader will find a list of publications directly related to dataverse.org. 
 
 <br>
+<br>
 
 | [<img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/Design/figshare_com.png" alt="" width="150">](https://figshare.com) | figshare is a repository where users can make all of their research outputs available in a citable, shareable and discoverable manner |
 |-------------|------|
