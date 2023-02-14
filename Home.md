@@ -102,7 +102,7 @@ OpenAIRE's vision is to transform society through validated scientific knowledge
 #### Open Science 
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Data-Repositories)
-- [Open Science Networks]()
+- [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
 - [Open Science Projects Worth Mention]()
 
 - [EnzymeML](https://enzymeml.org)
