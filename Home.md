@@ -83,23 +83,8 @@
   
 <br>
 
-------------------------------------------------------------------------------------
-#### Open Science Networks worth mention
 
-- [Research Data Alliance](https://rd-alliance.org/)
-
-With over 10000 members from 145 countries, Research Data Alliance provides a neutral space where its members can come together to develop and adopt infrastructure that promotes data-sharing and data-driven research
-
-<br>
-
-- [OpenAIRE](https://www.openaire.eu/)
-
-OpenAIRE's vision is to transform society through validated scientific knowledge and allows citizens, educators, funders, civil servants, and industry to find ways to make science useful for themselves, their working environments, and society.
-
-<br>
-
-------------------------------------------------------------------------------------
-#### Open Science 
+#### Open Science elsewhere
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Data-Repositories)
 - [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
