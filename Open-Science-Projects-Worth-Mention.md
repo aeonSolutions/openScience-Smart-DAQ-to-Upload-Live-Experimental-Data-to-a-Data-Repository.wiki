@@ -1,4 +1,4 @@
-List of Open Science Projects Worth Mention
+**List of Open Science Projects Worth Mention**
 
 - [EnzymeML](https://enzymeml.org)
 
