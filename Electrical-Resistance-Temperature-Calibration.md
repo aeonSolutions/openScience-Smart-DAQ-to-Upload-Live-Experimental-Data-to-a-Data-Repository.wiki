@@ -2,7 +2,9 @@
 
 The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ varies with temperature change ΔT as expressed in the following equation
 
+<p align="center">
 ρ=ρ0(1+αΔT)
+</p>
 
 , where ρ0 is the original resistivity and α is the temperature coefficient of resistivity. (See the values of α in Table 2 below.) For larger temperature changes, α may vary or a nonlinear equation may be needed to find ρ. Note that α is positive for metals, meaning their resistivity increases with temperature. Some alloys have been developed specifically to have a small temperature dependence. Manganin (which is made of copper, manganese and nickel), for example, has α close to zero (to three digits on the scale in Table 2, and so its resistivity varies only slightly with temperature. This is useful for making a temperature-independent resistance standard, for example.
 
@@ -34,11 +36,15 @@ Silicon (pure) | −70×10−3−70×10−3
 
 Note also that α is negative for the semiconductors listed in Table 2, meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors. The resistance of an object also depends on temperature, since  R0 is directly proportional to ρ. For a cylinder, we know  
 
+<p align="center">
 R=ρL/A
+</p>
 
 , and so, if L and A do not change greatly with temperature, R will have the same temperature dependence as ρ. (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on L and A is about two orders of magnitude less than on ρ.) Thus,
 
+<p align="center">
 R=R0(1+αΔT)
+</p>
  
 is the temperature dependence of the resistance of an object, where R0 is the original resistance and R is the resistance after a temperature change ΔT. Numerous thermometers are based on the effect of temperature on resistance.
 
