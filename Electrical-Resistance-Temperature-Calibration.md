@@ -38,6 +38,7 @@ R=R0(1+αΔT)
  
 is the temperature dependence of the resistance of an object, where R0 is the original resistance and R is the resistance after a temperature change ΔT. Numerous thermometers are based on the effect of temperature on resistance.
 
+<br>
 
 **Reference**
 
