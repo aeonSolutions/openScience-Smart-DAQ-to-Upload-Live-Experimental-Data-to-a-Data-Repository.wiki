@@ -1,6 +1,8 @@
 ### Reference Voltage Sensor
 
-The reference voltage sensor is a sensor to monitor the output voltage on the ADC connector and also on the External Connector for compatible I2C sensors.   
+The reference voltage sensor is a sensor that is able to monitor the output voltage on the ADC connector and also on the External Connector for compatible I2C sensors. Is a sensor that requires temperature calibration according to the chart plot below. 
+
+<br>
 
 ### Calibration for the Voltage Reference Sensor
 
