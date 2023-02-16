@@ -5,3 +5,140 @@ The resistivity of all materials depends on temperature. Some even become superc
 ρ=ρ0(1+αΔT)
 
 ,where ρ0 is the original resistivity and α is the temperature coefficient of resistivity. (See the values of α in Table 2 below.) For larger temperature changes, α may vary or a nonlinear equation may be needed to find ρ. Note that α is positive for metals, meaning their resistivity increases with temperature. Some alloys have been developed specifically to have a small temperature dependence. Manganin (which is made of copper, manganese and nickel), for example, has α close to zero (to three digits on the scale in [Table 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id1382426)), and so its resistivity varies only slightly with temperature. This is useful for making a temperature-independent resistance standard, for example.
+
+
+Material | Coefficient α�(1/°C)2
+-- | --
+Conductors |  
+Silver | 3.8×10−33.8×10−3
+Copper | 3.9×10−33.9×10−3
+Gold | 3.4×10−33.4×10−3
+Aluminum | 3.9×10−33.9×10−3
+Tungsten | 4.5×10−34.5×10−3
+Iron | 5.0×10−35.0×10−3
+Platinum | 3.93×10−33.93×10−3
+Lead | 3.9×10−33.9×10−3
+Manganin (Cu, Mn, Ni alloy) | 0.000×10−30.000×10−3
+Constantan (Cu, Ni alloy) | 0.002×10−30.002×10−3
+Mercury | 0.89×10−30.89×10−3
+Nichrome (Ni, Fe, Cr alloy) | 0.4×10−30.4×10−3
+Semiconductors |  
+Carbon (pure) | −0.5×10−3−0.5×10−3
+Germanium (pure) | −50×10−3−50×10−3
+Silicon (pure) | −70×10−3−70×10−3
+Table 2: Tempature Coefficients of Resistivity α
+
+Material Coefficient α
+(1/°C)[2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#footnote2)
+Conductors	
+Silver	 
+3.8
+×
+10
+−
+3
+ 
+Copper	 
+3.9
+×
+10
+−
+3
+ 
+Gold	 
+3.4
+×
+10
+−
+3
+ 
+Aluminum	 
+3.9
+×
+10
+−
+3
+ 
+Tungsten	 
+4.5
+×
+10
+−
+3
+ 
+Iron	 
+5.0
+×
+10
+−
+3
+ 
+Platinum	 
+3.93
+×
+10
+−
+3
+ 
+Lead	 
+3.9
+×
+10
+−
+3
+ 
+Manganin (Cu, Mn, Ni alloy)	 
+0.000
+×
+10
+−
+3
+ 
+Constantan (Cu, Ni alloy)	 
+0.002
+×
+10
+−
+3
+ 
+Mercury	 
+0.89
+×
+10
+−
+3
+ 
+Nichrome (Ni, Fe, Cr alloy)	 
+0.4
+×
+10
+−
+3
+ 
+Semiconductors	
+Carbon (pure)	 
+−
+0.5
+×
+10
+−
+3
+ 
+Germanium (pure)	 
+−
+50
+×
+10
+−
+3
+ 
+Silicon (pure)	 
+−
+70
+×
+10
+−
+3
+ 
+Table 2: Tempature Coefficients of Resistivity  
+α
