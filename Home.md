@@ -31,7 +31,7 @@
 <br>
 
 - Calibration of Sensors
-  - [Calibration of The voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
+  - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
 
 <br>
 
