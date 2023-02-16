@@ -12,5 +12,9 @@
 |-------------|------|
 
 <br>
-<br>
 
+| [<img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/Design/eosc_logo.png" alt="" width="150">](https://eosc-portal.eu/) | The ambition of the European Open Science Cloud (EOSC) is to provide European researchers, innovators, companies and citizens with a federated and open multi-disciplinary environment where they can publish, find and re-use data, tools and services for research, innovation, and educational purposes. |
+|-------------|------|
+
+<br>
+<br>
