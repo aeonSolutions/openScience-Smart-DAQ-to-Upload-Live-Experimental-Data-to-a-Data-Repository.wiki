@@ -1,6 +1,6 @@
 ### Temperature Variation of Resistance[1]
 
-The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. (See [Figure 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id3201924).) Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ varies with temperature change ΔT as expressed in the following equation
+The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ varies with temperature change ΔT as expressed in the following equation
 
 ρ=ρ0(1+αΔT)
 
@@ -32,8 +32,7 @@ Note also that α is negative for the semiconductors listed in Table 2, meaning 
 
 R=ρL/A
 
-, and so, if L and A do not change greatly with temperature, R will have the same temperature dependence as ρ. (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on  
-L and A is about two orders of magnitude less than on ρ.) Thus,
+, and so, if L and A do not change greatly with temperature, R will have the same temperature dependence as ρ. (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on L and A is about two orders of magnitude less than on ρ.) Thus,
 
 R=R0(1+αΔT)
  
