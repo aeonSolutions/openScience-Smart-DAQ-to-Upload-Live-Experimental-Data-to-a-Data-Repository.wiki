@@ -10,6 +10,7 @@ The resistivity of all materials depends on temperature. Some even become superc
 
 <br>
 
+<p align="center">
 Table 2: Temperature Coefficients of Resistivity α
 
 Material | Coefficient α (1/°C)2
@@ -32,6 +33,7 @@ Carbon (pure) | −0.5×10−3−0.5×10−3
 Germanium (pure) | −50×10−3−50×10−3
 Silicon (pure) | −70×10−3−70×10−3
 
+<p align="center">
 <br>
 
 Note also that α is negative for the semiconductors listed in Table 2, meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors. The resistance of an object also depends on temperature, since  R0 is directly proportional to ρ. For a cylinder, we know  
