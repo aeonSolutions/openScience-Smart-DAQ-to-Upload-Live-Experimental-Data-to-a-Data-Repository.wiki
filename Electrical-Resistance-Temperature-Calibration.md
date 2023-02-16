@@ -1,4 +1,4 @@
-### Temperature Variation of Resistance
+### Temperature Variation of Resistance[1]
 
 The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. (See [Figure 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id3201924).) Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ varies with temperature change ΔT as expressed in the following equation
 
@@ -28,7 +28,7 @@ Carbon (pure) | −0.5×10−3−0.5×10−3
 Germanium (pure) | −50×10−3−50×10−3
 Silicon (pure) | −70×10−3−70×10−3
 
-Note also that α is negative for the semiconductors listed in [Table 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id1382426), meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors.
+Note also that α is negative for the semiconductors listed in Table 2, meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors.
 
 The resistance of an object also depends on temperature, since  R0 is directly proportional to ρ. For a cylinder, we know  
 
@@ -40,3 +40,7 @@ L and A is about two orders of magnitude less than on ρ.) Thus,
 R=R0(1+αΔT)
  
 is the temperature dependence of the resistance of an object, where R0 is the original resistance and R is the resistance after a temperature change ΔT. Numerous thermometers are based on the effect of temperature on resistance.
+
+
+Reference
+[1] [British Columbia/Yukon Open Authoring Platform](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#:~:text=The%20resistance%20R%20of%20an%20object%20also%20varies%20with%20temperature,resistance%20after%20the%20temperature%20change).
