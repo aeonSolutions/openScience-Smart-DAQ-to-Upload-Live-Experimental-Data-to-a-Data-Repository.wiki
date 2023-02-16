@@ -28,39 +28,14 @@ Carbon (pure) | −0.5×10−3−0.5×10−3
 Germanium (pure) | −50×10−3−50×10−3
 Silicon (pure) | −70×10−3−70×10−3
 
-Note also that  
-α
-  is negative for the semiconductors listed in [Table 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id1382426), meaning that their resistivity decreases with increasing temperature. They become better conductors at higher temperature, because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing  
-ρ
-  with temperature is also related to the type and amount of impurities present in the semiconductors.
+Note also that α is negative for the semiconductors listed in [Table 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id1382426), meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors.
 
-The resistance of an object also depends on temperature, since  
-R
-0
-  is directly proportional to  
-ρ
- . For a cylinder we know  
-R
-=
-ρ
-L
-/
-A
- , and so, if  
-L
-  and  
-A
-  do not change greatly with temperature,  
-R
-  will have the same temperature dependence as  
-ρ
- . (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on  
-L
-  and  
-A
-  is about two orders of magnitude less than on  
-ρ
- .) Thus,
+The resistance of an object also depends on temperature, since  R0 is directly proportional to ρ. For a cylinder, we know  
+
+R=ρL/A
+
+, and so, if L and A do not change greatly with temperature, R will have the same temperature dependence as ρ. (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on  
+L and A is about two orders of magnitude less than on ρ.) Thus,
 
 R
 =
