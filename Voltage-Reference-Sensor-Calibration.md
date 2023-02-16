@@ -2,9 +2,10 @@
 
 The output temperature coefficient or voltage drift is a measure of how much the output voltage (VOUT) will vary from its initial value with changes in ambient temperature. The 12Bit Smart DAQ uses a voltage reference from Microchip, the MCP1525 IC, and is able to sense voltage variations of 2.44mV and do temperature compensation according to the voltage-temperature drift curve below. 
 
-
 <p align="center">
 <img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/sensor_calibration/voltage_reference_curve.png" weight="300"><br>
 </p>
+
 <br>
+
 The standard firmware code available here on GitHub to do temperature compensation uses values from the onboard temperature sensor, located on the LSM3DS6 IC, as an input for the above curve to do temperature compensation on the voltage reference sensor. Voltage-Temperature values can be found in [this]().
