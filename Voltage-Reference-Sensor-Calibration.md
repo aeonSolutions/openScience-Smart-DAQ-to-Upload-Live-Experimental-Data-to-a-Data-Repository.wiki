@@ -8,4 +8,4 @@ The output temperature coefficient or voltage drift is a measure of how much the
 
 <br>
 
-The standard firmware code available here on GitHub to do temperature compensation uses values from the onboard temperature sensor, located on the LSM3DS6 IC, as an input for the above curve to do temperature compensation on the voltage reference sensor. Voltage-Temperature values can be found in [this]().
+The standard firmware code available here on GitHub to do temperature compensation uses values from the onboard temperature sensor, located on the LSM3DS6 IC, as an input for the above curve to do temperature compensation on the voltage reference sensor. Voltage-Temperature values can be found in [this](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/sensor_calibration/MCP1525%20voltage%20temp%20correction.xlsx).
