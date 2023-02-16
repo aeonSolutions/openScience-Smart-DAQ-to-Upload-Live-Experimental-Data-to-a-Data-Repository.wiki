@@ -39,5 +39,6 @@ R=R0(1+αΔT)
 is the temperature dependence of the resistance of an object, where R0 is the original resistance and R is the resistance after a temperature change ΔT. Numerous thermometers are based on the effect of temperature on resistance.
 
 
-Reference
+**Reference**
+
 [1] [British Columbia/Yukon Open Authoring Platform](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#:~:text=The%20resistance%20R%20of%20an%20object%20also%20varies%20with%20temperature,resistance%20after%20the%20temperature%20change).
