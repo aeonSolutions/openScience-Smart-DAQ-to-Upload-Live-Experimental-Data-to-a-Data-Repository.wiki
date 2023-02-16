@@ -1,9 +1,6 @@
 ### Temperature Variation of Resistance
 
-The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. (See [Figure 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id3201924).) Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ
- varies with temperature change Δ
-T
-as expressed in the following equation
+The resistivity of all materials depends on temperature. Some even become superconductors (zero resistivity) at very low temperatures. (See [Figure 2](https://pressbooks.bccampus.ca/practicalphysicsphys1104/chapter/20-3-resistance-and-resistivity/#import-auto-id3201924).) Conversely, the resistivity of conductors increases with increasing temperature. Since the atoms vibrate more rapidly and over larger distances at higher temperatures, the electrons moving through a metal make more collisions, effectively making the resistivity higher. Over relatively small temperature changes (about 100ºC or less), resistivity ρ varies with temperature change ΔT as expressed in the following equation
 
 ρ
 =
