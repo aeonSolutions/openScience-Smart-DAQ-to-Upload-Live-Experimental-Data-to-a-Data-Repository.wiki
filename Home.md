@@ -21,11 +21,17 @@
     - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
+  - Voltage Reference
+    - [MCP1525](https://s.click.aliexpress.com/e/_DDJd3pP) [[Datasheet with sensor specs](http://ww1.microchip.com/downloads/en/devicedoc/21653c.pdf)]
 
 <br>
 
 - [Types of external sensors this device is able to connect](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Types-of-external-sensors-this-devices-is-able-to-connect)
 
+<br>
+
+- Calibration of Sensors
+  - [Calibration of The voltage reference sensor]()
 <br>
 
 - Firmware Code
