@@ -6,6 +6,8 @@ The resistivity of all materials depends on temperature. Some even become superc
 
 , where ρ0 is the original resistivity and α is the temperature coefficient of resistivity. (See the values of α in Table 2 below.) For larger temperature changes, α may vary or a nonlinear equation may be needed to find ρ. Note that α is positive for metals, meaning their resistivity increases with temperature. Some alloys have been developed specifically to have a small temperature dependence. Manganin (which is made of copper, manganese and nickel), for example, has α close to zero (to three digits on the scale in Table 2, and so its resistivity varies only slightly with temperature. This is useful for making a temperature-independent resistance standard, for example.
 
+<br>
+
 Table 2: Temperature Coefficients of Resistivity α
 
 Material | Coefficient α (1/°C)2
@@ -27,6 +29,8 @@ Semiconductors |  
 Carbon (pure) | −0.5×10−3−0.5×10−3
 Germanium (pure) | −50×10−3−50×10−3
 Silicon (pure) | −70×10−3−70×10−3
+
+<br>
 
 Note also that α is negative for the semiconductors listed in Table 2, meaning that their resistivity decreases with increasing temperature. They become better conductors at a higher temperature because increased thermal agitation increases the number of free charges available to carry current. This property of decreasing ρ with temperature is also related to the type and amount of impurities present in the semiconductors. The resistance of an object also depends on temperature, since  R0 is directly proportional to ρ. For a cylinder, we know  
 
