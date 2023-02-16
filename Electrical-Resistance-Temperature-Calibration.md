@@ -37,24 +37,6 @@ R=ρL/A
 , and so, if L and A do not change greatly with temperature, R will have the same temperature dependence as ρ. (Examination of the coefficients of linear expansion shows them to be about two orders of magnitude less than typical temperature coefficients of resistivity, and so the effect of temperature on  
 L and A is about two orders of magnitude less than on ρ.) Thus,
 
-R
-=
-R
-0
-(
-1
-+
-α
-Δ
-T
-)
+R=R0(1+αΔT)
  
-is the temperature dependence of the resistance of an object, where  
-R
-0
-  is the original resistance and  
-R
-  is the resistance after a temperature change  
-Δ
-T
- . Numerous thermometers are based on the effect of temperature on resistance.
+is the temperature dependence of the resistance of an object, where R0 is the original resistance and R is the resistance after a temperature change ΔT. Numerous thermometers are based on the effect of temperature on resistance.
