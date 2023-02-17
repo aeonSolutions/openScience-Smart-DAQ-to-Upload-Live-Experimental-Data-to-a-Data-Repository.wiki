@@ -56,6 +56,7 @@ In scientific programming and embedded sensor systems applications, [linear inte
 
 <p aling="center">
 <img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/Design/linear-interpolation1.png" height="350"><br>
+
 source [Bulldozer00's Blog](https://bulldozer00.blog/2016/05/10/linear-interpolation-in-c/#:~:text=The%20solution%20assumes%20that%20any,the%20slope%20of%20the%20line.)
 
 </p>
