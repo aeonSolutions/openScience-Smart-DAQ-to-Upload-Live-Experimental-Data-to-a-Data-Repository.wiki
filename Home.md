@@ -65,7 +65,7 @@
 <br>
 
 - Setup LIVE data upload to a Datavserse repository
-  - API Token
+  - [API Token](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/API-Token)
   - Repository ID
   - Admin authorizations
 
