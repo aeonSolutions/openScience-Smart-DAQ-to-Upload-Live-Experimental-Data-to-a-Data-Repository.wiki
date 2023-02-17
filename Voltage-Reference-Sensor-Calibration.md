@@ -4,7 +4,7 @@ The reference voltage sensor is a sensor that is able to monitor the output volt
 
 <br>
 
-### Calculate the voltage drift
+### How to Calculate the Temperature Coefficient
 
 The output temperature coefficient or voltage drift is a measure of how much the output voltage (VOUT) will vary from its initial value with changes in ambient temperature. The value specified in the electrical specifications is measured and equal to:
 
