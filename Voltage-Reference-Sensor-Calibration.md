@@ -12,7 +12,7 @@ The output temperature coefficient or voltage drift is a measure of how much the
 TCVo = (ΔVo/Vn) / (ΔT) pp,/°C (1)
 </p>
 
-,where TCVo is the temperature coefficient, ΔVo is the voltage variation for the temperature interval, ΔT, considered. Vn is the nominal voltage and is equal to 2.5V. As an example, the 12bit Smart DAQ is has a 12bit ADC resolution. Assuming one needs the temperature-induced error to be less than half LSB. For a nominal output of the voltage reference, Vref, the LSB of the 12-bit ADC will be
+, where TCVo is the temperature coefficient, ΔVo is the voltage variation for the temperature interval, ΔT, considered. Vn is the nominal voltage and is equal to 2.5V. As an example, the 12-bit Smart DAQ has a 12-bit ADC resolution. Assuming one needs the temperature-induced error to be less than half LSB. For a nominal output of the voltage reference, Vref, the LSB of the 12-bit ADC will be
 
 <p align="center">
 Vref/ 2^12 (3)
@@ -30,7 +30,7 @@ for the temperature range of -40°C to 85°C, we obtain:
 TCVo = [(2.50046-2.49544)/2.50] / (85-(-40)) ppm,/°C <br> = 0.002008 / 125 = 0.000016064 = 1.6064E-5 ppm/°C
 </p>
 
-in summary, for the example above is needed a voltage reference with less than 16.05 ppm/°C.
+in summary, for the example above and for the 12-bit Smart DAQ ADC, is needed a voltage reference with less than 16.05 ppm/°C.
 
 <br>
 
