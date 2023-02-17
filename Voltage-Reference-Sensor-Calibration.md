@@ -4,6 +4,30 @@ The reference voltage sensor is a sensor that is able to monitor the output volt
 
 <br>
 
+### Calculate the voltage drift
+
+The output temperature coefficient or voltage drift is a measure of how much the output voltage (VOUT) will vary from its initial value with changes in ambient temperature. The value specified in the electrical specifications is measured and equal to:
+
+TCVo = (ΔVo/Vn) / (ΔT) pp,/°C (1)
+
+,where TCVo is the temperature coefficient, ΔVo is the voltage variation for the temperature interval, ΔT, considered. Vn is the nominal voltage and is equal to 2.5V. As an example, the 12bit Smart DAQ is has a 12bit ADC resolution. Assuming one needs the temperature-induced error to be less than half LSB. For a nominal output of the voltage reference, Vref, the LSB of the 12-bit ADC will be
+
+Vref/ 2^12 (3)
+
+. Hence, the total variation of the voltage reference output should be less than  
+
+Vref/ 2^13 (4)
+
+for the temperature range of -40°C to 85°C, we obtain:
+
+TCVo = [(2.50046-2.49544)/2.50] / (85-(-40)) ppm,/°C
+
+TCVo = 0.002008 / 125 = 0.000016064 = 1.6064E-5 ppm/°C
+
+in summary, for the example above is needed a voltage reference with less than 16.05 ppm/°C.
+
+<br>
+
 ### Calibration for the Voltage Reference Sensor
 
 The output temperature coefficient, or voltage drift, is a measure of how much the reference voltage (Vref) will vary from its initial value with changes in ambient temperature. The 12Bit Smart DAQ uses a voltage reference from Microchip, the MCP1525 IC, and is able to sense voltage variations of 2.44mV and do temperature compensation according to the voltage-temperature drift curve below. 
