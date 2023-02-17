@@ -46,7 +46,34 @@ The output temperature coefficient, or voltage drift, is a measure of how much t
 
 <br>
 
-The OEM firmware code available on [this repository](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/tree/main/Firmware%20Code) has the curve above coded into it. To do temperature compensation uses values from the onboard temperature sensor, located on the LSM3DS6 IC, as input to calculate the compensated reference voltage value. It computes a linear interpolation between the values above and below the temperature sensed. A table with Voltage-Temperature drift values can be found in [this excel workbook](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/sensor_calibration/MCP1525%20voltage%20temp%20correction.xlsx) extracted from the [datasheet](http://ww1.microchip.com/downloads/en/devicedoc/21653c.pdf) provided by the manufacturer.
+The OEM firmware code available on [this repository](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/tree/main/Firmware%20Code) has the curve above coded into it. To do temperature compensation uses values from the onboard temperature sensor, located on the LSM3DS6 IC, as input to calculate the compensated reference voltage value. It computes a linear interpolation (see below) between the values above and below the temperature sensed. A table with Voltage-Temperature drift values can be found in [this excel workbook](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/sensor_calibration/MCP1525%20voltage%20temp%20correction.xlsx) extracted from the [datasheet](http://ww1.microchip.com/downloads/en/devicedoc/21653c.pdf) provided by the manufacturer.
+
+<br>
+
+### Computing a linear interpolation between 2 adjacent pairs of values
+
+In scientific programming and embedded sensor systems applications, [linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) is often used to estimate a value from a series of discrete data points. The problem is stated and the solution is given as follows:
+
+<p aling="center">
+<img src="https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/blob/main/Design/linear-interpolation1.png" height="350"><br>
+source [Bulldozer00's Blog](https://bulldozer00.blog/2016/05/10/linear-interpolation-in-c/#:~:text=The%20solution%20assumes%20that%20any,the%20slope%20of%20the%20line.)
+</p>
+
+The solution assumes that any two points in a set of given data points represent a straight line. Hence, it takes the form of the classic textbook equation for a line, y = b + mx, where b is the y-intercept and m is the slope of the line.
+
+If the set of data points does not represent a linear underlying phenomenon, more sophisticated polynomial interpolation techniques that use additional data points around the point of interest can be utilized to get a more accurate estimate.
+
+The code snippets below give the definition and implementation of a C++ functor class that performs linear interpolation. I chose to use a vector of pairs to represent the set of data points.
+
+'''c
+
+ /* Calculation */
+ yp = y0 + ((y1-y0)/(x1-x0)) * (xp - x0);
+ printf("Interpolated value at %0.3f is %0.3f", xp, yp);
+ getch();
+ return 0;
+
+'''
 
 <br>
 <br>
