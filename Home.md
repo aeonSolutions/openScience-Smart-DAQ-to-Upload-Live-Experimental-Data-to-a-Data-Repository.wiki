@@ -78,7 +78,7 @@
 <br>
 
 - Connect DAQ Devices with other Experimental Setups / Other Projects
-  - Configure Data sharing
+  - Configure Data Sharing
   - Manage Connections to other nearby Devices in a Laboratory  
 
 
