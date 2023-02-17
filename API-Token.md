@@ -19,7 +19,8 @@ To create your API token, click on your account name in the navbar, then select 
 
 If your API Token becomes compromised or has expired, click on your account name in the navbar, then select “API Token” from the dropdown menu. In this tab, click “Recreate Token”.
 
-Reference & Source
+**Reference & Source**
+
 [1] https://guides.dataverse.org/en/latest/api/auth.html
 
 
