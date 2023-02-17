@@ -6,13 +6,13 @@ The reference voltage sensor is a sensor that is able to monitor the output volt
 
 ### How to Calculate the Temperature Coefficient
 
-The output temperature coefficient or voltage drift is a measure of how much the output voltage (VOUT) will vary from its initial value with changes in ambient temperature. The value specified in the electrical specifications is measured and equal to:
+The output temperature coefficient or voltage drift is a measure of how much the output voltage (Vo) will vary from its initial value with changes in ambient temperature. The value specified in the electrical specifications is measured and equal to:
 
 <p align="center">
 TCVo = (ΔVo/Vn) / (ΔT) pp,/°C (1)
 </p>
 
-, where TCVo is the temperature coefficient, ΔVo is the voltage variation for the temperature interval, ΔT, considered. Vn is the nominal voltage and is equal to 2.5V. As an example, the 12-bit Smart DAQ has a 12-bit ADC resolution. Assuming one needs the temperature-induced error to be less than half the Least significant bit (LSB). For a nominal output of the voltage reference, Vref, the LSB of the 12-bit ADC will be
+, where TCVo is the temperature coefficient, ΔVo is the voltage variation for the temperature interval, ΔT, considered. Vn is the nominal voltage and is equal to 2.5V. As an example, the 12-bit Smart DAQ has a 12-bit ADC resolution. Assuming one needs the temperature-induced error to be less than half the [Least significant bit](https://en.wikipedia.org/wiki/Bit_numbering#:~:text=In%20computing%2C%20the%20least%20significant,place%20of%20the%20binary%20integer) (LSB). For a nominal output of the voltage reference, Vref, the LSB of the 12-bit ADC will be
 
 <p align="center">
 Vref/ 2^12 (3)
