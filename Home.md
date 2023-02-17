@@ -16,7 +16,7 @@
 
 <br>
 
-- Onboard sensors
+- Onboard Sensors
   - Temperature & Humidity
     - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
   - Accelerometer & Gyroscope
@@ -31,7 +31,7 @@
 
 <br>
 
-- Calibration of measurements
+- Calibration of Measurements
   - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
   - [Electrical Resistance Temperature Calibration](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Electrical-Resistance-Temperature-Calibration)
 
@@ -45,7 +45,7 @@
 
 <br>
 
-- Setup and configure the firmware
+- Setup and Configure the Firmware
   - [First time running the smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - GBRL $ commands
   - WIFI Setup
@@ -56,7 +56,7 @@
 
 <br>
 
-- Setup Hardware for LIVE monitoring
+- Setup Hardware for LIVE Monitoring
   - Setup Electrical Resistance Measurements
   - Setup Voltage Difference Measurements
   - Other ADC Measurements Setup
@@ -64,27 +64,27 @@
 
 <br>
 
-- Setup LIVE data upload to a Datavserse repository
+- Setup LIVE Data Upload to a Datavserse Repository
   - [API Token](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/API-Token)
   - [Dataset Persistent Identification](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Dataset-Persistent-Identification)
   - Admin authorizations
 
 <br>
 
-- Connect Multiple DAQ devices for the same experimental setup / project 
+- Connect Multiple DAQ devices for the same Experimental Setup / Project 
   - Experimental Data Redundancy
-  - Experimental Data sharing across nearby connected devices on the same experimental setup / project
+  - Experimental Data sharing across nearby Connected Devices on the same Experimental Setup / Project
 
 <br>
 
-- Connect DAQ devices with other Experimental setups / other projects
+- Connect DAQ Devices with other Experimental Setups / Other Projects
   - Configure Data sharing
-  - Manage connections to other nearby devices in the laboratory  
+  - Manage Connections to other nearby Devices in a Laboratory  
 
 
 <br>
 
-- Access remotely LIVE experimental data
+- Access Remotely LIVE Experimental Data
   - MS Excel Power Query
   - Jupiter Notebooks
   - Python Code
