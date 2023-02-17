@@ -70,7 +70,7 @@ The code snippets below give the definition and implementation of a C++ functor 
 ```c
 
  /* Calculation */
- yp = y2 + ((y3-y2)/(x3-x2)) * (xp - x2);
+ y = y2 + (x - x2) * ((y3-y2)/(x3-x2));
  printf("Interpolated value at %0.3f is %0.3f", xp, yp);
 
 ```
