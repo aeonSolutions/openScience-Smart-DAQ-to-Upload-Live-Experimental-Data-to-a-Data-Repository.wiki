@@ -5,8 +5,8 @@
 <br>
 
 - Data Measurements Accuracy
-  - 12Bit Smart DAQ
-  - 24Bit Smart DAQ
+  - 12-Bit Smart DAQ
+  - 24-Bit Smart DAQ
   - oversampling and digitization sampling optimizations
 
 <br>
