@@ -50,7 +50,7 @@
   - GBRL $ commands
   - WIFI Setup
   - Bluetooth & BLE Setup
-  - Configure the type of dataset file
+  - Configure the Type of Dataset File
     - CSV file format
     - SQLite database 
 
