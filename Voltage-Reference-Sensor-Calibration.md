@@ -65,7 +65,7 @@ If the set of data points does not represent a linear underlying phenomenon, mor
 
 The code snippets below give the definition and implementation of a C++ functor class that performs linear interpolation. I chose to use a vector of pairs to represent the set of data points.
 
-'''c
+```c
 
  /* Calculation */
  yp = y0 + ((y1-y0)/(x1-x0)) * (xp - x0);
@@ -73,7 +73,7 @@ The code snippets below give the definition and implementation of a C++ functor 
  getch();
  return 0;
 
-'''
+```
 
 <br>
 <br>
