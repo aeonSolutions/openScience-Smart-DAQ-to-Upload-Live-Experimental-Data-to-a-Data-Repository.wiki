@@ -46,7 +46,7 @@
 <br>
 
 - Setup and Configure the Firmware
-  - [First time running the smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
+  - [First Time Tunning the Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - GBRL $ commands
   - WIFI Setup
   - Bluetooth & BLE Setup
