@@ -12,7 +12,7 @@
 <br>
 
 - Data Integrity and Data Authenticity 
-  - [High-security hardware authentication for secure and unique experimental data exchange](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/ATSHA204A-SHA-256-high-security-hardware-authentication-IC-for-secure-and-unique-experimental-data-exchange)
+  - [High-security Hardware Authentication for Secure and Unique Experimental Data Exchange](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/ATSHA204A-SHA-256-high-security-hardware-authentication-IC-for-secure-and-unique-experimental-data-exchange)
 
 <br>
 
