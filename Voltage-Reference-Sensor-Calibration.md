@@ -27,10 +27,7 @@ Vref/ 2^13 (4)
 for the temperature range of -40°C to 85°C, we obtain:
 
 <p align="center">
-TCVo = [(2.50046-2.49544)/2.50] / (85-(-40)) ppm,/°C
-
-= 0.002008 / 125 = 0.000016064 = 1.6064E-5 ppm/°C
-
+TCVo = [(2.50046-2.49544)/2.50] / (85-(-40)) ppm,/°C <br> = 0.002008 / 125 = 0.000016064 = 1.6064E-5 ppm/°C
 </p>
 
 in summary, for the example above is needed a voltage reference with less than 16.05 ppm/°C.
