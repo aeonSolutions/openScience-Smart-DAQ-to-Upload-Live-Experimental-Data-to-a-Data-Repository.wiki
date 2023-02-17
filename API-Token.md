@@ -1,6 +1,6 @@
-<br>
-
 ## Setup & Configure the Smart DAQ to exchange data with a Dataverse[1]
+
+<br>
 
 **[What APIs Are and Why They Are Useful](https://guides.dataverse.org/en/latest/user/account.html#id21)**
 
