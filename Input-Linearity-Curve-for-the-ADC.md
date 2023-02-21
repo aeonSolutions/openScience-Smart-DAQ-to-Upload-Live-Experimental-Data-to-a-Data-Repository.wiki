@@ -14,8 +14,6 @@ It is recommended to read the [ESP32 Analog to Digital Converter](https://docs.e
 
 There is a function [calculate_voltage_linear()](https://github.com/espressif/esp-idf/blob/f91080637c054fa2b4107192719075d237ecc3ec/components/esp_adc_cal/esp_adc_cal.c#L246) in the same library which uses a polynomial formula to correct the linearity.
 
-It is your choice whether you want to implement the polynomial fitting method or the lookup table method to address your ESP32 ADC linearity problem. The usage of a lookup table is faster and more accurate than the polynomial fitting approach.
-
 <br>
 
 **How to generate the lookup table?**
