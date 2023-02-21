@@ -18,7 +18,7 @@ There is a function [calculate_voltage_linear()](https://github.com/espressif/es
 
 **How to generate the lookup table?**
 
-The custom OEM firmware already has the code to generate a value as the reference and feed it into the ADC for calibration. To run calibration, one is required to send the corresponding GBRL command to the smart DAQ. 
+The custom OEM firmware already has the code to generate a value as the reference and feed it into the ADC for calibration. To run calibration, one is required to send the corresponding GBRL command to the smart DAQ. See the GBRL commands page , on this WIKI to learn more. 
 
 The code is based on original work from [Helmut Weber](https://github.com/MacLeod-D/ESP32-ADC) that he first described at [ESP32 discussion forum](https://esp32.com/viewtopic.php?f=19&t=2881&start=30#p47663), but modified with bug-fixed by [Henry Cheung](https://github.com/e-tinkers).
 
