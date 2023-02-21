@@ -27,3 +27,6 @@ By default, the code will generate a float ADC_LUT.
 
 **References & Sources**
 [1] https://github.com/e-tinkers
+
+<br>
+<br>
