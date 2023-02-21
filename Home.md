@@ -5,7 +5,7 @@
 <br>
 
 - Data Measurements Accuracy
-  - 12-Bit Smart DAQ
+  - [12-Bit Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Accuracy-for-the-12-bit-Smart-DAQ)
   - 24-Bit Smart DAQ
   - Oversampling and Digitization Sampling Optimizations
 
