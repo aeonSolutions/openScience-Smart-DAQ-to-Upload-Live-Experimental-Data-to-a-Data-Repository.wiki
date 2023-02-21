@@ -21,9 +21,9 @@ It is your choice whether you want to implement the polynomial fitting method or
 **How to generate the lookup table?**
 
 The custom EOM firmware already has the code to generate a value as the reference and feed it into the ADC for calibration. 
-By default, the code will generate a float ADC_LUT.
+By default, the code will generate a float ADC_LUT. The code is based on original work from [Helmut Weber](https://github.com/MacLeod-D/ESP32-ADC) that he first described at [ESP32 discussion forum](https://esp32.com/viewtopic.php?f=19&t=2881&start=30#p47663), but modified with bug-fixed by [Henry Cheung](https://github.com/e-tinkers).
 
-<bbr>
+<br>
 
 **References & Sources**
 [1] https://github.com/e-tinkers
