@@ -6,6 +6,8 @@ The ADC of the ESP32 microcontroller is not an exact linear response curve, espe
 
 When setting up an experimental setup is required to generate a lookup table before stating any experimental data measurements. 
 
+<br>
+
 **Things need to know before using a lookup table** [1]
 
 It is recommended to read the [ESP32 Analog to Digital Converter](https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/adc.html) before using the lookup table approach for solving the ESP32 linearity issue. According to documentation, ESP32 chips(ESP32-D0WD and ESP32-D0WDQ6) that were manufactured after 1st week of 2018 have been individual measurements and burned with the eFuse Vref value onto the chip. The eFuse Vref can be read using the function call read_efuse_vref(void) which you can find the source code at [esp_adc_cal.c](https://github.com/espressif/esp-idf/blob/f91080637c054fa2b4107192719075d237ecc3ec/components/esp_adc_cal/esp_adc_cal.c#L153).
@@ -13,6 +15,8 @@ It is recommended to read the [ESP32 Analog to Digital Converter](https://docs.e
 There is a function [calculate_voltage_linear()](https://github.com/espressif/esp-idf/blob/f91080637c054fa2b4107192719075d237ecc3ec/components/esp_adc_cal/esp_adc_cal.c#L246) in the same library which uses a polynomial formula to correct the linearity.
 
 It is your choice whether you want to implement the polynomial fitting method or the lookup table method to address your ESP32 ADC linearity problem. The usage of a lookup table is faster and more accurate than the polynomial fitting approach.
+
+<br>
 
 **How to generate the lookup table?**
 
