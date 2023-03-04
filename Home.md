@@ -1,4 +1,4 @@
-### Brief history of how an idea of a smart device turned into an open science project
+### Brief history of how an idea of a smart device turned into an Open Science Project
 
  The initial idea for a smart device able to do live data measurements happened during an informal Google Meet meeting, first with [Alexandre S. Vargas](https://www.facebook.com/profile.php?id=100014014782880) and [Carlos Jesus](https://www.linkedin.com/in/carlos-jesus-b2099b1b7/) and later with [Gihad Mohamad](https://www.linkedin.com/in/gihad-mohamad-73277b46/) and [Liseane Thives](https://www.linkedin.com/in/liseane-thives-39862b3a/) over the course of 2020 and 2021, amidst Covid19 and lockdown. During those days we also got the time and opportunity to record an informal podCast about [current trends and technology in the construction industry](https://studio.youtube.com/video/xDHdV8-RLlY/edit) where we talked about concerns and challenges scientific research in civil engineering faces, in particular excesses of automation.
   
