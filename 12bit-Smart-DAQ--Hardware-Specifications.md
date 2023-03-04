@@ -1,4 +1,4 @@
-The hardware specifications for the 12bit PCB with dimensions of 23.5x43.5mm are the following:
+The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the following:
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   -	RISC V ultra-low power co-processor
@@ -38,5 +38,10 @@ The hardware specifications for the 12bit PCB with dimensions of 23.5x43.5mm are
   -  12 to 16bit (oversampling & digitization) voltage reference analyser with temperature compensation 
 
 <br>
+- Display
+  - 1.69" TFT LCD Display with a resolution of 320x280 px 
 
-- 1.69" TFT LCD Display with a resolution of 320x280 px 
+<br>
+
+- Enclosure
+This particular smart DAQ was designed to fit a well-known ABS enclosure commercially available on the internet. For instance [here](https://s.click.aliexpress.com/e/_DCKIAm1) onAliExpress. 
