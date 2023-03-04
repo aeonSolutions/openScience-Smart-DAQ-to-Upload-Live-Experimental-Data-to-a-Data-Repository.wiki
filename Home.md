@@ -6,6 +6,8 @@
 
 If you like this open science project, consider contributing by [raising an issue](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/issues), here on GitHub, or [sponsoring](https://github.com/sponsors/aeonSolutions) it with a small donation. If nothing else for a [cup of coffee](https://www.buymeacoffee.com/migueltomas) or a [slice of pizza](https://www.buymeacoffee.com/migueltomas). Thank you.
 
+Below is the index with all the information needed to start and deploy this smart DAQ in any Laboratory and do LIVE experimental research. 
+
 <br>
 
 ### Index of contents
