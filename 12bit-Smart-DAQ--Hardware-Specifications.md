@@ -38,10 +38,12 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
   -  12 to 16bit (oversampling & digitization) voltage reference analyser with temperature compensation 
 
 <br>
+
 - Display
   - 1.69" TFT LCD Display with a resolution of 320x280 px 
 
 <br>
 
 - Enclosure
+
 This particular smart DAQ was designed to fit a well-known ABS enclosure commercially available on the internet. For instance [here](https://s.click.aliexpress.com/e/_DCKIAm1) onAliExpress. 
