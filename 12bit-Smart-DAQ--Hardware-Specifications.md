@@ -26,17 +26,17 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
   - DFN-8 AHT20 humidity sensor;
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
-  - TEMT6000 Luminosity Sensor
-  - reference voltage sensor calibration with temperature and humidity
+  - TEMT6000 Luminosity Sensor;
+  - SOT 23-3 reference voltage sensor;
+
 
 <br>
 
-- External I2C connectivity for up to 118 sensors:
-  -  1x I2C pin terminal connector (shared)
-  -  1x 12 to 16bit (oversampling & digitization) digital terminal connector (shared)
-  -  1x 12 to 16bit (oversampling & digitization) analogue terminal connector (shared) with manual scale selection ohmmeter via jumper pin
-  -  12 to 16bit (oversampling & digitization) voltage reference analyser with temperature compensation 
-
+- External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
+  -  1x I2C pin terminal connector (4 pin)
+  -  1x ADC 12 to 16bit (with oversampling & digitization) digital terminal connector (3 pin)
+  -  1x ADC Ohmmeter connection with 12 to 16bit (with oversampling & digitization) with manual scale selection via dip switch
+ 
 <br>
 
 - Display
