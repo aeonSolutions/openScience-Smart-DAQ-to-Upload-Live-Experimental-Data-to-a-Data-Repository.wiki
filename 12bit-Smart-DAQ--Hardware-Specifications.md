@@ -46,4 +46,4 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
 
 - Enclosure
 
-This particular smart DAQ was designed to fit a well-known ABS enclosure commercially available on the internet. For instance [here](https://s.click.aliexpress.com/e/_DCKIAm1) onAliExpress. 
+This particular smart DAQ was designed to fit a well-known ABS enclosure commercially available on the internet. For instance [here](https://s.click.aliexpress.com/e/_DCKIAm1) on AliExpress. 
