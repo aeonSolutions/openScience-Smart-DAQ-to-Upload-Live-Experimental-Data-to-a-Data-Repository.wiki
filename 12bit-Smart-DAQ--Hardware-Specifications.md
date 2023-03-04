@@ -9,6 +9,11 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
 
 <br>
 
+- Onboard Storage:
+  - 2x SPI Flash WSON-8 Chips for local storage upwards of 4Gbytes. 
+
+<br>
+
 - Authentication & Security:
   - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
