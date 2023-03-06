@@ -7,7 +7,11 @@ The smart DAQ can be powered on three ports:
 
 ### Onboard LEDs
 _______________________________________________________________________________
- 
+
+The smart DAQ has onboard 2 LEDs. One for the battery management system (BMS) and the other for the microcontroller operation. 
+
+<br>
+
 <p align="center">
 <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/onboard_LED_schematic.jpg" height="450">
 </p>
