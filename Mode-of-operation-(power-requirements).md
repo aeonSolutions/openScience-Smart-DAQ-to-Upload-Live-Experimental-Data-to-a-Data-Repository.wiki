@@ -1,3 +1,6 @@
+### Powering the Smart DAQ
+_______________________________________________________________________________
+
 The smart DAQ can be powered on three ports:
 - USB-C port with 5V 1000mA DC
 - SH 1.0mm 2-pin connector with 5V 1000mA DC
