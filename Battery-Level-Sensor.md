@@ -52,7 +52,6 @@ int calc_battery_percentage(int adc)
         battery_percentage = 0;
     if (battery_percentage > 100)
         battery_percentage = 100;
-
     return battery_percentage;
 }
 `
