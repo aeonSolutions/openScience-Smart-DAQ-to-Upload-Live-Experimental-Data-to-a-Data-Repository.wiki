@@ -33,11 +33,11 @@ This means the LED is OFF when the device is being powered from the USB-C port, 
 
 #### Microprocessor RGB LED
 
-The microprocessor RGB LED is a 3 in 1 kind of LED:
+The RGB LED is a 3 in 1 kind of LED to display microprocessor modes of operation information in a visual manner:
 
-- The blue color LED is for connectivity in a visual manner;
-- The green color LED is for indicating successful modes of operation in a visual manner;
-- The RED color LED is for indicating failure modes of operation in a visual manner;
+- The blue color LED is for connectivity-related modes of operation (WIFI/ Bluetooth/ BLE);
+- The green color LED is for indicating successful modes of operation;
+- The RED color LED is for indicating failure modes of operation or busy states mode of operation;
 
 
 
