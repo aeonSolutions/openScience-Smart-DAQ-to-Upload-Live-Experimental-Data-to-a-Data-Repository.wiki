@@ -7,7 +7,6 @@ In my device I have used resistors of 100K and 10K, the ones I have at the momen
 `
 #define R2 100
 #define R3 10
-
 `
 
 The output voltage of the resistor divider is calculated as `Vout = (Vin * R3) / (R2 + R3)`.
