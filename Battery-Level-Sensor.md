@@ -57,3 +57,6 @@ int calc_battery_percentage(int adc)
 ```
 
 To start measurement we have to enable a high level on the GPIO port connected to the BAT_ADC_EN line. Then the current battery level is read from ADC and converted to the percentage value. After the measurement is done, the GPIO port should be set to a low level to avoid battery drain through the divider.
+
+<br>
+<br>
