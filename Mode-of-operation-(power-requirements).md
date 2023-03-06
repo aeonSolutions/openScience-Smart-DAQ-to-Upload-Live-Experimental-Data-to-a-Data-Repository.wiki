@@ -7,7 +7,7 @@ The smart DAQ can be powered on three ports:
 ### Onboard LEDs
  
 <p align="center">
-<img stc="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/onboard_LED_schematic.jpg" height="450">
+<img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/onboard_LED_schematic.jpg" height="450">
 </p>
 
 <br>
