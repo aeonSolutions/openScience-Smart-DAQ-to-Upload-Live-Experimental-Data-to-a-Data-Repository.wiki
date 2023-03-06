@@ -1,3 +1,145 @@
-### List of GBRL commands to setup and configure the Smart DAQ
+[Home](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki) >> [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site) >> GBRL style commands
 
-(soon)
+<br>
+
+Communication with the smart device can be done using any open-source BLE terminal App. It utilizes Garble commands ([GBRL](https://github.com/gnea/grbl/wiki)) to do setup, configuration, and data measurements visualization in a text format. 
+
+<br>
+
+### BLE configuration
+__________________________________________________________
+
+
+GBRL command: ` $BLE `
+
+<br>
+
+**Setup ALWAYS ON**
+
+GBRL command: ` $BLE `
+
+<br>
+
+**Setup BLE Connectivity Interval**
+
+GBRL command: ` $BLE `
+
+
+<br>
+<br>
+
+### WIFI configuration
+__________________________________________________________
+
+
+GBRL command: ` $BLE `
+
+<br>
+
+**Setup Network SSID**
+
+GBRL command: ` $BLE `
+
+<br>
+
+
+**View current WIFI Network**
+
+GBRL command: ` $BLE `
+
+<br>
+
+
+**Setup WIFI Password**
+
+GBRL command: ` $BLE `
+
+<br>
+
+**View WIFI Password**
+
+GBRL command: ` $BLE `
+
+<br>
+<br>
+
+**Synchronize Internet Time**
+
+GBRL command: ` $BLE `
+
+<br>
+
+### Upload measurements to a Data Repository
+__________________________________________________________
+
+GBRL command: ` $BLE `
+
+<br>
+<br>
+
+### Concrete Specifications Configuration
+__________________________________________________________
+
+GBRL command: ` $BLE `
+
+<br>
+
+**Maturity Model Selection**
+
+GBRL command: ` $BLE `
+
+<br>
+<br>
+
+### Onboard Sensors
+__________________________________________________________
+
+view list of available sensors
+
+GBRL command: ` $BLE `
+
+<br>
+
+**Motion Detection**
+
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view most recent acceleration value (X,Y,Z) GBRL command: ` $BLE `
+
+view most recent Tilt value (X,Y,Z) GBRL command: ` $BLE `
+
+view temperature value GBRL command: ` $BLE `
+
+<br>
+
+**Onboard AHT20/ SHT31 Temperature**
+
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view current Temperature GBRL command: ` $BLE `
+
+<br>
+
+**Onboard  AHT20/ SHT31  Humidity**
+
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view current Humidity GBRL command: ` $BLE `
+
+
+<br>
+
+**Battery Level**
+
+GBRL command: ` $BLE `
+
+<br>
