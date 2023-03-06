@@ -61,5 +61,7 @@ int calc_battery_percentage(int adc)
 
 ### A more accurate Battery Level sensor
 
+A more accurate Battery level sensor can be implemented on the same electronics using [PangoDream's Library](https://github.com/pangodream/18650CL).
+ 
 <br>
 <br>
