@@ -11,4 +11,13 @@ The smart DAQ can be powered on three ports:
 </p>
 
 <br>
+
+#### Battery Status LED
+
+The battery status LED is ON when connected using the USB-C port and:
+- no battery is present;
+- battery is present and is fully charged
+
+This means the LED is OFF when the device is being powered from the USB-C port, and a battery is connected, and charging (not full).
+<br>
 <br> 
