@@ -16,8 +16,21 @@ The smart DAQ can be powered on three ports:
 
 The battery status LED is ON when connected using the USB-C port and:
 - no battery is present;
-- battery is present and is fully charged
+- battery is present and is fully charged;
 
 This means the LED is OFF when the device is being powered from the USB-C port, and a battery is connected, and charging (not full).
+
+<br>
+
+#### Microprocessor RGB LED
+
+The microprocessor RGB LED is a 3 in 1 LED kind of LED:
+
+- The blue color LED is for connectivity in a visual manner;
+- The green color LED is for indicating successful modes of operation in a visual manner;
+- The RED color LED is for indicating failure modes of operation in a visual manner;
+
+
+
 <br>
 <br> 
