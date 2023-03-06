@@ -3,8 +3,8 @@ _______________________________________________________________________________
 
 The smart DAQ can be powered on three ports:
 - USB-C port with 5V 1000mA DC
-- SH 1.0mm 2-pin connector with 5V 1000mA DC
-- SH 1.0 3-pin connector for 4.2V LiPo Battery 
+- JST SH 1.0 mm 2-pin connector with 5V 1000mA DC input
+- JST SH 1.0 mm 3-pin connector for a 4.2V LiPo Battery 
 
 <br>
 
