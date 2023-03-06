@@ -59,9 +59,25 @@ int calc_battery_percentage(int adc)
 
 <br>
 
-### A more accurate Battery Level sensor
+### A more accurate Battery Level sensor [1]
 
 A more accurate Battery level sensor can be implemented on the same electronics using [Alberto Iriberri Andrés](https://www.pangodream.es/author/b37u70) (PangoDream) [Library](https://github.com/pangodream/18650CL).
+
+First, is needed to get the value of ADC pin. This value may vary from 0 to 4096 depending on the voltage applied to it from 0V to 3.3V. So it can be established a constant to calculate the voltage applied to the pin based on its value. This constant, theoretically, will be 3300 / 4096 = 0.8056.
+
+Since the measurement electronics is based on a voltage divider and the voltage applied to the pin is half the voltage of the battery, the constant value should be 0.8056 x 2 = 1.6113. This means, for each unit in ADC pin, represents 1.6113 mVolts applied to it. For instance, if one reads the value of the ADC pin of 2,543, then the voltage applied to the pin should be 2,453 x 1.6113 = 3,952V = 3.95V
+
+ADC pins are not that precise, so the value of the constant should be adjusted to a level considered to be valid for the onboard components. In  [Alberto Iriberri Andrés](https://www.pangodream.es/author/b37u70) case, after doing some tests concluded that the best value for the conversion factor is 1.7.
+
+As mentioned before, calculating the charge level is a direct translation from the voltage we obtained to a charge level by using a table.
+
+All the code to make these calculations is contained in a library [Alberto Iriberri Andrés](https://www.pangodream.es/author/b37u70) created for that purpose.
  
+<br>
+<br>
+
+### References & sources
+
+[1] https://www.pangodream.es/esp32-getting-battery-charging-level
 <br>
 <br>
