@@ -57,6 +57,9 @@ int calc_battery_percentage(int adc)
 }
 ```
 
+<br>
+
+### A more accurate Battery Level sensor
 
 <br>
 <br>
