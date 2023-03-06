@@ -8,7 +8,7 @@ The smart DAQ can be powered on three ports:
 ### Onboard LEDs
 _______________________________________________________________________________
 
-The smart DAQ has onboard 2 LEDs. One for the battery management system (BMS) and the other for the microcontroller operation. 
+The smart DAQ has onboard 2 LEDs. One for the battery management system (BMS) and the other for the microprocessor modes of operation. 
 
 <br>
 
