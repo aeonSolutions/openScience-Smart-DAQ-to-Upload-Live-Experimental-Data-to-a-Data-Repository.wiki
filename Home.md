@@ -54,6 +54,8 @@ Below is the index with all the information needed to start and deploy this smar
     - [MCP1525](https://s.click.aliexpress.com/e/_DDJd3pP) [[Datasheet with sensor specs](http://ww1.microchip.com/downloads/en/devicedoc/21653c.pdf)]
   - Luminosity Intensity
     - [TEMT6000](https://s.click.aliexpress.com/e/_DkPegn3) [[Datasheet with sensor specs](https://www.vishay.com/docs/81579/temt6000.pdf)]
+  - [Battery Level sensor]()
+
 <br>
 
 - External Sensors
