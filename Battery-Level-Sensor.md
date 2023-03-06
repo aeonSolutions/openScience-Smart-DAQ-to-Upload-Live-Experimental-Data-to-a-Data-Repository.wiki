@@ -43,7 +43,7 @@ So, the minimal and maximal values of battery voltage converted by a resistor di
 
 Retrieving value from ADC is pretty straightforward and well described in [official Espressif documentation](https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/adc.html). Let’s say we have the value from ADC in the variable called adc. Then the battery level calculation will look as follows:
 
-`
+```
 int calc_battery_percentage(int adc)
 {
     int battery_percentage = 100 * (adc - BATTERY_MIN_ADC) / (BATTERY_MAX_ADC - BATTERY_MIN_ADC);
@@ -54,6 +54,6 @@ int calc_battery_percentage(int adc)
         battery_percentage = 100;
     return battery_percentage;
 }
-`
+```
 
 To start measurement we have to enable a high level on the GPIO port connected to the BAT_ADC_EN line. Then the current battery level is read from ADC and converted to the percentage value. After the measurement is done, the GPIO port should be set to a low level to avoid battery drain through the divider.
