@@ -1,10 +1,14 @@
-The smart DAQ can be powered on two ports:
-- micro-USB port
-- SH 1.0 2pin connector
+The smart DAQ can be powered on three ports:
+- USB-C port with 5V 1000mA DC
+- SH 1.0mm 2-pin connector with 5V 1000mA DC
+- SH 1.0 3-pin connector for 4.2V LiPo Battery 
 
-Both accept DC voltage up to 5.0V 1A +-5%. 
 
-The SH 1.0 2-pin is suitable for custom power experimental setup installation. For instance to connect a LiPo 4.2V DC battery. 
+### Onboard LEDs
+ 
+<p align="center">
+<img stc="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/onboard_LED_schematic.jpg" height="450">
+</p>
 
 <br>
 <br> 
