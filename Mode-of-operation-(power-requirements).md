@@ -33,7 +33,7 @@ This means the LED is OFF when the device is being powered from the USB-C port, 
 
 #### Microprocessor RGB LED
 
-The microprocessor RGB LED is a 3 in 1 LED kind of LED:
+The microprocessor RGB LED is a 3 in 1 kind of LED:
 
 - The blue color LED is for connectivity in a visual manner;
 - The green color LED is for indicating successful modes of operation in a visual manner;
