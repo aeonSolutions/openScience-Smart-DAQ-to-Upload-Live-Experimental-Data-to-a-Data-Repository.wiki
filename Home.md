@@ -78,14 +78,14 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Setup and Configure the Firmware
+- Setup and Configure the Smart DAQ
   - [First Time Tunning the Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - [GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
-  - WIFI Setup
-  - Bluetooth & BLE Setup
-  - Configure the Type of Dataset File
-    - CSV file format
-    - SQLite database 
+  - Usage at the Research Laboratory
+    - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
+    - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
+    - [Apple iPad BLE Terminal App](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453)
+    - [Configure the Smart device using the BLE Terminal App]()
 
 <br>
 
@@ -95,6 +95,13 @@ Below is the index with all the information needed to start and deploy this smar
   - Other ADC Measurements Setup
   - I2C Setup for external sensor DAQ
   - board diagnostics serial stream over USB-C, Bluetooth or WIFI connection
+
+<br>
+
+ - Type of Dataset File Formats available on the Smart DAQ 
+    - CSV file format
+    - SQLite database 
+
 <br>
 
 - Setup LIVE Data Upload to a Datavserse Repository
@@ -103,7 +110,6 @@ Below is the index with all the information needed to start and deploy this smar
   - Admin authorizations
   - JSON validation of a new dataset upload
   - Dataset metadata stored on a repository
-
 
 <br>
 
