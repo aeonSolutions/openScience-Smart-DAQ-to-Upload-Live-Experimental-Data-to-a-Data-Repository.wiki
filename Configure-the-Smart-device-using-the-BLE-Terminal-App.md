@@ -1,3 +1,5 @@
+[Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki) >> Setup and Configure the Firmware >> Editing Configure the Smart device using the BLE Terminal App
+
 The following $GBRL style commands are available to set up, configure and view sensor data using any BLE terminal App on Google Play or the Apple Store.
 
 <br>
