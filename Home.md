@@ -80,7 +80,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 - Setup and Configure the Smart DAQ
   - [First Time using a Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
-  - [GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
+  - [List of available GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
   - Usage at the Research Laboratory
     - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
     - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
