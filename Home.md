@@ -85,7 +85,7 @@ Below is the index with all the information needed to start and deploy this smar
     - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
     - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
     - [Apple iPad BLE Terminal App](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453)
-    - [Configure the Smart device using the BLE Terminal App]()
+    - [Configure the Smart device using the BLE Terminal App](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Configure-the-Smart-device-using-the-BLE-Terminal-App)
 
 <br>
 
