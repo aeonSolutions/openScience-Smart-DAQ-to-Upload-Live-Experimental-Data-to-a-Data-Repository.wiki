@@ -16,7 +16,7 @@ During the day, at work hours, and during the night when all is dark.
 
 <br>
 
-### Collaborative Smart DAQ 
+### Smart DAQ Autonomous Cooperation
 
 **In the same batch and the same experiment**
 
