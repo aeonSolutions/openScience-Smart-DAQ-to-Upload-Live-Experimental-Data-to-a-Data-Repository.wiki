@@ -13,6 +13,8 @@ During the day, at work hours, and during the night when all is dark.
 
 ### Collaborative Smart DAQ 
 
+**In the same batch and the same experiment**
+
 Is also possible to set up many Smart DAQs to collaborate together autonomously.  For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
 
 - synchronization of collected data among each other, for instance, using the same Primary key as a common index for the different databases holding experimental data
@@ -22,7 +24,9 @@ This blockchain-like logic includes not only the fingerprint ID of the previous 
 
 This way recording experimental data have advantages over the current experimental data acquisition setup. The ability to upload experimental data in real-time, live, to a remote data repository, and assists remote researcher teams to do experimental data validation with the lowest latency only limited by technology constraints and network bandwidth usage at any given time (Time here is to be perceived in milliseconds). So any data forgery requires direct access when an experiential dataset is being uploaded, and also able to understand it and change it with the intent of changing any data values other than the factually measured and intended for the experimental setup.
 
+**In the same batch and different experiments**
 
+**With different batches in the same project**
 <br>
 <br>
 
