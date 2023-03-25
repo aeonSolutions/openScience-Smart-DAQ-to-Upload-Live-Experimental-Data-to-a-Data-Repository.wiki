@@ -20,6 +20,9 @@ Is also possible to set up many Smart DAQs to collaborate together autonomously.
 
 This blockchain-like logic includes not only the fingerprint ID of the previous data measurement but also all fingerprint IDs generated on all other specimens in the same experimental setup. An example, let's say a researcher has set up 3 specimens for a round of testing, each scheduled sensor data measured, on each of the 3 specimens, will include the sensor data itself with its unique fingerprint ID, and also all fingerprint IDs from the other 2 specimens from the current time-indexed measurement and also from the previous measurement. In total, for this particular example, with only 3 specimens, any sensor data, at any given time, will hold 6 Unique fingerprint IDs on every individual "experimental data block". For the case of a setup with 5 specimens, each sensor data block will hold 10 Unique fingerprint IDs. 
 
+This way recording experimental data have advantages over the current experimental data acquisition setup. The ability to upload experimental data in real-time, live, to the remote data repository assists remote researcher teams to do experimental data validation with the lowest latency and is only limited by technology constraints and network bandwidth usage at any given time. Time here is to be perceived in milliseconds. So any data forgery requires direct access when an experiential dataset being uploaded, and also be able to understand it and change it with the intent of causing other kinds of results, during analysis, later on, other than the factually measured and intended for the experimental setup.
+
+
 <br>
 <br>
 
