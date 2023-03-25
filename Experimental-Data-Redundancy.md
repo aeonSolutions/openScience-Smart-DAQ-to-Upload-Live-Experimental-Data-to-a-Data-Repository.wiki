@@ -24,7 +24,16 @@ This blockchain-like logic includes not only the fingerprint ID of the previous 
 
 This way recording experimental data have advantages over the current experimental data acquisition setup. The ability to upload experimental data in real-time, live, to a remote data repository, and assists remote researcher teams to do experimental data validation with the lowest latency only limited by technology constraints and network bandwidth usage at any given time (Time here is to be perceived in milliseconds). So any data forgery requires direct access when an experiential dataset is being uploaded, and also able to understand it and change it with the intent of changing any data values other than the factually measured and intended for the experimental setup.
 
+<br>
+
 **In the same batch and different experiments**
+Is also possible to link experimental data blocks collected from the same batch of specimens across different experimental setups:
+- Setup to start on the same date and time
+- Setup to start at different dates and times and with the same measurement interval
+ 
+For such cases, the recording of individual "experimental data blocks" will include a time-dependent index key, linking individual sensor data measurements, and also include all fingerprint IDs for the corresponding index key from each specimen across the different experimental setups. For a better understanding of what is previously said, consider 2 different experiments with the same batch of 5 specimens each. For this particular setup, each sensor data measurement is stored on its individual "data block" with its individual unique fingerprint ID will also include all unique fingerprint IDs from all specimens across the 2 experiments, a total o 10 fingerprint IDs. 
+
+This kind of data validation logic, using data redundancy and time-aware experimental data measurements, allows a researcher to present dataset files where sensor data is linked to any and all other experiments previously set up and linked to do data measurements from different experiments. This increases the trustworthiness of data stored in a public data repository while at the same allows remote researchers to program and automate experimental data linkage, leaving time for what is important. The data analysis. 
 
 **With different batches in the same project**
 <br>
