@@ -31,6 +31,12 @@ This way recording experimental data have advantages over the current experiment
 
 <br>
 
+<p align="center">
+<img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/3specimens.jpeg" width=450>
+</p>
+
+<br>
+
 **In the same batch and different experiments**
 
 Is also possible to link experimental data blocks collected from the same batch of specimens across different experimental setups:
