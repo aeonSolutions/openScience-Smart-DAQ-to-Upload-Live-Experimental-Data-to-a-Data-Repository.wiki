@@ -6,7 +6,7 @@ Communication with the smart device can be done using any open-source BLE termin
 
 <br>
 
-### Device GBRL commands
+### Device GBRL Commands
                     - $help $?                           - View available GBRL commands
                     - $history                           - Measurements History
                     - $wifi status                       - View WIFI status
