@@ -20,6 +20,24 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $debug errors  [on/off]            - Output only Error messages
 
 
+<br>
+
+### Dataverse Commands:
+                    -$dv server               - View Dataverse Server Address
+                    -$dv set server           - Set a new Dataverse Server Address
+                    -$dv port                 - View Dataverse Server Port
+                    -$dv set port             - Set a new Dataverse Server Port
+                    -$dv doi                  - View Dataset Persistant ID
+                    -$dv set doi              - Set a new Dataset Persistant ID
+                    -$dv id                   - View Dataset ID
+                    -$dv set ui               - Set a new upload Interval
+                    -$dv ui                   - View Dataset Upload Interval
+                    -$dv set id               - Set a new Dataset ID
+                    -$dv token                - View Dataverse API TOKEN
+                    -$dv set token            - Set a new Dataverse API TOKEN
+
+<br>
+
 ### BLE configuration
 __________________________________________________________
 
