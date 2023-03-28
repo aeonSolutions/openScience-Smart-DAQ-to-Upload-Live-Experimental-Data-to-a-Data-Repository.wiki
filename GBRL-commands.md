@@ -22,7 +22,7 @@ Communication with the smart device can be done using any open-source BLE termin
 
 <br>
 
-### Dataverse Commands:
+### Dataverse Commands
                     -$dv server               - View Dataverse Server Address
                     -$dv set server           - Set a new Dataverse Server Address
                     -$dv port                 - View Dataverse Server Port
