@@ -31,18 +31,18 @@ Communication with the smart device can be done using any open-source BLE termin
 <br>
 
 ### Dataverse Commands
-                    -$dv server               - View Dataverse Server Address
-                    -$dv set server           - Set a new Dataverse Server Address
-                    -$dv port                 - View Dataverse Server Port
-                    -$dv set port             - Set a new Dataverse Server Port
-                    -$dv doi                  - View Dataset Persistant ID
-                    -$dv set doi              - Set a new Dataset Persistant ID
-                    -$dv id                   - View Dataset ID
-                    -$dv set ui               - Set a new upload Interval
-                    -$dv ui                   - View Dataset Upload Interval
-                    -$dv set id               - Set a new Dataset ID
-                    -$dv token                - View Dataverse API TOKEN
-                    -$dv set token            - Set a new Dataverse API TOKEN
+                    - $dv server                                      - View Dataverse Server Address
+                    - $dv set server [access password] [server url]   - Set a new Dataverse Server Address
+                    - $dv port                                        - View Dataverse Server Port
+                    - $dv set port [access password] [port]           - Set a new Dataverse Server Port
+                    - $dv doi                                         - View Dataset Persistant ID
+                    - $dv set doi [access password] [persistant ID]   - Set a new Dataset Persistant ID
+                    - $dv id                                          - View Dataset ID
+                    - $dv set ui [access password] [time in min]      - Set a new upload Interval in min
+                    - $dv UI                                          - View Dataset Upload Interval
+                    - $dv set id [access password] [id]               - Set a new Dataset ID
+                    - $dv token [access password]                     - View Dataverse API TOKEN
+                    - $dv set token [access password]                 - Set a new Dataverse API TOKEN
 
 <br>
 
