@@ -19,6 +19,14 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $debug verbose  [on/off]           - Output all debug messages
                     - $debug errors  [on/off]            - Output only Error messages
 
+<br>
+
+### Onboard Sensors Commands
+                    - $ot                           - View Onboard Temperature data (°C/°F)
+                    - $oh                           - View Onboard Humidity data ( % )
+                    - $oa                           - View onboard acceleration data ( g )
+                    - $og                           - View Onboard Gyroscope data ( dps ) 
+                    - $om                           - View Microcontroller Temperature (°C/°F)
 
 <br>
 
