@@ -67,7 +67,7 @@ Below is the index with all the information needed to start and deploy this smar
   - [Input Linearity Curve for the DAC](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Input-Linearity-Curve-for-the-DAC)
   - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
   - [Electrical Resistance Temperature Calibration](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Electrical-Resistance-Temperature-Calibration)
-  - [Oversampling-&-Decimation]()
+  - [Oversampling-&-Decimation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Oversampling-&-Decimation)
 
 <br>
 
