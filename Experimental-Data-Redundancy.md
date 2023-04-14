@@ -70,8 +70,7 @@ Finally, this smart DAQ, allows the linkage of individual sensor data measuremen
 
 **Verification of the blockchain integrity**
 
-Verification of the blockchain integrity is made in parallel during an experimental campaign and using separate computing resources. It can be made on the Laptop/computer of the scientific researcher and all on a research team. As well as it can happen by the editorial staff of a journal when submitting  
-any communication related to all existing datasets in a data repository. 
+Verification of the blockchain integrity is made in parallel during an experimental campaign and using separate computing resources. It can be made on the Laptop/computer of the scientific researcher and all members of a research team. As well as it can happen to the editorial staff of a journal when submitting any communication related to all existing datasets in a data repository. 
 
 <br>
 <br>
