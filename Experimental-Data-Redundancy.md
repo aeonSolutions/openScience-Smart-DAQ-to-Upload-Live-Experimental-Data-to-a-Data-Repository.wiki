@@ -24,7 +24,7 @@ One possible way to improve the trustworthiness of experimental data collected f
 
 Another way to improve the trustworthiness of the experimental data collected is by uploading to the data repository all copies of a dataset including the one where data was collected from all smart DAQ devices connected. In this case, the data repository needs to verify incoming datasets by comparing previous and existing ones in the data repository with the newer just arrived. The data repository must be able to do verification of changes on the experimental data blockchain hashes among all dataset files previously downloaded and notify back to a smart DAQ when a mismatch is found.         
 
-**In the same batch and the same experiment**
+**DAQ Cooperation in the same batch and the same experiment**
 
 Is also possible to set up many Smart DAQs to collaborate together autonomously.  For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
 
@@ -43,7 +43,7 @@ This way recording experimental data have advantages over the current experiment
 
 <br>
 
-**In the same batch and different experiments**
+**DAQ Cooperation in the same batch and different experiments**
 
 Is also possible to link experimental data blocks collected from the same batch of specimens across different experimental setups:
 - Setup to start on the same date and time
@@ -51,17 +51,17 @@ Is also possible to link experimental data blocks collected from the same batch 
  
 For such cases, the recording of individual "experimental data blocks" will include a time-dependent index key, linking individual sensor data measurements, and also include all fingerprint IDs for the corresponding index key from each specimen across the different experimental setups. For a better understanding of what is previously said, consider 2 different experiments with the same batch of 5 specimens each. For this particular setup, each sensor data measurement is stored on its individual "data block" with its individual unique fingerprint ID will also include all unique fingerprint IDs from all specimens across the 2 experiments, a total o 10 fingerprint IDs. 
 
-This kind of data validation logic, using data redundancy and time-aware experimental data measurements, allows a researcher to present dataset files where sensor data is linked to any and all other experiments previously set up and linked to do data measurements. This increases the trustworthiness of data stored in a public data repository while at the same allows remote researchers to program and automate experimental data linkage. For instance in an Excel workbook or in a python script. 
+This kind of data validation logic, using data redundancy and time-aware experimental data measurements, allows a researcher to present dataset files where sensor data is linked to any and all other experiments previously set up and linked to do data measurements. This increases the trustworthiness of data stored in a public data repository while at the same allows remote researchers to program and automate experimental data linkage. For instance in an Excel workbook or in a Python script. 
 
 <br>
 
-**With different batches in the same project**
+**DAQ Cooperation with different batches in the same project**
 
-Is also possible to link experimental data blocks collected from different batches of specimens across different experimental setups. In all similar, if not equal, to what was described previously.
+It is also possible to link experimental data blocks collected from different batches of specimens across different experimental setups. In all similar, if not equal, to what was described previously.
 
 <br>
 
-**With different research projects**
+**DAQ Cooperation with different research projects**
 
 Finally, this smart DAQ, allows the linkage of individual sensor data measurements across different research projects, whether happening in the same physical laboratory or at different laboratory locations.  The same principles previously stated are applied. Individual Smart DAQs are set up and configured to exchange data autonomously, with the purpose of generating, storing, managing, and exchanging unique data fingerprint IDs from the different experimental data sources.  
 
