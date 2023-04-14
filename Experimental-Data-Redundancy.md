@@ -66,6 +66,7 @@ It is also possible to link experimental data blocks collected from different ba
 
 Finally, this smart DAQ, allows the linkage of individual sensor data measurements across different research projects, whether happening in the same physical laboratory or at different laboratory locations.  The same principles previously stated are applied. Individual Smart DAQs are set up and configured to exchange data autonomously, with the purpose of generating, storing, managing, and exchanging unique data fingerprint IDs from the different experimental data sources.  
 
+<br>
 
 **Verification of the blockchain integrity**
 
