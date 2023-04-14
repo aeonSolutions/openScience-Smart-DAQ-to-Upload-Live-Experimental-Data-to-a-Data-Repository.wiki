@@ -24,6 +24,7 @@ One possible way to improve the trustworthiness of experimental data collected f
 
 Another way to improve the trustworthiness of the experimental data collected is by uploading to the data repository all copies of a dataset including the one where data was collected from all smart DAQ devices connected. In this case, the data repository needs to verify incoming datasets by comparing previous and existing ones in the data repository with the newer just arrived. The data repository must be able to do verification of changes on the experimental data blockchain hashes among all dataset files previously downloaded and notify back to a smart DAQ when a mismatch is found.         
 
+<br>
 
 **DAQ Cooperation in the same batch and the same experiment**
 
