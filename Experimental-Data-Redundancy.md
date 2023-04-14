@@ -25,9 +25,6 @@ One possible way to improve the trustworthiness of experimental data collected f
 Another way to improve the trustworthiness of the experimental data collected is by uploading to the data repository all copies of a dataset including the one where data was collected from all smart DAQ devices connected. In this case, the data repository needs to verify incoming datasets by comparing previous and existing ones in the data repository with the newer just arrived. The data repository must be able to do verification of changes on the experimental data blockchain hashes among all dataset files previously downloaded and notify back to a smart DAQ when a mismatch is found.         
 
 
-**Verification of the blockchain integrity**
-
-
 **DAQ Cooperation in the same batch and the same experiment**
 
 Is also possible to set up many Smart DAQs to collaborate together autonomously.  For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
@@ -68,6 +65,11 @@ It is also possible to link experimental data blocks collected from different ba
 **DAQ Cooperation with different research projects**
 
 Finally, this smart DAQ, allows the linkage of individual sensor data measurements across different research projects, whether happening in the same physical laboratory or at different laboratory locations.  The same principles previously stated are applied. Individual Smart DAQs are set up and configured to exchange data autonomously, with the purpose of generating, storing, managing, and exchanging unique data fingerprint IDs from the different experimental data sources.  
+
+**Verification of the blockchain integrity**
+
+Verification of the blockchain integrity is made in parallel during an experimental campaign and using separate computing resources. It can be made on the Laptop/computer of the scientific researcher and all on a research team. As well as it can happen by the editorial staff of a journal when submitting  
+any communication related to all existing datasets in a data repository. 
 
 <br>
 <br>
