@@ -18,6 +18,8 @@ During the day, at work hours, and during the night when all is dark.
 
 ### Smart DAQ Autonomous Cooperation
 
+One possible way to improve the trustworthiness of experimental data collected from local sensors is to use redundant datasets. Each smart DAQ connected in a swarm-like manner will hold in real-time a copy of all other datasets on all devices it connects. Updated and verified on each new data measurement made and replicated across the swarm. This way, in case of external interference, is possible to identify if is one of a continuous nature or instead, it happened intermittently during the experimental campaign, by identifying mismatched data values between the current dataset and older datasets previously received from all other devices. 
+
 **In the same batch and the same experiment**
 
 Is also possible to set up many Smart DAQs to collaborate together autonomously.  For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
