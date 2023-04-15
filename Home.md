@@ -12,7 +12,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-## Index of contents
+## Index of Contents
 
 
 ### 12-bit Smart DAQ Device 
