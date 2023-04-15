@@ -80,7 +80,10 @@ ________________________________________________________________________
 
 ________________________________________________________________________
 
-### Firmware Code
+### Setup and Configure the Smart DAQ
+
+**Firmware Code**
+
   - Standard OEM Firmware Code
   - Custom Firmware Code
   - [Do Firmware Download for the First Time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
@@ -89,7 +92,7 @@ ________________________________________________________________________
 
 <br>
 
-### Setup and Configure the Smart DAQ
+**Setup and Configure the Smart DAQ**
 
   - [First Time using a Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - [List of available GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
