@@ -42,7 +42,7 @@ To the sensor data measurements collected at any given point in time, during an 
 - an onboard motion vector [x, y, z];
 - and an onboard yaw vector [x, y, z];
 
-This additional data string added to the experimental data hashed to generate a UNF that links the smart DAQ device with the experimental data record and adds specific environmental data reducing even further the possibility of data forgery. Added sensor data is time-dependent data, varying over time during an experiment.  Furthermore, it is included information about the motion/displacement of the smart DAQ itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.  
+This additional data string added to the experimental data hashed to generate a UNF enables linkage to the smart DAQ device with the experimental data record by adding specific environmental time-dependent data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it is included information about the motion/displacement of the smart DAQ itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.  
 
 <br>
 <br>
