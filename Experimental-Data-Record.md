@@ -1,4 +1,4 @@
-Logging of experimental data from connected sensors can happen using two dataset files format:
+Logging of experimental data from connected sensors can happen using two dataset file formats:
 
 - [Comma delimited CSV file type]();
 - [SQLite database file]();
