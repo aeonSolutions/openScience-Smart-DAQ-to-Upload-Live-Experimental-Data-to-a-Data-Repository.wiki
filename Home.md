@@ -45,6 +45,8 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
+________________________________________________________________________
+
 ### Sensors
 
 **Onboard Sensors**
@@ -75,6 +77,8 @@ Below is the index with all the information needed to start and deploy this smar
   - [Oversampling-&-Decimation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Oversampling-&-Decimation)
 
 <br>
+
+________________________________________________________________________
 
 ### Firmware Code
   - Standard OEM Firmware Code
@@ -130,6 +134,8 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
+________________________________________________________________________
+
 ### Experimental Data Logging and Storage
   - Types of Dataset File Formats available 
      - [CSV file format]()
@@ -140,6 +146,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
+________________________________________________________________________
 
 ### Access Remotely LIVE Experimental Data
   - MS Excel Power Query
