@@ -70,7 +70,8 @@ ________________________________________________________________________
 
 <br>
 
-### Calibration of Measurements
+**Calibration of Measurements**
+
   - [Input Linearity Curve for the DAC](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Input-Linearity-Curve-for-the-DAC)
   - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
   - [Electrical Resistance Temperature Calibration](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Electrical-Resistance-Temperature-Calibration)
