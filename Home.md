@@ -54,7 +54,9 @@ Below is the index with all the information needed to start and deploy this smar
 
 ________________________________________________________________________
 
-### Smart DAQ Device Hardware Specifications
+<br>
+
+### Smart DAQ Hardware Specifications
 
 **12-bit Smart DAQ Device**
 
