@@ -101,14 +101,11 @@ Below is the index with all the information needed to start and deploy this smar
 <br>
 
 - Experimental Data Logging and Storage
+  - Type of Dataset File Formats available on the Smart DAQ 
+     - [CSV file format]()
+     - [SQLite database]() 
   - [Experimental Data Record](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Record)
   - [Experimental Data Redundancy](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Redundancy)
-
-<br>
-
- - Type of Dataset File Formats available on the Smart DAQ 
-    - CSV file format
-    - SQLite database 
 
 <br>
 
