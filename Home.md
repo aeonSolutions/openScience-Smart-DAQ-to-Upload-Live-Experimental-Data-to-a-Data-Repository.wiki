@@ -15,13 +15,6 @@ Below is the index with all the information needed to start and deploy this smar
 ## Index of Contents
 
 
-### 12-bit Smart DAQ Device 
-  - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
-  - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
-
-<br>
-
-
 ### Data Measurements 
 
 **Data Measurements Accuracy**
@@ -61,9 +54,14 @@ Below is the index with all the information needed to start and deploy this smar
 
 ________________________________________________________________________
 
-<br>
+### Smart DAQ Device Hardware Specifications
 
-### Sensors
+**12-bit Smart DAQ Device**
+
+  - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
+  - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
+
+<br>
 
 **Onboard Sensors**
 
