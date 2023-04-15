@@ -4,5 +4,16 @@ This is necessary so any sensor data measurements made with this smart DAQ can b
 
 The Unique FingerPrint ID (UFPID) hash string is generated using the following data:
 
+- Local Date & Time [1];
+- Start Time [1];
+- Elapsed Time [1];
+- sensor data array [1...n];
+- onboard temperature [1];
+- onboard humidity [1];
+- MCU temperature [1];
+- onboard motion vector [x, y, z];
+- onboard yaw vector [x, y, z];
+
+
 <br>
 <br>
