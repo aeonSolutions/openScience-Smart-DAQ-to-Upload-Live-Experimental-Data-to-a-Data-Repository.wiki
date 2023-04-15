@@ -30,13 +30,13 @@ Below is the index with all the information needed to start and deploy this smar
   - [High-security Hardware Authentication for Secure and Unique Experimental Data Exchange](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/ATSHA204A-SHA-256-high-security-hardware-authentication-IC-for-secure-and-unique-experimental-data-exchange)
   - Automatic geolocation of experimental data origins using the wifi network it connects
   - Remote query of a device's setup at any time from a data repository server
-  - Swarm connectivity to other nearby Smart DAQ devices for experimental data redundancy and sharing (IoE - Internet of Everything) 
   - [Experimental Data Redundancy](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Redundancy)  
       - Experimental Data multiple Signing with multiple unique Fingerprint ID requests to other Smart DAQ devices:
       - from nearby devices on the same research project
       - from nearby devices in the same Laboratory
       - from nearby devices on the same campus
       - from devices located elsewhere (on the internet) and available to do experimental data signing (obtained from a list of devices registered in a public server)
+      - Swarm connectivity to other nearby Smart DAQ devices for experimental data redundancy and sharing (IoE - Internet of Everything) 
 
 <br>
 
