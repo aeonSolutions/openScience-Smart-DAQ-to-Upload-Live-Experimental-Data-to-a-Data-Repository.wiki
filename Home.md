@@ -14,20 +14,21 @@ Below is the index with all the information needed to start and deploy this smar
 
 ### Index of contents
 
-- 12-bit Smart DAQ Device 
+
+#### 12-bit Smart DAQ Device 
   - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
   - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
 
 <br>
 
-- Data Measurements Accuracy
+#### Data Measurements Accuracy
   - [12-Bit Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Accuracy-for-the-12-bit-Smart-DAQ)
   - 24-Bit Smart DAQ
   - Oversampling and Digitization Sampling Optimizations
 
 <br>
 
-- Data Integrity and Data Authenticity 
+#### Data Integrity and Data Authenticity 
   - [High-security Hardware Authentication for Secure and Unique Experimental Data Exchange](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/ATSHA204A-SHA-256-high-security-hardware-authentication-IC-for-secure-and-unique-experimental-data-exchange)
   - MD5 hash of the dataset file 
   - SQLite database to store measured experimental data
@@ -44,7 +45,10 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Onboard Sensors
+#### Sensors
+
+**Onboard Sensors**
+
   - Temperature & Humidity
     - [AHT20](https://s.click.aliexpress.com/e/_DFjrH2h) [[Datasheet with sensor specs](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0rq7Fmaf9AhXihP0HHeq_DosQFnoECBIQAQ&url=https%3A%2F%2Fcdn.sparkfun.com%2Fassets%2Fd%2F2%2Fb%2Fe%2Fd%2FAHT20.pdf&usg=AOvVaw0a1pZnJxq22eNOYSbZq72n)]
     - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
@@ -58,12 +62,13 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- External Sensors
+**External Sensors**
+
   - [List of External Sensors this Device is able to Connect](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Types-of-external-sensors-this-devices-is-able-to-connect)
 
 <br>
 
-- Calibration of Measurements
+#### Calibration of Measurements
   - [Input Linearity Curve for the DAC](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Input-Linearity-Curve-for-the-DAC)
   - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
   - [Electrical Resistance Temperature Calibration](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Electrical-Resistance-Temperature-Calibration)
@@ -71,7 +76,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Firmware Code
+#### Firmware Code
   - Standard OEM Firmware Code
   - Custom Firmware Code
   - [Do Firmware Download for the First Time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
@@ -80,7 +85,8 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Setup and Configure the Smart DAQ
+#### Setup and Configure the Smart DAQ
+
   - [First Time using a Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - [List of available GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
   - Usage at the Research Laboratory
@@ -91,7 +97,8 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Setup Hardware for LIVE Monitoring
+**Setup Hardware for LIVE Monitoring**
+
   - Setup Electrical Resistance Measurements
   - Setup Voltage Difference Measurements
   - Other ADC Measurements Setup
@@ -100,7 +107,30 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Experimental Data Logging and Storage
+**Setup LIVE Data Upload to a Datavserse Repository**
+
+  - [API Token](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/API-Token)
+  - [Dataset Persistent Identification](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Dataset-Persistent-Identification)
+  - Admin authorizations
+  - JSON validation of a new dataset upload
+  - Dataset metadata stored on a repository
+
+<br>
+
+**Connect Multiple DAQ devices for the same Experimental Setup / Project**
+
+  - Experimental Data sharing across nearby Connected Devices on the same Experimental Setup / Project
+
+<br>
+
+**Connect DAQ Devices with other Experimental Setups / Other Projects**
+
+  - Configure Data Sharing
+  - Manage Connections to other nearby Devices in a Laboratory  
+
+<br>
+
+#### Experimental Data Logging and Storage
   - Types of Dataset File Formats available 
      - [CSV file format]()
      - [SQLite database]() 
@@ -110,28 +140,8 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-- Setup LIVE Data Upload to a Datavserse Repository
-  - [API Token](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/API-Token)
-  - [Dataset Persistent Identification](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Dataset-Persistent-Identification)
-  - Admin authorizations
-  - JSON validation of a new dataset upload
-  - Dataset metadata stored on a repository
 
-<br>
-
-- Connect Multiple DAQ devices for the same Experimental Setup / Project 
-  - Experimental Data sharing across nearby Connected Devices on the same Experimental Setup / Project
-
-<br>
-
-- Connect DAQ Devices with other Experimental Setups / Other Projects
-  - Configure Data Sharing
-  - Manage Connections to other nearby Devices in a Laboratory  
-
-
-<br>
-
-- Access Remotely LIVE Experimental Data
+#### Access Remotely LIVE Experimental Data
   - MS Excel Power Query
   - Jupiter Notebooks
   - Python Code
