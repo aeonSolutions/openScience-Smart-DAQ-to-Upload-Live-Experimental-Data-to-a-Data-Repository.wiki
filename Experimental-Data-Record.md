@@ -1,7 +1,7 @@
 Logging of experimental data from connected sensors can happen using two dataset files format:
 
-- comma delimited CSV file type;
-- SQLite database file;
+- [Comma delimited CSV file type]();
+- [SQLite database file]();
 
 All sensor data configured for measurements during an experiment is stored on the dataset file. On each new sensor data record creation the smart DAQ automatically appends the following data fields:
 
