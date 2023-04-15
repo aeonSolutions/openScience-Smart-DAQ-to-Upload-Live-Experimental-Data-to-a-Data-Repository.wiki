@@ -1,4 +1,4 @@
-### A brief history of how an idea of a smart device turned into an Open Science Project
+## A brief history of how an idea of a smart device turned into an Open Science Project
 
  The initial idea for a smart device able to do live data measurements happened during an informal Google Meet meeting, first with [Alexandre S. Vargas](https://www.facebook.com/profile.php?id=100014014782880), next with [Carlos Jesus](https://www.linkedin.com/in/carlos-jesus-b2099b1b7/) on WhatsApp voice and later with [Gihad Mohamad](https://www.linkedin.com/in/gihad-mohamad-73277b46/) and [Liseane Thives](https://www.linkedin.com/in/liseane-thives-39862b3a/) also on Google meet. All meetings happened over the course of 2020 and 2021, amidst Covid19 and lockdown. During those days we also got the time and opportunity to record an informal podCast about [current trends and technology in the construction industry](https://studio.youtube.com/video/xDHdV8-RLlY/edit) where we talked about concerns and challenges scientific research in civil engineering faces, in particular excesses of automation.
   
@@ -12,23 +12,23 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-### Index of contents
+## Index of contents
 
 
-#### 12-bit Smart DAQ Device 
+### 12-bit Smart DAQ Device 
   - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
   - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
 
 <br>
 
-#### Data Measurements Accuracy
+### Data Measurements Accuracy
   - [12-Bit Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Accuracy-for-the-12-bit-Smart-DAQ)
   - 24-Bit Smart DAQ
   - Oversampling and Digitization Sampling Optimizations
 
 <br>
 
-#### Data Integrity and Data Authenticity 
+### Data Integrity and Data Authenticity 
   - [High-security Hardware Authentication for Secure and Unique Experimental Data Exchange](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/ATSHA204A-SHA-256-high-security-hardware-authentication-IC-for-secure-and-unique-experimental-data-exchange)
   - MD5 hash of the dataset file 
   - SQLite database to store measured experimental data
@@ -45,7 +45,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-#### Sensors
+### Sensors
 
 **Onboard Sensors**
 
@@ -68,7 +68,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-#### Calibration of Measurements
+### Calibration of Measurements
   - [Input Linearity Curve for the DAC](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Input-Linearity-Curve-for-the-DAC)
   - [Voltage-Temperature Drift curve for the voltage reference sensor](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Voltage-Reference-Sensor-Calibration)
   - [Electrical Resistance Temperature Calibration](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Electrical-Resistance-Temperature-Calibration)
@@ -76,7 +76,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-#### Firmware Code
+### Firmware Code
   - Standard OEM Firmware Code
   - Custom Firmware Code
   - [Do Firmware Download for the First Time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
@@ -85,7 +85,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-#### Setup and Configure the Smart DAQ
+### Setup and Configure the Smart DAQ
 
   - [First Time using a Smart DAQ](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/First-time-running-the-smart-DAQ)
   - [List of available GBRL $ commands](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/GBRL-commands)
@@ -130,7 +130,7 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
-#### Experimental Data Logging and Storage
+### Experimental Data Logging and Storage
   - Types of Dataset File Formats available 
      - [CSV file format]()
      - [SQLite database]() 
@@ -141,7 +141,7 @@ Below is the index with all the information needed to start and deploy this smar
 <br>
 
 
-#### Access Remotely LIVE Experimental Data
+### Access Remotely LIVE Experimental Data
   - MS Excel Power Query
   - Jupiter Notebooks
   - Python Code
@@ -149,7 +149,7 @@ Below is the index with all the information needed to start and deploy this smar
 <br>
 
 
-#### Open Science elsewhere
+### Open Science elsewhere
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Data-Repositories)
 - [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
