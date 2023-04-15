@@ -16,7 +16,7 @@ An artificial” [list of sample UNFs](https://raw.githubusercontent.com/IQSS/UN
 
 <br>
 
-## Custom Implementation of a UNF
+### Custom Implementation of a UNF
 
 Dataverse's UNF is a step forward in the Verification of Scientific Data, however, additional verification is required for the data measurements themselves. The actual data origins from the Data Acquisition Device were actual measurements and transformed into an experimental data record. 
 
@@ -33,6 +33,7 @@ The Unique FingerPrint ID (UFPID) hash string generated on the proposed Smart DA
 - onboard yaw vector [x, y, z];
 
 <br> 
+
 To the sensor data measurements collected at any given point in time, during an experiment, are also added:
 
 - two environment data values, characteristic of the environment where the experiment is running. The onboard Temperature and Onboard Humidity;
