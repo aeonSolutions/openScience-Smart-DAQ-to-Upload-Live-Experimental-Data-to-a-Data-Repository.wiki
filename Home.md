@@ -44,7 +44,7 @@ Below is the index with all the information needed to start and deploy this smar
 **Experimental Data Logging and Storage**
 
   - Types of Dataset File Formats available 
-     - [Comma Delimited CSV Dataset](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Comma-Delimited-Dataset-File)
+     - [Comma-separated Values Dataset](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Comma-separated-Values-Dataset-File)
      - [SQLite database](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/SqLite-Database)
   - [Experimental Data Record](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Record)
      - Blockchain-like data storage and exchange of experimental data collected
