@@ -1,7 +1,8 @@
 Logging of experimental data from connected sensors can happen using two dataset file formats:
 
-- [Comma delimited CSV file type]();
-- [SQLite database file]();
+- [Comma-separated Values Dataset](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Comma-separated-Values-Dataset-File)
+- [SQLite database](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/SqLite-Database)
+
 
 All sensor data configured for measurements during an experiment is stored on the dataset file. On each new sensor data record creation the smart DAQ automatically appends the following data fields:
 
