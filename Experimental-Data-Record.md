@@ -17,3 +17,6 @@ All sensor data configured for measurements during an experiment is stored on th
 - onboard yaw vector [x, y, z];
 - Unique FingerPrint ID (UFPID) [1];
 - Previous record Unique FingerPrint ID (UFPID) [1];
+
+<br>
+<br>
