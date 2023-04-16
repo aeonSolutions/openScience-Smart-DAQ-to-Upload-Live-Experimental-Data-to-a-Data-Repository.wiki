@@ -37,6 +37,7 @@ Below is the index with all the information needed to start and deploy this smar
       - from nearby devices on the same campus
       - from devices located elsewhere (on the internet) and available to do experimental data signing (obtained from a list of devices registered in a public server)
       - Swarm connectivity to other nearby Smart DAQ devices for experimental data redundancy and sharing (IoE - Internet of Everything) 
+  - [Unique FingerPrint ID (UFPID)](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Unique-FingerPrint-ID-(UFPID))
 
 <br>
 
@@ -47,7 +48,7 @@ Below is the index with all the information needed to start and deploy this smar
      - [SQLite database]() 
   - [Experimental Data Record](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Record)
      - Blockchain-like data storage and exchange of experimental data collected
-  - [Unique FingerPrint ID (UFPID)](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Unique-FingerPrint-ID-(UFPID))
+
 
 ________________________________________________________________________
 
