@@ -16,7 +16,7 @@ All sensor data configured for measurements during an experiment is stored on th
 - onboard motion vector [x, y, z];
 - onboard yaw vector [x, y, z];
 - [Unique FingerPrint ID (UFPID)](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Unique-FingerPrint-ID-(UFPID)) [1];
-- Previous record Unique FingerPrint ID (UFPID) [1];
+- Unique FingerPrint ID (UFPID) from the previous data record [1];
 
 <br>
 <br>
