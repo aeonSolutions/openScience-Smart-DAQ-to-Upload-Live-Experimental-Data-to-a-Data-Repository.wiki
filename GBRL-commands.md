@@ -10,6 +10,7 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $help $?                           - View available GBRL commands
                     - $ver                               - Device Firmware Version
                     - $firmware update                   - Update the Device with a newer Firmware
+                    - $firmware cfg [on/auto/manual]     - Configure Firmware updates
                     - $set dn [name]                     - Set device BLE name (max 20 chars)
                     - $set pwd [password]                - Set device access password
                     - $history                           - Measurements History
