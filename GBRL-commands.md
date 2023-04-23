@@ -30,6 +30,7 @@ Communication with the smart device can be done using any open-source BLE termin
 <br>
 
 ### Onboard Sensors Commands
+                    - sensor port [on/off]          - Enable/ Disable Power on External Ports
                     - $ot                           - View Onboard Temperature data (°C/°F)
                     - $oh                           - View Onboard Humidity data ( % )
                     - $oa                           - View onboard acceleration data ( g )
