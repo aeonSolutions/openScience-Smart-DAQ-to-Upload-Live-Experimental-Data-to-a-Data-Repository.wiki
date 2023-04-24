@@ -55,6 +55,17 @@ Communication with the smart device can be done using any open-source BLE termin
 
 <br>
 
+## Wireless Connectivity
+
+On the first boot, the smart device has configured a default WIFI SSID and password. The credentials are SSID `"SCC WIFI"` and password `"1234567890"`.
+This default wifi network can be deleted with the command `$wifi clear`. This device allows up to 5 WIFI networks connected simultaneously. To add and configure a WIFI network type the command `$wifi ssid` on the Serial Terminal app (BLE/ USB). See Device GBRL commands above for more. 
+
+## Factory Reset
+
+Is possible to do a factory reset on the smart device. On the Serial Terminal app (BLE/USB) use the command `$settings reset`. This will restore all factory settings values including the default WIFI Network`"SCC WIFI"`.See Device GBRL commands above for more. 
+
+<br>
+
 ### BLE configuration
 __________________________________________________________
 
