@@ -31,6 +31,7 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $wifi networks                     - View configured WIFI networks
                     - $wifi ssid [network name]          - Add WIFI Network
                     - $wifi clear                        - Clear WIFI credentials
+                    - $wifi default                      - Enable "SCC WIFI" default SSID Network (pass: "1234567890" )
 
                     - $set dn [name]                     - Set device BLE name (max 20 chars)
                     - $view dn                           - View device BLE name
