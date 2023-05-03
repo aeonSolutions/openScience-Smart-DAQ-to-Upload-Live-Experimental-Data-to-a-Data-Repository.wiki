@@ -10,12 +10,13 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $help $?                           - View available GBRL commands
                     - $ver                               - Device Firmware Version
                     - $uid                               - This Smart Device Unique Serial Number
+                    - $sleep [on/off]                    - Enable/disable device sleep (save battery power)
+
                     - $firmware update                   - Update the Device with a newer Firmware
                     - $firmware cfg [on/auto/manual]     - Configure Firmware updates
                     - $dt                                - Device Time
                     - $settings reset                    - reset Settings to Default values
                     - $set pwd [password]                - Set device access password
-
 
                     - $dt                                - Device Time
                     - $debug [on/off] [ble/ uart / all]  - Output Debug
