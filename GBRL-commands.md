@@ -11,6 +11,7 @@ Communication with the smart device can be done using any open-source BLE termin
                     - $ver                               - Device Firmware Version
                     - $uid                               - This Smart Device Unique Serial Number
                     - $sleep [on/off]                    - Enable/disable device sleep (save battery power)
+                    - $sleep status                      - View current device sleep status 
 
                     - $firmware update                   - Update the Device with a newer Firmware
                     - $firmware cfg [on/auto/manual]     - Configure Firmware updates
