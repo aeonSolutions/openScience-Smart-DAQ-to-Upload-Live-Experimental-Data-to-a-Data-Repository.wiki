@@ -28,7 +28,7 @@ Communication with the smart device can be done using any open-source BLE termin
 
 <br>
 
-### Device GBRL Commands
+### Device Connectivity Commands
                     - $wifi status                       - View WIFI status
                     - $wifi networks                     - View configured WIFI networks
                     - $wifi ssid [network name]          - Add WIFI Network
@@ -37,6 +37,9 @@ Communication with the smart device can be done using any open-source BLE termin
 
                     - $set dn [name]                     - Set device BLE name (max 20 chars)
                     - $view dn                           - View device BLE name
+
+                    - $geo info                          - View Geo-location data information (requires a WIFI connection)
+
 <br>
 
 ### Onboard Sensors Commands
