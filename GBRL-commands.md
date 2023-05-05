@@ -41,6 +41,8 @@ Communication with the smart device can be done using any open-source BLE termin
 
 ### Onboard Sensors Commands
                     - sensor port [on/off]          - Enable/ Disable Power on External Ports
+                    - $ms view                      - View motion detection sensitivity
+                    - $ms set [0;1]                 - Set motion detection sensitivity
                     - $ot                           - View Onboard Temperature data (°C/°F)
                     - $oh                           - View Onboard Humidity data ( % )
                     - $oa                           - View onboard acceleration data ( g )
