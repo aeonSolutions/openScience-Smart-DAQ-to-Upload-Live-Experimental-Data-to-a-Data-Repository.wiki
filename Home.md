@@ -70,6 +70,7 @@ ________________________________________________________________________
     - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
   - Accelerometer & Gyroscope
     - [LSM6DS3](https://s.click.aliexpress.com/e/_DeH0zw7) [[Datasheet with sensor specs](https://content.arduino.cc/assets/st_imu_lsm6ds3_datasheet.pdf)]
+    - [Functionalities implemented]()
   - Voltage Reference
     - [MCP1525](https://s.click.aliexpress.com/e/_DDJd3pP) [[Datasheet with sensor specs](http://ww1.microchip.com/downloads/en/devicedoc/21653c.pdf)]
   - Luminosity Intensity
