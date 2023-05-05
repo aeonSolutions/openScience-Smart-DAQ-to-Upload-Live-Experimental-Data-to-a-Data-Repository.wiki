@@ -1,4 +1,4 @@
-the OEM firmware code has implemented functionality to detect unauthorized handling of a specimen. For instance, pick it up and put it back on the same place.
+the OEM firmware code has implemented functionality to detect unauthorized handling of a specimen. For instance, pick it up and put it back in the same place.
 
 To adjust the motion detection functionality one can use the following `$GBRL commands` :
 
