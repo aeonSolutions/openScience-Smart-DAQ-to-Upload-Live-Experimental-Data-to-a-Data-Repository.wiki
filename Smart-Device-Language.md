@@ -2,7 +2,7 @@ The Smart Concrete Curing Monitor device has the ability to download and install
 
 <br>
 
-**Smart Device Language Pack Instalation**
+**Smart Device Language Pack Installation**
 
 To install another language into the smart device is required first the device to be configured and connected to a WIFI network with internet connectivity.  To download the language of your choice, on the serial terminal app type the following GBRL command:
 
@@ -16,7 +16,7 @@ Ensure the country code is a valid [ISO 3166 country code](https://en.wikipedia.
 
 <br>
 
-During installation, the smart device will make a request to GitHub to download 2 files. One is located in the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the second is located in the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository. 
+During installation, the smart device will make a request to GitHub to download 2 files. One is located in the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the second is located in the [translation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/translation) folder of this repository. 
 
 <br>
 
@@ -30,9 +30,9 @@ After the installation of a language pack, the language will be available to sel
 
 **Language Packs availability**
 
-The smart device will display an error when a specific language pack is not available. However, when that's the case, one can create one easily by downloading any other language pack file, one located in the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the second located in the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository.  
+The smart device will display an error when a specific language pack is not available. However, when that's the case, one can create one easily by downloading any other language pack file, one located in the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the second located in the [translation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository) folder of this repository.  
 
-After manually downloading the 2 language files available and of choice,  one can open the files on a text editor such as Notepad and do a translation of the text contents shown. The files are JSON files, meaning any JSON editor is able to open, edit and parse its content too.  Below is an example of how it looks like inside each language file:
+After manually downloading the 2 language files available and of choice,  one can open the files on a text editor such as Notepad and do a translation of the text contents shown. The files are JSON files, meaning any JSON editor is able to open, edit and parse its content too. Below is an example of how it looks like inside each language file:
 
 ```json
 {
@@ -119,7 +119,7 @@ one just needs to do the translation on the right side. The text highlighted in 
 
 **How to manually upload a language pack file**
 
-The final task required is to upload the new, non-existent, language file directly into the corresponding repository. The `base language` file needs to be uploaded to the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the other needs to be uploaded to the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository.  
+The final task required is to upload the new, non-existent, language file directly into the corresponding repository. The `base language` file needs to be uploaded to the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the other needs to be uploaded to the [translation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/translation) folder of this repository.  
 
 <br>
 
@@ -129,7 +129,7 @@ To manually upload the `base language` pack file, open the [translation](https:/
   <img src="https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/blob/main/media/github_fileupload.png" height=150>
 </p>
 
-To manually upload the second language pack file, open the  [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository and select on the top right menu the option "Add a file" >> "Upload files".
+To manually upload the second language pack file, open the  [translation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/translation) folder of this repository and select on the top right menu the option "Add a file" >> "Upload files".
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/media/github_file_upload.png" height=150>
