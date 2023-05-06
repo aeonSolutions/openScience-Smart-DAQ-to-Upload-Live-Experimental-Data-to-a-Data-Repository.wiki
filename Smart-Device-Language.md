@@ -132,7 +132,7 @@ To manually upload the `base language` pack file, open the [translation](https:/
 To manually upload the second language pack file, open the  [translation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/translation) folder of this repository and select on the top right menu the option "Add a file" >> "Upload files".
 
 <p align="center">
-  <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/media/github_file_upload.png" height=150>
+  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/github_file_upload_.png" height=150>
 </p>
 
 **When all 2 files are uploaded to the respective translation folder of each repository, the language pack you uploaded is immediately available to be installed on the smart device you have, following the procedure described earlier.** 
