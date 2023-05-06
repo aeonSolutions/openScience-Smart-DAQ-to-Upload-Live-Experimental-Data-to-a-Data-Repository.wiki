@@ -1,4 +1,4 @@
-The Smart Concrete Curing Monitor device has the ability to download and install other languages other than the default English language that is installed. 
+The Smart SWARM Data Acquisition Device has the ability to download and install other languages other than the default English language that is installed. 
 
 <br>
 
