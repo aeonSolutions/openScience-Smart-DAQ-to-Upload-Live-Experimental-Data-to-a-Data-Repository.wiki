@@ -12,6 +12,16 @@ Below is the index with all the information needed to start and deploy this smar
 
 <br>
 
+### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png) Status
+  The 12-Bit Smart DAQ is now Fully operational.
+  
+  <p align="center">
+<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+
+</p>
+
+<br>
+
 ## Index of Contents
 
 
