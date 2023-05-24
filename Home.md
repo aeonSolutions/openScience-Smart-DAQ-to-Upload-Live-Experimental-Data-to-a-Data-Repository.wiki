@@ -73,6 +73,13 @@ ________________________________________________________________________
 
 <br>
 
+**24-bit Smart DAQ Device**
+
+  - [Hardware Specifications]() [soon]
+  - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
+
+<br>
+
 **Onboard Sensors**
 
   - Temperature & Humidity
