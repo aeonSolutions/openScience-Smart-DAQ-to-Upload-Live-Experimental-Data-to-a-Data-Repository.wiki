@@ -4,7 +4,7 @@
   
  Early concept versions of this smart DAQ were simple component assemblies of ready-to-buy and install modules for the Arduino Nano series. Finally, I decided to put my effort into it and design from the ground up a new layout PCB using the well-known ESP32 microcontroller from [ExpressIF systems](https://www.espressif.com). For the next (almost) 2 years, the PCB design and initial concept went through many changes and revisions before it matured into the current state of development.  March 2023 PCB revision, utilizes a Tensilica XTensa LX7 32bit MCU with the capability to store locally up to 4GB of data. It is capable of LIVE experimental data measurements, storing them with a blockchain-like **unique FingerPrint ID**. Do LIVE dataset uploads to a data repository, in particular into a [dataverse](https://dataverse.org) (compatibility with other open repositories will be added in the future) In such a way never seen before. 
 
-Technologies being developed are all based on OPEN guidelines and work methodologies and include, for instance, experimental data redundancy as a form of do remote data validation.  
+Technologies being developed are all based on OPEN guidelines and work methodologies and include, for instance, experimental data redundancy as a form of remote data validation.  
 
 If you like this open science project, consider contributing by [raising an issue](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/issues), here on GitHub, or [sponsoring](https://github.com/sponsors/aeonSolutions) it with a small donation. If nothing else for a [cup of coffee](https://www.buymeacoffee.com/migueltomas) or a [slice of pizza](https://www.buymeacoffee.com/migueltomas). Thank you.
 
@@ -64,7 +64,7 @@ ________________________________________________________________________
 
 <br>
 
-### Smart DAQ Hardware Specifications
+### Smart DAQ Specifications
 
 **12-bit Smart DAQ Device**
 
