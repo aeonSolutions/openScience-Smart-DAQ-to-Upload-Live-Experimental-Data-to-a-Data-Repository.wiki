@@ -34,6 +34,14 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
   - TEMT6000 Luminosity Sensor;
   - SOT 23-3 reference voltage sensor;
 
+<br>
+
+- Connectivity
+  - 2.4GHz WIFI
+  - Bluetooth & BLE
+  - USB-C serial communication
+  - JTAG debugger connector
+  - Serial UART connector
 
 <br>
 
