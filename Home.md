@@ -117,7 +117,7 @@ ________________________________________________________________________
 
 **Firmware Code**
 
-  - Standard OEM Firmware Code
+  - [Standard OEM Firmware Code](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Standard-OEM-Firmware-code)
   - Custom Firmware Code
   - [Do Firmware Download for the First Time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
   - Do Over the Air (OTA) Firmware Update
