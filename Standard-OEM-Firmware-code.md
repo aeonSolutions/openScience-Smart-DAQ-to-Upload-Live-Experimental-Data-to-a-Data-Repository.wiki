@@ -1,3 +1,9 @@
+The standard OEM firmware code is available [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/releases) on the repository for anyone to download and use. It can be installed using 
+- the onboard UART SH 8-pin connector
+- Over the Air (OTA) using a WIFI network with internet connectivity
+
+<br>
+
 ### Partition Table for hardware with 16MB Flash SPI onboard
 
 ```
