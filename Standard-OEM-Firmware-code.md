@@ -6,6 +6,8 @@ The standard OEM firmware code is available [here](https://github.com/aeonSoluti
 
 ### Partition Table for hardware with 16MB Flash SPI onboard
 
+The 16MB version of the hardware electronics has available approx. 8Mb of local storage. Below is the partition table required.
+
 ```
 # Name,   Type, SubType,  Offset,   Size,  Flags
 nvs,      data, nvs,      0x9000,   0x5000,
