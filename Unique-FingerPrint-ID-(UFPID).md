@@ -31,6 +31,7 @@ The Unique FingerPrint ID (UFPID) hash string generated on the proposed Smart DA
 - MCU temperature [1];
 - onboard motion vector [x, y, z];
 - onboard yaw vector [x, y, z];
+- Geo-location data (external IP address and geo-location coordinate resolution from an external public website)  
 
 <br> 
 
