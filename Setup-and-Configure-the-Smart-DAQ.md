@@ -1,3 +1,5 @@
+[Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>  Setup and Configure the Smart DAQ
+
 ### Setup and Configure the Smart DAQ
 
 **Firmware Code**
