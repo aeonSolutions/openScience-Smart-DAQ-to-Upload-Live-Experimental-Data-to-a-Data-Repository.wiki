@@ -63,8 +63,6 @@ This page describes all hardware specifications for the 02-2023 revision.
 
 <br>
 
-## IO pinout
-
 ### 1.69" TFT LCD Display with a resolution of 320x280 px 
 - Pad 1  : GND
 - Pad 2  : GND
