@@ -1,3 +1,6 @@
+[Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >> Smart DAQ Specifications >>
+12bit Smart DAQ Hardware Specifications
+
 The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the following:
 
 - [Hardware revision "04-2023](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-04-2023)
