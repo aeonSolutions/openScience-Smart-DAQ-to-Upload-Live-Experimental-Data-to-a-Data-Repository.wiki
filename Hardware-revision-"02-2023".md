@@ -65,7 +65,7 @@ This page describes all hardware specifications for the 02-2023 revision.
 
 ## IO pinout
 
-#### 1.69" TFT LCD Display with a resolution of 320x280 px 
+### 1.69" TFT LCD Display with a resolution of 320x280 px 
 - Pad 1  : GND
 - Pad 2  : GND
 - Pad 3  : MCU IO 9
@@ -79,17 +79,34 @@ This page describes all hardware specifications for the 02-2023 revision.
 - Pad 11 : MCU IO 33
 - Pad 12 : GND
 
-#### Onboard status RGB LED
+<br>
+
+### Onboard status RGB LED
   - RED       : MCU IO 24 CH 7
   - LED_BLUE  : MCU IO 13 CH 2
   - LED_GREEN : MCU IO 14 CH 3
 
-#### Channel 1 & 2
+<br>
+
+### Channel 1 & 2
 - Connector Power: MCU IO 2
+- Voltage Reference: MCU IO 7
   
 - Channel 1 ADC: MCU IO 6
+  - 3 pins JST SH 1.0mm connector: 3.31V DC , GND, ADC
 
-- Voltage Reference: MCU IO 7
- 
-#### Battery Level
+- Channel 2 I2C: MCU IO 8 (SDA); MCU IO 9 (SCK)
+  - 4 pins JST SH 1.0mm connector : SDA, SCK, 3.31V DC, GND
+
+<br>
+
+### Power Source
+
+#### Battery
 - Battery Level : MCU IO 8
+
+- 2x 2-pin battery JST SH 1.0mm connector
+  - Max input 5.0V DC
+
+#### USB-C connector
+standard 5.0V DC USB-C connector, max 1A
