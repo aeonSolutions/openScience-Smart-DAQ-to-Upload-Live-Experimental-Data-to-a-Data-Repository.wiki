@@ -58,3 +58,26 @@ This page describes all hardware specifications for the 04-2023 revision.
   - 1.69" TFT LCD Display with a resolution of 320x280 px 
 
 <br>
+
+### Channel 1 & 2
+- Connector Power: MCU IO ??
+- Voltage Reference: MCU IO ??
+  
+- Channel 1 ADC: MCU IO ??
+  - 3 pins JST SH 1.0mm connector: 3.31V DC , GND, ADC
+
+- Channel 2 I2C: MCU IO 8 (SDA); MCU IO 9 (SCK)
+  - 4 pins JST SH 1.0mm connector : SDA, SCK, 3.31V DC, GND
+
+<br>
+
+### Power Source
+
+#### Battery
+- Battery Level : MCU IO ??
+
+- 2x 2-pin battery JST SH 1.0mm connector
+  - Max input 5.0V DC
+
+#### USB-C connector
+standard 5.0V DC USB-C connector, max 1A
