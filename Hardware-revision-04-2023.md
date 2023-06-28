@@ -1,3 +1,4 @@
+This page describes all hardware specifications for the 04-2023 revision.
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   -	RISC V ultra-low power co-processor
