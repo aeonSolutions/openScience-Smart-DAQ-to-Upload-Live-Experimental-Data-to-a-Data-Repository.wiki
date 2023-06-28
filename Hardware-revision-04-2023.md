@@ -40,7 +40,6 @@ This page describes all hardware specifications for the 04-2023 revision.
   - 2.4GHz WIFI
   - Bluetooth & BLE
   - USB-C serial communication
-  - JTAG debugger connector
   - Serial UART connector
 
 <br>
