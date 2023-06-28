@@ -1,6 +1,62 @@
 This page describes all hardware specifications for the 02-2023 revision. 
 
-### IO pinout
+
+- QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
+  -	RISC V ultra-low power co-processor
+  - 512Kb RAM (PSRAM max 1 Gb);
+  - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
+  - 2.4GHz ISM wireless connectivity;
+  - Up to 118 12bit ADC Multiplexed DAQ channels;
+
+<br>
+
+- Onboard Storage:
+  - 8Mb
+
+<br>
+
+- Authentication & Security:
+  - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
+
+<br>
+
+- Power management
+  - DFN-6 AUR9718/ST1S09 high efficiency step-down 3.3V 1.5A DC converter;
+  - CN3065 4.2V Lipo Battery Management System
+  - USB-C connection for 5.0V 1.0A power supply from any power charger found on smartphones or tablets.
+  - JST SH 2 pin 1.0mm for specific power supply applications (3.3V to 5.0V 1.0A DC)    
+
+<br>
+
+- Onboard sensors:
+  - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
+  - DFN-8 AHT20 humidity sensor;
+  - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
+  - SOT 23-3 reference voltage sensor;
+
+<br>
+
+- Connectivity
+  - 2.4GHz WIFI
+  - Bluetooth & BLE
+  - USB-C serial communication
+  - Serial UART connector
+
+<br>
+
+- External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
+  -  1x I2C pin terminal connector (4 pin)
+  -  1x ADC 12 to 16bit (with oversampling & digitization) digital terminal connector (3 pin)
+  -  1x ADC Ohmmeter connection with 12 to 16bit (with oversampling & digitization) with manual scale selection via dip switch
+ 
+<br>
+
+## Display
+  - 1.69" TFT LCD Display with a resolution of 320x280 px 
+
+<br>
+
+## IO pinout
 
 #### 1.69" TFT LCD Display with a resolution of 320x280 px 
 - Pad 1  : GND
