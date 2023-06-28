@@ -1,3 +1,6 @@
+[Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >> [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) >>
+12bit Smart DAQ Hardware Specifications >> Hardware revision 04-2023
+
 This page describes all hardware specifications for the 04-2023 revision.
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
