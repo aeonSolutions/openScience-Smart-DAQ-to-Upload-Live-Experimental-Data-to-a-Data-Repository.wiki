@@ -12,7 +12,8 @@ In the link [here](https://dataverse.org/publications) the reader will find a li
 
 **Feature requests made to the Dataverse team working on this project on Gihub**
 - [Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment #9687](https://github.com/IQSS/dataverse/issues/9687)
-
+- [Feature Request/Idea: Improved Dataverse and Dataset Metrics #9666](https://github.com/IQSS/dataverse/issues/9666)
+- [DAQ smart devices: API to automate publishing of live data collected on my research experiments #8956](https://github.com/IQSS/dataverse/issues/8956)
 
 <br>
 <br>
