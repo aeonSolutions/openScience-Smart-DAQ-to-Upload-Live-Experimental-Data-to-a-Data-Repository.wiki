@@ -23,7 +23,7 @@
       - from devices located elsewhere (on the internet) and available to do experimental data signing (obtained from a list of devices registered in a public server)
       - Swarm connectivity to other nearby Smart DAQ devices for experimental data redundancy and sharing (IoE - Internet of Everything) 
   - [Unique FingerPrint ID (UFPID)](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Unique-FingerPrint-ID-(UFPID))
-  - [Codebook]()
+  - [Codebook](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Codebooks)
 
 <br>
 
