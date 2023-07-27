@@ -41,4 +41,4 @@ Finally, this smart DAQ, allows the linkage of individual sensor data measuremen
 
 
 ### References
-[0] - 
+[6.0] - 
