@@ -19,9 +19,7 @@ C: Data Authenticity
 D: Data Repository
 
 
-**Status:**  draft (work in progress)
-
-**document revision:** 27-07-2023
+**Status:**  draft (work in progress)   **document revision:** 27-07-2023
 
 <br>
 
