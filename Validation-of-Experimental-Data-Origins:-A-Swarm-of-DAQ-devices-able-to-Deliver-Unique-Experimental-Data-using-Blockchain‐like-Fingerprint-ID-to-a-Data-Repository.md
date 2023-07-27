@@ -57,7 +57,7 @@ https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Up
 
 **Declaration of Competing Interest**
 
-The author declares to have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+To this date, the author declares to have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 <br>
 
