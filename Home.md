@@ -81,9 +81,8 @@ This is the main principle of operation behind blockchain technologies, to make 
 
 A paper is currently being written, in an open-environment format. Available as a preprint draft document at Elsevier's SSRN platform. https://ssrn.com/abstract=4210504 . See the [WIKI](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki) for how this kind of smart electronics can be connected for fail-safe data and redundancy (and as an IoE DAQ device) on any experimental setup.
 I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Classification-Using-Stylometric-Analysis), an intelligent system that takes a single document and classifies different writing styles within the document using stylometric analysis, that is worth have a run in python. 
-<br>
-<br>
 
+<br>
 <br>
 
 ### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png) Status
@@ -98,22 +97,19 @@ I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-
 
 ## Index of Contents
 
-- [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
 - [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)
 - [Setup and Configure the Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Setup-and-Configure-the-Smart-DAQ)
-
-
-
-
-________________________________________________________________________
+- [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
 
 ### Access Remotely LIVE Experimental Data
   - MS Excel Power Query
   - Jupiter Notebooks
   - Python Code
   
-<br>
+### Open Writing of Scientific Communications 
+ - [Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository]()
 
+<br>
 
 ### Open Science elsewhere
 
