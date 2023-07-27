@@ -1,3 +1,12 @@
+## Miguel Tomás(1)*, Kiera Tabatha(2)
+(1,2) Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona
+
+*Corresponding author: +32 471 632 520 (WhatsApp only)
+
+ORCID: https://orcid.org/0000-0002-5910-5179
+
+<br>
+
 ## Abstract
 This paper discusses an innovative method for the automation of management of collected experimental data in real-time compatible with any open environment. The proposed smart DAQ device has the minimum hardware characteristics to handle data measurements collection from sensors locally connected to it, store it on a local CSV or SQLite database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a Dataverse.
 (...)
