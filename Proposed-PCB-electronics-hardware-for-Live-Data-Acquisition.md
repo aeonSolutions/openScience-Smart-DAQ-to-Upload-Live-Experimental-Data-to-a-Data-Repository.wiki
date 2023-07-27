@@ -2,6 +2,8 @@
 
 <br>
 
+[the text below is from a previous published paper and requires rewriting to avoid "plagiarism" ]
+
 Structural smart, carbon fiber-based, composites can be utilized for automation of Structural Health Monitoring and structural self-repair [19][20]. Connected with hardware electronics capable of running more complex tasks beyond the simple ability of automatic sensing and calibration enhance further autonomous sensing ability of this type of structural composite materials.
 For this research work, was designed in KiCad and prototyped hardware electronics (figure 4) capable of local edge server computing tasks such as machine learning and artificial intelligence modeling of live data, collected onboard plus live data being relayed over the structural monitoring network. It also has the ability to store data locally and perform autonomous real-time decision-making in regards to structural health & serviceability.
 Proposed hardware electronics (figures 4, 5) is powered by Dual Xtensa LX7 Core Processors clocked to a maximum of 240MHz with a maximum of 1Gb of NOR Flash storage and a maximum of 1Gb of PSRAM according to specific structural monitoring needs. 
