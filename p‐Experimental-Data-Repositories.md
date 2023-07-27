@@ -46,4 +46,4 @@ The smart DAQ device presented here enables a researcher the possibility to uplo
 
 
 ### References
-[0] - 
+[8.0] - 
