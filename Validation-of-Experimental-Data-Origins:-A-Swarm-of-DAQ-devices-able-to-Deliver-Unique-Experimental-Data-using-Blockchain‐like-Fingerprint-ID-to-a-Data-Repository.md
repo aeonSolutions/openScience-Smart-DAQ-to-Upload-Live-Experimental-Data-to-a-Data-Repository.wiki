@@ -1,5 +1,20 @@
+## Abstract
+This paper discusses an innovative method for the automation of management of collected experimental data in real-time compatible with any open environment. The proposed smart DAQ device has the minimum hardware characteristics to handle data measurements collection from sensors locally connected to it, store it on a local CSV or SQLite database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a Dataverse.
+(...)
+
+<br>
+
+**Keywords:**
+
+A: Live Experimental testing
+B: Open Environments
+C: Data Authenticity
+D: Data Repository
+
+<br>
+
 ## Index
-- Introduction
+- [Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction)
 - Open Scientific Data 
 - Sharing, Notification, and Diffusion of Experimental Data
 - Experimental Data Redundancy
