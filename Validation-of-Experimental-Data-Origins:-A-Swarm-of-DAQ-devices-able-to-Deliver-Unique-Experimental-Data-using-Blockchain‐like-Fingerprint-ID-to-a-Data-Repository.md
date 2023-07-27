@@ -3,8 +3,6 @@
 
 *Corresponding author: +32 471 632 520 (WhatsApp only)
 
-ORCID: https://orcid.org/0000-0002-5910-5179
-
 <br>
 
 ## Abstract
@@ -41,7 +39,7 @@ D: Data Repository
 
 **CRediT Author Statement**
  
-Miguel Tomás Conceptualization, Methodology, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
+Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
 
 <br>
 
