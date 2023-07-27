@@ -1,5 +1,5 @@
 ## Miguel Tomás(1)*, Kiera Tabatha(2)
-(1,2) Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona
+(1,2) ~~Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona~~
 
 *Corresponding author: +32 471 632 520 (WhatsApp only)
 
