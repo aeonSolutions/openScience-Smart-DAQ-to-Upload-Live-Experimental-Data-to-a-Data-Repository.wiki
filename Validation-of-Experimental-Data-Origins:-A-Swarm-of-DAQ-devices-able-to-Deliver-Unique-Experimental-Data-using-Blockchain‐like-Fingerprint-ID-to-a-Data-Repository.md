@@ -25,15 +25,25 @@ D: Data Repository
 ## Index
 - [Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction)
 - [Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data) 
-- Sharing, Notification, and Diffusion of Experimental Data
-- Experimental Data Redundancy
-- Experimental Data Authenticity and Trustworthiness
-- Smart DAQ Autonomous Cooperation
-- Swarm Intelligence
-- Experimental Data Repositories 
-- Proposed PCB electronics hardware for Live Data Acquisition
-- Time Dependency when Automating Data Collection
-- Experimental Setup Concept and Prototype
+- [Sharing, Notification, and Diffusion of Experimental Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Sharing,-Notification,-and-Diffusion-of-Experimental-Data)
+- [Experimental Data Redundancy](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/p)-Experimental-Data-Redundancy)
+- [Experimental Data Authenticity and Trustworthiness](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)
+- [Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)
+- [Swarm Intelligence](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Swarm-Intelligence)
+- [Experimental Data Repositories](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/p)-Experimental-Data-Repositories) 
+- [Proposed PCB electronics hardware for Live Data Acquisition](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-PCB-electronics-hardware-for-Live-Data-Acquisition)
+- [Time Dependency when Automating Data Collection](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Time-Dependency-when-Automating-Data-Collection)
+- [Experimental Setup Concept and Prototype](
+
+### Symbols used 
+
+                     ∆     Max({i})- Min({i})
+                     θ     node weight 
+
+
+### References
+[0] - 
+)
 
 <br>
 <br>
