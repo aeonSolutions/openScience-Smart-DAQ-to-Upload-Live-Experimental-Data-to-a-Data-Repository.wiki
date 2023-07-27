@@ -9,11 +9,13 @@ For this research work, was designed in KiCad and prototyped hardware electronic
 Proposed hardware electronics (figures 4, 5) is powered by Dual Xtensa LX7 Core Processors clocked to a maximum of 240MHz with a maximum of 1Gb of NOR Flash storage and a maximum of 1Gb of PSRAM according to specific structural monitoring needs. 
 Network connectivity on the hardware is possible through a CAN V2.0B, a TSSOP-20 MCP2515 IC from Microchip, connected with a 1.0 Mbit high-speed transceiver, a SOP-8 TJA1050 from Philips, fully compatible with ISO 11898, able to operate at low DC voltages. CAN connectivity enables simple installation without requiring changes or downtime on the structural monitoring network. Is a fully decentralized network architecture where multiple devices can be configured to perform server tasks on the network, this is important when considering damage to any electronic components that require replacement, without affecting serviceability of the structure. Hardware electronics also include connectivity using ISM bands available at 2.4GHz with the purpose to enable connection and provide useful data about the structure, to any unknown mobile device passing nearby. 
  
+<br>
+
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_154042878.png" width="45%">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_154218338.png" width="45%">
   <br>
-  Figure 3 - Proposed Hardware Electronics for LIVE DAQ of experimental data
+  Figure 9.1 - Proposed Hardware Electronics for LIVE DAQ of experimental data
 </p>
 
 The hardware has cryptographic capabilities, a SOIC-8 ATSHA204A IC from Microchip, to provide secure data communications (SHA-256), and more importantly, to provide unique sensor data measurements to the network in real-time. This is a mandatory component that serves the purpose of delivering a unique hash signature on any individual sensor data measurements made, including from the smart structural composites it connects, while providing information about the relative location of live (time) sensor measurements and also the electronics itself that did the measurements. 
@@ -21,7 +23,9 @@ Onboard hardware sensor components include a MEMS sensor, the LSM6DS3 from ST Mi
 To power this hardware electronics is an 85-220V AC to 5V 1000mA DC rectifier managed by a high-performance primary sensing regulator (PSR) and monolithic switch power controller, the SOP-5 HT2812H from HotChip. This is the main provider of energy to the electronics and also to the CAN BUS Network, set up to operate at ±5V DC. 
 Power management on the electronics includes safety fuses, two AC fuses, and one DC fuse for overvoltage and overcurrent protection. For emergency situations, electronics can be powered by any 4.2V DC Lithium Polymer Battery connected to a constant frequency current 5.0V 2000mA DC converter, the SOT23-6 
 
-[Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-04-2023)
+<br>
+
+Table 9.1 - [Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-04-2023) of the Smart Data Acquisition Device Prototyped
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   -	RISC V ultra-low power co-processor
@@ -89,7 +93,7 @@ Power management on the electronics includes safety fuses, two AC fuses, and one
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_153114419.png"> <br>
-Figure 9.1 – hardware electronics design layout. To the Left: top side of the hardware electronics; to the right: bottom side of the hardware electronics 
+Figure 9.2 – hardware electronics design layout. To the Left: top side of the hardware electronics; to the right: bottom side of the hardware electronics 
 </p>
 
 <br>
