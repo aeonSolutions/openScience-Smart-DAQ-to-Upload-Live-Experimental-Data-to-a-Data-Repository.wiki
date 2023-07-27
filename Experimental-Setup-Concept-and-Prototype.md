@@ -2,7 +2,12 @@
 
 <br>
 
-...
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=EvLZCIj2IXs">
+    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_151302007.png">
+  </a> <br>
+  Video 1 – 360° view preliminary setup instrumentation of a "rammed earth" specimen with a 12-bit Smart DAQ
+</p>
 
 <br>
 
