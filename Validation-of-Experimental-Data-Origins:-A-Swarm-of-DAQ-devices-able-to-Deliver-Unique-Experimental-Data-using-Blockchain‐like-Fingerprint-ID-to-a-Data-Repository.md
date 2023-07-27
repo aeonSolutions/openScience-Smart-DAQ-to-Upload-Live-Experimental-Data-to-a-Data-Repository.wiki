@@ -49,10 +49,7 @@ Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodo
 
 **Data Availability**
 
-Data used to support the findings of this study are available for anyone to download and use here:
- https://dataverse.harvard.edu/dataverse/selfSensingCarbonfiberComposites.
-In this publication was not included the data for other composite mixtures utilized in the research campaign, namely 0.013 ∅⁄l  SCF contents of 10%. PCB electronics hardware design KiCad files are available on GitHub with a Creative Commons License:
-https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo
+Data used to support the findings of this study are available for anyone to download and use on the following dataverse: https://dataverse.harvard.edu/dataverse/MiguelTomasMainDataverse. PCB electronics hardware design KiCad files are available on GitHub with a Creative Commons License: https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo
  
 <br>
 
