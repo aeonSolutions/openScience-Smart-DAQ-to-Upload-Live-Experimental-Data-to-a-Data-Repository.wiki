@@ -35,4 +35,4 @@ Types of notifications:
 
 
 ### References
-[1.1] - [A State Transition Model for Mobile Notifications via Survival Analysis](https://arxiv.org/abs/2207.03099)
+[3.1] - [A State Transition Model for Mobile Notifications via Survival Analysis](https://arxiv.org/abs/2207.03099)
