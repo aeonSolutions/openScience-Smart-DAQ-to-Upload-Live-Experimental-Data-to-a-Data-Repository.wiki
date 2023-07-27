@@ -2,6 +2,10 @@
 
 <br>
 
+<p align="center">
+  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_153114419.png">
+</p>
+
 In summary, this hardware is capable of performing the following computing tasks:
 -	connect to all kinds of 3.3V digital sensors;
 -	connect to all kinds of sensors compatible with the I2C protocol. (max 118 sensors simultaneously)
