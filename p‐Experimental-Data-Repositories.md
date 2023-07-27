@@ -10,7 +10,7 @@ For instance, [Harvard University](https://www.linkedin.com/post/edit/6972118494
 
 <br>
 
-<p>
+<p align="center">
 Table 1 List of data repositories with an API
 
 Cloud Host | API | Open Source
