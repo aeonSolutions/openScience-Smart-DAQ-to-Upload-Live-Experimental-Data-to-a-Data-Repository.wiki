@@ -18,6 +18,11 @@ B: Open Environments
 C: Data Authenticity
 D: Data Repository
 
+
+**Status:**  draft (work in progress)
+
+**document revision:** 0.45
+
 <br>
 
 ## Index
