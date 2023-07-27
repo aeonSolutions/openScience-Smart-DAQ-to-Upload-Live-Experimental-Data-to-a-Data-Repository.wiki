@@ -24,7 +24,7 @@ D: Data Repository
 
 ## Index
 - [Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction)
-- Open Scientific Data 
+- [Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data) 
 - Sharing, Notification, and Diffusion of Experimental Data
 - Experimental Data Redundancy
 - Experimental Data Authenticity and Trustworthiness
