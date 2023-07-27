@@ -1,0 +1,47 @@
+## Index
+- Introduction
+- Open Scientific Data 
+- Sharing, Notification, and Diffusion of Experimental Data
+- Experimental Data Redundancy
+- Experimental Data Authenticity and Trustworthiness
+- Smart DAQ Autonomous Cooperation
+- Swarm Intelligence
+- Experimental Data Repositories 
+- Proposed PCB electronics hardware for Live Data Acquisition
+- Time Dependency when Automating Data Collection
+- Experimental Setup Concept and Prototype
+
+<br>
+<br>
+
+**CRediT Author Statement**
+ 
+Miguel Tomás Conceptualization, Methodology, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
+
+<br>
+
+**Data Availability**
+
+Data used to support the findings of this study are available for anyone to download and use here:
+ https://dataverse.harvard.edu/dataverse/selfSensingCarbonfiberComposites.
+In this publication was not included the data for other composite mixtures utilized in the research campaign, namely 0.013 ∅⁄l  SCF contents of 10%. PCB electronics hardware design KiCad files are available on GitHub with a Creative Commons License:
+https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo
+ 
+<br>
+
+**Declaration of Competing Interest**
+
+The author declares to have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+<br>
+
+**About the Author**
+
+Miguel Tomás has been researching and implementing technology solutions for start-up businesses and public institutions for the past 20 years. To learn more about the author, connect to his LinkedIn profile page using the following web address: https://www.linkedin.com/in/migueltomas/
+
+<br>
+
+**A final statement about Mental Health in Science**
+
+It is found recurrently on the internet news and comments about another scientific researcher, in particular junior and medior researchers, going through some kind of mental health difficulties in particular those associated with sensory overload events. Promoted by abusive usage of wireless devices, assembled or modified to actuate at a distance and invisible, causing harm to a victim’s neurobiology. This is an old area of knowledge, that now needs to be openly discussed and commented, in a peaceful constructive way towards identification of solutions to all abusive usages of wireless frequency waves (radiation or vibration) in electronic devices. Open solutions are the correct path toward safety in usage of all things related to such technologies. Be knowledgeable to stay safe.  
+
