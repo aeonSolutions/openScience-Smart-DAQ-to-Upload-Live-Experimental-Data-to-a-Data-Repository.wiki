@@ -2,7 +2,29 @@
 
 <br>
 
-...
+(...)
+
+### Notification, and Diffusion of Experimental Data
+
+Push notifications
+
+A push notification is a message sent by an application to an endpoint device. 
+
+push notifications are typically used to deliver updates, on any information that requires special attention, or needs to be actioned quickly.
+
+
+Types of notifications:
+
+- Update notifications
+- Location trigger notifications
+- LIVE notifications
+- Subscription notifications
+- Achievement notifications
+- Reminder notifications
+- Personalized notifications
+- Time-aware notifications
+
+
 
 <br>
 
@@ -13,4 +35,4 @@
 
 
 ### References
-[0] - 
+[1.1] - [A State Transition Model for Mobile Notifications via Survival Analysis](https://arxiv.org/abs/2207.03099)
