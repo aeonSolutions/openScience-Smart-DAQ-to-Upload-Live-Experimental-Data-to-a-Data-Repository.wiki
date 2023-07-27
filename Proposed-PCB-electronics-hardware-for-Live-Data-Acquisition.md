@@ -2,7 +2,17 @@
 
 <br>
 
-...
+In summary, this hardware is capable of performing the following computing tasks:
+-	connect to all kinds of 3.3V digital sensors;
+-	connect to all kinds of sensors compatible with the I2C protocol. (max 118 sensors simultaneously)
+-	measure voltage in the range of [0;3.3V]
+-	measure electrical resistance [0; 10^6] Ohm
+-	do temperature and humidity compensation on all measurements
+-	has a voltage reference sensor for improved accuracy on ADC measurements
+-	has a motion sensor to know if anyone moved a specimen during an experiment
+-	can be powered using 4.2V LiPo batteries
+
+
 
 <br>
 
