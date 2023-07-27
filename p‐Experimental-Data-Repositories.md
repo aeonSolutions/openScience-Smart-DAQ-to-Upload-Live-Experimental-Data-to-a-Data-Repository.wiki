@@ -8,7 +8,24 @@ In 2022, storing experimental data makes more sense doing it in an individual fi
 For instance, [Harvard University](https://www.linkedin.com/post/edit/6972118494293200896/?author=urn%3Ali%3Afs_miniProfile%3AACoAAALtC6EBJ6d6JXhX9Z-GETHmJ7t82HoQ1GY)'s Dataverse
 (…)
 
+<br>
 
+<p>
+Table 1 List of data repositories with an API
+
+Cloud Host | API | Open Source
+-- | -- | --
+Zonodo | ReST | Yes
+OSF | Yes | Yes
+Harvard's Dataverse | Yes | Yes
+DRYAD | No | No
+Mendeley | Yes | No
+Data in Brief: | No | No
+Scientific Data | No | No
+
+</p>
+
+<br>
 
 Moreover, and adding to this huge advantage of designing an experiment, is possible to upload live data to such data repositories. This enables scientific collaboration and cooperation with anyone working on the same subject and in any country on the planet. A research team is no longer bound to limitations of proximity, language, or secrecy. Furthermore, the proposed experimental data collection method, automates many back-office tasks, for instance, tasks of data storage and management, and reduces the need for schedule synchronization among fellow researchers collaborating. 
 A data repository’s API needs to be capable of real-time synchronization of raw sensor data. For instance, accept:
