@@ -3,12 +3,11 @@
 <br>
 
 Current scientific methods use traditional data acquisition devices (DAD) for doing experimental data measurements and collection. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worst, forgery of experimental data. To this date, there are no DADs able to automate experimental data acquisition in a scientific experiment, making it transparent and trustworthy beyond common critiques found nowadays. 
-This sci. research presents an innovative experimental setup and procedure acquisition of experimental data and management in real-time compatible with any open environment. The proposed prototype for a smart data acquisition device (SDAD) has the minimum hardware characteristics to handle data measurements collected from sensors locally connected to it, store it on a local database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a dataverse.
+This scientific research presents an innovative experimental setup and procedure acquisition of experimental data and management in real-time compatible with any open environment. The proposed prototype for a smart data acquisition device (SDAD) has the minimum hardware characteristics to handle data measurements collected from sensors locally connected to it, store it on a local database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a dataverse.
+The main objective of this research work is to increase data integrity and trustworthiness among SDAQ devices connected and on all experimental data collected during an experiment or research project.
+
 
 The proposed SDAD is of type "Internet of Everything" (IoE) able to connect with each other using swarm intelligence. 
-
-
-The main purpose is to increase data integrity and trustworthiness among DAQ devices connected and on all experimental data collected during an experiment or research project.
 
  <p align="center">
    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/assets/7936768/d5d796f0-7703-4629-9264-d121dab6a6c4" height="200px">
