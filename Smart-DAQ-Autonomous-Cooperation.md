@@ -4,6 +4,10 @@
 
 (...)
 
+<p align="center">
+    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20-%20Network%20Architecure%20for%20a%205%20specimens%20experimental%20setup.png" height="500px">
+</p>
+
 **DAQ Cooperation in the same batch and the same experiment**
 
 Is also possible to set up many Smart DAQs to collaborate together autonomously. For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
