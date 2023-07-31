@@ -5,7 +5,7 @@
 (...)
 
 <p align="center">
-    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20-%20Network%20Architecure%20for%20a%205%20specimens%20experimental%20setup.png" height="500px">
+    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20%E2%80%93%20Swarm%20Network%20Architecure%20for%20an%20Experimental%20Setup%20with%205%20Specimens%20in%20one%20Site.png" height="500px">
 </p>
 
 **DAQ Cooperation in the same batch and the same experiment**
