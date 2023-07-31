@@ -2,21 +2,21 @@
 
 <br>
 
-(...)
+With the proposed Swarm model is also possible to set up many Smart Data Acquisition Devices (SDAD) to collaborate together autonomously and link individual measurements on each individual specimen, together, by sharing individual unique data fingerprint data IDs (UDFID) with each other stored redundantly, across the different local databases.
 
 **DAQ Cooperation in the same batch and the same experiment**
 
-DAQ cooperation in the same experimental setup is presented schematically in the figure 1 above. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It sends the newly generated data record to each and in return receives the corresponding UFID and appends it. 
-The proposed Swarm model has a time dependency associated with this method of performing local data validation and authentication. By requesting a UFID to all SDAQs in the same experimental setup, is possible to establish a direct data record relation among all devices by time proximity and also by global environmental variables proximity obtained from individual onboard sensor measurements (temperature, humidity, and luminosity). This way all experimental data produced during an experiment is automatically linked using a blockchain-like approach.
+DAQ cooperation in the same experimental setup is presented schematically in the figure 1 above. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new UDFID to all SDAD in the same experimental setup. It sends the newly generated data record to each and in return receives the corresponding UDFID and appends it. 
+The proposed Swarm model has a time dependency associated with this method of performing local data validation and authentication. By requesting a UDFID to all SDADs in the same experimental setup, is possible to establish a direct data record relation among all devices by time proximity and also by global environmental variables proximity obtained from individual onboard sensor measurements (temperature, humidity, and luminosity). This way all experimental data produced during an experiment is automatically linked using a blockchain-like approach.
+
   
 <p align="center">
     <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20%E2%80%93%20Swarm%20Network%20Architecure%20for%20an%20Experimental%20Setup%20with%205%20Specimens%20in%20one%20Site.png" height="500px">
 </p>
 
+This blockchain-like logic includes not only the UDFID of the previous data measurement but also all UDFIDs generated on all other specimens in the same experimental setup. An example, let's say a researcher has set up 3 specimens for a round of testing, each scheduled sensor data measured, on each of the 3 specimens, will include the sensor data itself with its unique fingerprint ID, and also all fingerprint IDs from the other 2 specimens generated from the current time-indexed measurement. In total, for this particular example, with only 3 specimens, any sensor data, at any given time, will hold 4 UDFIDs on every individual data record. For the case of a setup with 5 specimens, each data record will hold 6 UDFID.
 
-This blockchain-like logic includes not only the fingerprint ID of the previous data measurement but also all fingerprint IDs generated on all other specimens in the same experimental setup. An example, let's say a researcher has set up 3 specimens for a round of testing, each scheduled sensor data measured, on each of the 3 specimens, will include the sensor data itself with its unique fingerprint ID, and also all fingerprint IDs from the other 2 specimens generated from the current time-indexed measurement. In total, for this particular example, with only 3 specimens, any sensor data, at any given time, will hold 4 Unique fingerprint IDs on every individual data record. For the case of a setup with 5 specimens, each data record will hold 6 Unique fingerprint IDs.
-
-This way recording experimental data have advantage over traditional experimental data acquisition setups. The ability to upload experimental data in real-time, to a remote data repository, assists remote researcher teams to do data validation with the lowest latency only limited by technology constraints and network bandwidth usage at any given time. So any data forgery requires direct access to an experiential data record.
+This way recording experimental data have an advantage over traditional experimental data acquisition setups. The ability to upload experimental data in real-time, to a remote data repository, assists remote researcher teams to do data validation with the lowest latency only limited by technology constraints and network bandwidth usage at any given time. 
 
 
 **DAQ Cooperation in the same batch and different experiments**
