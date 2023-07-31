@@ -6,7 +6,7 @@
 
 **DAQ Cooperation in the same batch and the same experiment**
 
-DAQ cooperation in the the same experimental setup can be made according to the schematic presented in figure 1 below. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It send the newly generated data record to each and in return receives the UFID and append it to the data record.   
+DAQ cooperation in the the same experimental setup can be made according to the schematic presented in figure 1 below. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It send the newly generated data record to each and in return receives the UFID and append it to the data record. There's a time dependency associated with this method of performing local data validation and authentication. By requesting a UFID to all DAQs in the same experimental setup, is possible to establish a direct data record relation among all DAQ devices by time proximity and also by  global environmental variables (temperature and humidity) proximity from individual onboard sensor measurements .    
 
 
 <p align="center">
