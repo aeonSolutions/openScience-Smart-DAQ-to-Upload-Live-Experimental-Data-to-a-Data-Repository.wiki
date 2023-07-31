@@ -2,7 +2,13 @@
 
 <br>
 
-...
+**Five Principles of Swarm Intelligence**
+
+- Awareness: each member must be aware of its surroundings and abilities
+- autonomy: Each member must operate autonomously and independently of other members
+- solidarity: when a task is completed, members should autonomously look for another task
+- expandability: the system must permit dynamic expansion where members are seamlessly aggregated
+- resiliency: when members are removed, the system must be "self-healing"
 
 <br>
 
