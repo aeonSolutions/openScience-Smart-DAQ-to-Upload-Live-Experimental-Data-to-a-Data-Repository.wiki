@@ -6,9 +6,9 @@
 
 **DAQ Cooperation in the same batch and the same experiment**
 
-DAQ cooperation in the the same experimental setup is presented schematically in the figure 1 below. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It sends the newly generated data record to each and in return receives the corresponding UFID and appends it. The proposed Swarm model has a time dependency associated with this method of performing local data validation and authentication. By requesting a UFID to all DAQs in the same experimental setup, is possible to establish a direct data record relation among all DAQ devices by time proximity and also by global environmental variables proximity from individual onboard sensor measurements (temperature, humidity, and luminosity). This way all experimental data produced during an experiment is automatically linked using a blockchain-like approach.  
-
-
+DAQ cooperation in the same experimental setup is presented schematically in the figure 1 above. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, each individual smart DAQ, requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It sends the newly generated data record to each and in return receives the corresponding UFID and appends it. 
+The proposed Swarm model has a time dependency associated with this method of performing local data validation and authentication. By requesting a UFID to all SDAQs in the same experimental setup, is possible to establish a direct data record relation among all devices by time proximity and also by global environmental variables proximity obtained from individual onboard sensor measurements (temperature, humidity, and luminosity). This way all experimental data produced during an experiment is automatically linked using a blockchain-like approach.
+  
 <p align="center">
     <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20%E2%80%93%20Swarm%20Network%20Architecure%20for%20an%20Experimental%20Setup%20with%205%20Specimens%20in%20one%20Site.png" height="500px">
 </p>
