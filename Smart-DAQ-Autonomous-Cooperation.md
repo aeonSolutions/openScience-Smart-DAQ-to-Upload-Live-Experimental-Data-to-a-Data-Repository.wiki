@@ -4,11 +4,16 @@
 
 (...)
 
+**DAQ Cooperation in the same batch and the same experiment**
+
+DAQ cooperation in the the same experimental setup can be made according to the schematic presented in figure 1 below. Each specimen is instrumented and connect to an individual smart data acquisition device. On each sensor data measurement, an individual smart DAQ requests a new Unique Fingerprint ID (UFID) to all smart DAQs in the same experimental setup. It send the newly generated data record to each and in return receives the UFID and append it to the data record.   
+
+
 <p align="center">
     <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20%E2%80%93%20Swarm%20Network%20Architecure%20for%20an%20Experimental%20Setup%20with%205%20Specimens%20in%20one%20Site.png" height="500px">
 </p>
 
-**DAQ Cooperation in the same batch and the same experiment**
+
 
 Is also possible to set up many Smart DAQs to collaborate together autonomously. For instance, in an experimental setup, with the same batch of specimens to be tested simultaneously, each with its own smart DAQ collecting sensor data, DAQs can be configured to exchange experimental data among each, and do:
 synchronization of collected data among each other, for instance, using the same Primary key as a common index for the different databases holding experimental data
