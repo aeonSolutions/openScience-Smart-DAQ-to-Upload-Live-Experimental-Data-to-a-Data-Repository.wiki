@@ -11,7 +11,7 @@ Early concept versions of the proposed SDAD were simple component assemblies of 
 
 <br>
 
-Next section: [Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data)
+Next section  >>   [Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data)
 
 <br>
 
