@@ -15,5 +15,15 @@ During the day, at work hours, and during the night when all is dark.
 
 <br>
 
+#
+
+<div align="center">
+
+[Sharing, Notification, and Diffusion of Experimental Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Sharing,-Notification,-and-Diffusion-of-Experimental-Data)  << Experimental Data Redundancy 
+</div>
+
+#
+
+<br>
 
 ### References
