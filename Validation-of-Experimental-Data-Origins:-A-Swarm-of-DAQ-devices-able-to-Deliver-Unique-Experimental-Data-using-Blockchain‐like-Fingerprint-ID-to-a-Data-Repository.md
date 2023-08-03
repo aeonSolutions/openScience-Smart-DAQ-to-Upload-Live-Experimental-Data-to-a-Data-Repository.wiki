@@ -17,7 +17,7 @@ D: Data Repository
 
 **Status:**  work in progress   **document revision:** 02-08-2023     
 
-**Elsevier’s SSRN preprint:** https://ssrn.com/abstract=4210504       **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx)
+**Elsevier’s SSRN preprint:** https://ssrn.com/abstract=4210504       **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx) with embedded 360 videos
 
 <br>
 
