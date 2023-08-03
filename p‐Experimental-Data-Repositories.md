@@ -34,12 +34,18 @@ A data repository’s API (see Table 1) needs to be capable of real-time synchro
 In summary, the smart data acquisition device (SDAD) presented here enables a researcher the possibility to upload automatically and in near real-time to a data repository, the experimental data being produced on any experiment instrumented with analog or digital sensors connected to this data logger. 
 
 
-
 <br>
+
+# 
+<div align="center">
 
 [Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data)  <<  Experimental Data Repositories   >> [Sharing, Notification, and Diffusion of Experimental Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Sharing,-Notification,-and-Diffusion-of-Experimental-Data)
+</div>
+
+#
 
 <br>
+
 
 ### References
 
