@@ -15,11 +15,5 @@ During the day, at work hours, and during the night when all is dark.
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
 
 ### References
-[4.0] - 
