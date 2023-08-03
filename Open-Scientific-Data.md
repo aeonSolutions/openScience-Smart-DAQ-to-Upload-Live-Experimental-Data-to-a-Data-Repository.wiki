@@ -24,7 +24,17 @@ Open scientific data, also known as open research data, refers to a type of open
 According to Christine Borgman[1], there are four main rationales for sharing data that are commonly discussed in regulatory and public discussions about scientific open data: research reproducibility, public accessibility, research valorization, and increased research and innovation. 
 
 #### Research Reproducibility
-One of the cornerstones of the scientific method is the ability to reproduce an experiment. This requires a researcher to obtain consistent results when using the same experimental setup, environmental conditions, input data, computational procedures, methods, and code, as well as analytical and mathematical conditions. Moreover, research results need to be replicated and reproduced by any other researcher that copies and mimics the same procedure that produced initial results from previous scientific work. 
+One of the cornerstones of the scientific method is the ability to reproduce an experiment. This requires a researcher to obtain consistent results when using the same experimental setup, environmental conditions, input data, computational procedures, methods, and code, as well as analytical and mathematical conditions. Moreover, research results need to be replicated and reproduced by any other researcher that copies and mimics the same procedure that produced initial results from previous scientific work. However, in real life, is not an easy task to achieve. A survey elaborated by Monya Baker[3], in the field of biology, found more than 70% of researchers were unable to replicate the results of other scientists and about 60% were unable to replicate their own findings. 
+An article available on the Nature website, [here](https://www.nature.com/articles/d42473-019-00004-y#ref-CR3),  produced for the American Type Culture Collection (ATCC), titled “Six factors affecting reproducibility in life science research and how to handle them”[4] lists the following factors contributing to the lack of reproducibility:
+
+- A lack of access to methodologies and experiment procedure details, raw data, and research materials
+- Use of misidentified, cross-contaminated, specimens
+- Inability to manage complex datasets
+- Poor research practices and experimental design
+- Cognitive bias
+- Rewarding novel findings and undervaluing negative results
+
+This research work presented here is a step forward in addressing the main reproducibility concerns in particular in what relates to items 1 to 4 on the list above by enabling near real-time data auditing using cryptographic identification tagged to experimental data collected directly at the source and during measurements collection.
 
 (...)
 
