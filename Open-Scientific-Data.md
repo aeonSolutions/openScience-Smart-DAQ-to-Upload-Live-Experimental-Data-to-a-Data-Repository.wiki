@@ -36,6 +36,14 @@ An article available on the Nature website, [here](https://www.nature.com/articl
 
 This research work presented here is a step forward in addressing the main reproducibility concerns in particular in what relates to items 1 to 4 on the list above by enabling near real-time data auditing using cryptographic identification tagged to experimental data collected directly at the source and during measurements collection.
 
+
+#### Public Accessibility
+With the turn to a new millennium, data, information, and knowledge, in general, saw a process of massification to the common everyday citizen and human on this planet. From past centuries where it was understood as an advantage and power, to perception and valuation as a way to a better and healthier life and lifestyle in particular on what concerns Work as defined in Physics and also as defined in Economics, Labour.  One result of such advances in the diffusion of knowledge publicly, with no restrictions of access, can be found nowadays in the current state of technology development and deployment of what is known as “renewable energies” in particular photovoltaics, and electricity storage.  The ability to reduce the amount of work and power required to complete a work task. The base of this knowledge availability is the greatest achievement of mankind, a planetary network of communication at light speed in tandem with the ability to collect data, store and share it instantly.  And this simple detail previously mentioned is key to understand and valuing public access, unrestricted, to information (data) and knowledge in general. Even when considered as a competitor’s advantage.  In science is no different. Real-time, Live exchange of experimental data can only produce more complete scientific work and results.  And will defiantly safeguard further the authorship of its owners.
+
+Nowadays, the main causes found in regard to access to scientific information are difficulties on access experimental raw data, in verification of the authenticity of its origins where it was produced, and with which boundary conditions.  Due to an incomplete data analysis published, and in linking experimental data, and results, with other similar and even equal experimental campaigns. 
+
+This research work presented here is a step forward in addressing one of the main concerns stated above, the one of linking experimental raw data by enabling and using cryptographic identification tagged to experimental data collected directly at the origin, and during measurements collection on individual sensors. 
+
 (...)
 
 <br>
