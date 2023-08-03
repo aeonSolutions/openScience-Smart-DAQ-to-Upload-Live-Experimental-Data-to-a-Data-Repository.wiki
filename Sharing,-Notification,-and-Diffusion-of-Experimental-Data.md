@@ -2,9 +2,15 @@
 
 <br>
 
+### 4	Sharing, Notification, and Diffusion of Experimental Data
+In the 90s when scientific publishing transitioned to this digital reality, to promote sharing of research data, editors and publishers began accepting what became known as “supplementary data files”, in the submission form with an addition of an additional file upload option. These “supplementary files” were not part of the published publication and served only the purpose of facilitating the review process and evaluation of work. They were also associated with a single journal publication, and sharing only happened upon formal contact and request. 
+
 (...)
 
-### Notification, and Diffusion of Experimental Data
+A Data Availability Statement also called Data Access Statement) is a statement about the availability of the data utilized in a particular scientific communication. It includes the type of access, w[here](https://scientific-publishing.webshop.elsevier.com/manuscript-preparation/data-availability-statement/) to access it, and also the type of licensing. Elsevier recommends on their website (see [here](https://www.springernature.com/gp/authors/research-data-policy/data-availability-statements)) authors include publicly accessible data repositories. Springer Nature also recommends here the same level of access. On Sage Publishing Online Platform can be found as “Research Data Sharing Policies” and defines 3 levels of publication acceptance according to the access type authors are sharing their data. Many other publishers can be found on a Google search for “Data Accessibility Statement”.
+
+(...)
+
 
 Push notifications
 
