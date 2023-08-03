@@ -40,12 +40,6 @@ This research work presented here is a step forward in addressing the main repro
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
 ### References
 [1]	Borgman, Christine L. (2015-01-02). Big Data, Little Data, No Data: Scholarship in the Networked World. Cambridge, MA, USA: MIT Press. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier)) [978-0-262-02856-1](https://en.wikipedia.org/wiki/Special:BookSources/978-0-262-02856-1).
 
