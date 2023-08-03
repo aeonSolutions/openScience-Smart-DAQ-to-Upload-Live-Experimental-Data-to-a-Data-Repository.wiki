@@ -8,16 +8,21 @@ Initial concepts of scientific data, as we know it today, were developed in the 
 
 Open science refers to a contemporary research paradigm characterized by collaborative, publicly accessible conduct of scientific inquiry. This approach emphasizes the importance, and advantages, of unrestricted sharing of research data, methodologies, and findings throughout all stages of the scientific process, from conception to publication. It actively encourages the adoption of open-access principles, enabling unrestricted availability of scholarly literature to the scientific communities and to the public in general at a planetary scale. This type of publicly accessible scientific knowledge promotes further the reproducibility of scientific results, and overall quality and rigor, enabling continuous verifiability of research results while fostering knowledge dissemination, enabling open-innovation, and increasing trust in scientific methods in the public in general.
 
-Infrastructure for open scientific data primarily comprises data repositories, data analysis platforms, indexes, digitized libraries, and digitized archives [1][2]. 
+Infrastructure for open scientific data primarily comprises data repositories, data analysis platforms, indexes, digitized libraries, and digitized archives [1][2]. A data repository is a digital place where is possible to deposit and store experimental data and results with the purpose of preserving and sharing it with other researchers.  
 
-(…)
+Before the computing age, until mid last century, data repositories were located in any data archive, for instance, a physical library inside a building. As computing power and electronics technologies advanced during the last quarter of the century, libraries began being digitized [1][2] and stored in data centers. Experimental data, previously stored in a paper format, started being collected and automatically converted into digital formats and stored in scientific databases. This allowed advances in how science can be made to happen using computing electronics. 
 
-These resources play a crucial role in facilitating the sharing and accessibility of scientific data and in the implementation and advancement of data-sharing policies.[1] 
+Nowadays there are a plethora of platforms with the purpose of automating and facilitating experimental data analysis. Examples can be found on Google’s Collaboratory (https://colab.research.google.com/), a platform that allows anyone to upload large experimental datasets, and model using artificial intelligence and machine learning algorithms. For instance, AutoML (https://www.automl.org/) is a platform that allows one to search for the best machine learning or A.I. model from a set of predefined models it has available.
+
+These resources play a crucial role in facilitating the sharing and accessibility of scientific data and in the implementation and advancement of data-sharing policies[1].
 
 <br>
 
 ### Open scientific data
 Open scientific data, also known as open research data, refers to a type of open data where observations and outcomes of scientific activities are available in a publicly accessible format. This scientific information is made available to anyone who wishes to analyze or reuse it. The primary need when advocating for open data is to enable broader and faster verification of scientific claims. This is done by allowing others, elsewhere, to examine the reproducibility of results. 
+
+According to Christine Borgman[1], there are four main rationales for sharing data that are commonly discussed in regulatory and public discussions about scientific open data: research reproducibility, public accessibility, research valorization, and increased research and innovation. 
+
 
 (...)
 
