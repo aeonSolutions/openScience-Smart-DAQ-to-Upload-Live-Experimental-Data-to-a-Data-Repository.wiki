@@ -9,17 +9,9 @@ The main objective of this research work is to increase data integrity and trust
 
 Early concept versions of the proposed SDAD were simple component assemblies of ready-to-buy and install modules for the Arduino Nano series. During 2 years was designed and prototyped new hardware electronics using the Tensilica XTensa LX7 32bit MCU. The design and initial concept went through many changes and revisions before it matured into the current state of development. March 2023 printed circuit board (PCB) revision, utilizes a Tensilica XTensa LX7 32bit MCU with the capability to store locally up to 4GB of data. It is capable of real-time experimental data measurements, and storage with a blockchain-like unique FingerPrint ID.  Is also capable at the same time to do real-time dataset uploads to a data repository, in particular to a dataverse.
 
-
-<br>
-
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
 <br>
 
 ### References
-[1.0] - 
+
 
 
