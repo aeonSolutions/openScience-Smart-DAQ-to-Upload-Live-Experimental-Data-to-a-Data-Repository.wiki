@@ -15,7 +15,7 @@ C: Data Authenticity
 D: Data Repository
 
 
-**Status:**  work in progress   **document revision:** 01-08-2023     **Elsevier’s SSRN preprint:** https://ssrn.com/abstract=4210504 
+**Status:**  work in progress   **document revision:** 02-08-2023     **Elsevier’s SSRN preprint:** https://ssrn.com/abstract=4210504 
 
 <br>
 
