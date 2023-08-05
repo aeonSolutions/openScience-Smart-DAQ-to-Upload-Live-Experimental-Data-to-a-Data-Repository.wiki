@@ -45,7 +45,3 @@ In summary, the smart data acquisition device (SDAD) presented here enables a re
 #
 
 <br>
-
-
-### References
-
