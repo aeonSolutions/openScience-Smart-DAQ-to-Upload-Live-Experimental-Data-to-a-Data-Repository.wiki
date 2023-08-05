@@ -7,17 +7,14 @@ This paper discusses an innovative experimental setup and procedure for the auto
 
 <br>
 
-**Keywords:**
+**Keywords:** Live Experimental testing; Open Environments; Data Authenticity; Data Repository
 
-A: Live Experimental testing
-B: Open Environments
-C: Data Authenticity
-D: Data Repository
+#
+**Suggested Citation**
+Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository (September 5, 2022). Available at [http://dx.doi.org/10.2139/ssrn.4210504](https://dx.doi.org/10.2139/ssrn.4210504)
+#
 
-
-**Status:**  work in progress   **document revision:** 05-08-2023     
-
-**Elsevier’s SSRN preprint:** https://ssrn.com/abstract=4210504       **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx) with embedded 360 videos
+**Status:**  work in progress   **document revision:** 05-08-2023     **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx) with embedded 360 videos
 
 <br>
 
@@ -80,3 +77,4 @@ It is found recurrently on the internet news and comments about another scientif
 
 <br>
 <br>
+
