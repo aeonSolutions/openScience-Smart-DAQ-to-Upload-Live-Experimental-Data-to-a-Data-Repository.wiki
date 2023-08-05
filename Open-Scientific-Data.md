@@ -46,6 +46,85 @@ Nowadays, the main causes found in regard to access to scientific information ar
 
 This research work presented here is a step forward in addressing one of the main concerns stated above, the one of linking experimental raw data. By tagging a cryptographic identification identifier to experimental data collected, directly at the origin and during measurements on individual sensors, is possible to automate further linkage of experimental raw data since the instant is published in any public data repository. For instance at Harvard University’s dataverse ([www.dataverse.org](http://www.dataverse.org/)). With the proposed technologies in this work, this can happen almost in the same instant when the sensor data is collected in an experimental campaign, with a delay of a few seconds under normal internet network connectivity.  When the proposed SDAD is configured this way, a researcher is advertising, publicly and in near real-time, his raw data findings while claiming more trustworthy authorship data produced.
 
+<br>
+
+### 2.1 - Experimental Data Repositories
+
+In 2023, storing experimental data makes more sense by doing it in an individual file rather than a common centralized database server. The advantages of individual files such as Microsoft Excel and [SQLite](https://en.wikipedia.org/wiki/SQLite), over a common database, can be summarized due to the centralized nature of the latter. In a centralized form, is more difficult and more complex to share experimental data contents. It also requires additional software and setup for someone wanting to access it offline. Another advantage over a centralized DB server is the fact individual files can be stored in a censorship-resistant, for instance on the [Interplanetary File System](https://en.wikipedia.org/wiki/InterPlanetary_File_System) (IPFS) Network. Accessing data stored in individual files is simple and easy nowadays. For cases of Big Data records above Excel’s maximum number of allowed data rows, SQLite database files are well-suited and fully compatible with Python or any other programming language with more than enough open-source libraries available on [GitHub](https://www.linkedin.com/post/edit/6972118494293200896/?author=urn%3Ali%3Afs_miniProfile%3AACoAAALtC6EBJ6d6JXhX9Z-GETHmJ7t82HoQ1GY). 
+
+<br>
+
+
+<div align="center"> 
+
+<p>
+Table 1 List of data repositories with an API
+
+Cloud Host | API | Open Source
+-- | -- | --
+Zonodo | ReST | Yes
+OSF | Yes | Yes
+Harvard's Dataverse | Yes | Yes
+DRYAD | No | No
+Mendeley | Yes | No
+Data in Brief: | No | No
+Scientific Data | No | No
+
+</p>
+
+</div>
+
+<br>
+
+Moreover and adding to this the “Big Data” advantage of bigger datasets when designing an experiment, it is possible to do near real-time uploads to a data repository (see a list of the most known Cloud-based data repositories in Table 1 above). This enables further scientific collaboration and cooperation with less latency to anyone working on the same subject and in any country on the planet. A research team is no longer bound to limitations of proximity, language, or secrecy.
+
+Furthermore, the proposed experimental data collection method, automates many back-office tasks, for instance, tasks of data authentication, data storage, data management, and reduces the need for scheduling synchronization among fellow researchers collaborating. 
+A data repository’s API (see Table 1) needs to be capable of real-time synchronization of raw sensor data. For instance, accept:
+- an inline string with sensor data and append it to an existing file CSV file on a repository.
+- sensor data plus information on where to be added in an Excel document file. For instance, in a specific column/ row.
+- sensor data plus information of table and table fields to be added in a SQLite database file.
+
+In summary, the smart data acquisition device (SDAD) presented here enables a researcher the possibility to upload automatically and in near real-time to a data repository, the experimental data being produced on any experiment instrumented with analog or digital sensors connected to this data logger. 
+
+
+<br>
+
+### 2.2 - Sharing, Notification, and Diffusion of Experimental Data
+In the 90s when scientific publishing transitioned to this digital reality, to promote sharing of research data, editors and publishers began accepting what became known as “supplementary data files”, in the submission form with an addition of an additional file upload option. These “supplementary files” were not part of the published publication and served only the purpose of facilitating the review process and evaluation of work. They were also associated with a single journal publication, and sharing only happened upon formal contact and request. 
+Supplementary data files always had an ambiguous status as part of a publication and over time the released datasets became subject of detail and often specifically curated for publication. 
+
+A Data Availability Statement also known as Data Access Statement is a statement about the availability of the data utilized in a particular scientific communication. It includes the type of access, where to access it, and also the type of licensing. In 2018 Lisa Federer et al.  [6] and again in 2020 Colavizza et al.[7][8] research works identified three main categories for access of data:
+- DAS 1: "Data available on request or similar" 
+- DAS 2: "Data available with the paper and its supplementary files"
+- DAS 3: "Data available in a repository"
+
+Elsevier recommends, on their website (August, 2023, see [here](https://scientific-publishing.webshop.elsevier.com/manuscript-preparation/data-availability-statement/)), authors include publicly accessible data repositories. Springer Nature also recommends [here](https://www.springernature.com/gp/authors/research-data-policy/data-availability-statements) (August, 2023) the same level of access. On Sage Publishing Online Platform can be found ((August, 2023) as “Research Data Sharing Policies” and defines 3 levels of publication acceptance according to the access type authors are sharing their data. Many other publishers can be found on a Google search for “Data Accessibility Statement”.
+
+When considering public availability of experimental data, it can only be found by another researcher, when actively searched on the internet as part of the literature and bibliographic research process. With the current state and availability of research works and publications, searching for similar works on a search engine limits immensely the scientific research work of a researcher, in particular in small research teams. Search results are often displayed in a short list of 10 results and refer to static documents of publications and data files in repositories without any information about future and past updates and revisions. This limits the diffusion of experimental research knowledge, not having information about document and data file revisions and also requiring subsequent internet searches, in the future and during the duration of the research project, to update the local knowledge database in a specific research project. 
+
+#### Notification, and Diffusion of Experimental Data
+
+The first notification systems appeared in the 1980s in computers using operating systems such as AmigaOS and Windows 1.0 when the first taskbars were introduced.  However, it was only with Windows 95 that term became known and used.  The notification area is usually located at the bottom or at the top of a screen and initially had the purpose to provide short text notifications about any tasks running in the background of a system. 
+
+Nowadays, it serves all kinds of purposes, and in particular, the ability to receive a notification from another device connected to the network or internet, and is referred to as push notification. This type of notification is typically used to deliver updates from the network, on any information that requires special attention, or immediate human interaction. Can be classified into update notifications, location trigger notifications, real-time notifications, subscription notifications, achievement notifications, reminder notifications, personalized notifications, and time-aware notifications.  In a research work by Sahami et al. [9] were analyzed approximately 200 million notifications from more than 40,000 users. Their work included subjective perceptions of users in the analysis and a total of five major findings are presented as recommendations for developers on how to effectively use them.  Mehrotra et al. [10] research work is possible to find a classification model to predict notification acceptance using as inputs the notification content and context.  Pielot et al. [11] introduced a machine-learning model that can anticipate if a user will read a message within the next few minutes after receiving a notification.  In another research work by Pielot et al. [12] a machine-learning model was developed to predict whether a user would click on a notification and engage with the content. This model can assist in determining the best moments to send notifications.
+
+This research work presented here is a step forward in enabling automated time-aware notifications about experimental data updates. For instance, is possible to configure a notification subscription list, on an update to a public data repository, to send a notification to all subscribers of that list. 
+
+<br>
+
+### 2.3 - Experimental Data Redundancy
+Experimental Data Redundancy during an experiment is made on every dataset uploaded to a data repository, for instance, a dataverse, where previously uploaded dataset values are reuploaded on each subsequent dataset with newer data. On the repository side, as an experiment advances, the number of dataset files available increases, with overlapping measured sensor data values between consecutive files.
+
+The last dataset upload holds all data values with a unique fingerprint ID and is linked together in a blockchain-like kind of logic.
+
+It is important to mention here, the importance of linear timed dataset uploads as a way to assist in data acquisition validation of experimental data origins. Therefore, is important to happen:
+
+TRUE randomized dataset uploads to a data repository, by the smart DAQ setup in any experiment and during the course of an experimental campaign
+TRUE randomized dataset uploads requests made remotely by the data repository.
+During the day, at work hours, and during the night when all is dark.
+
+
+
 (...)
 
 <br>
@@ -53,7 +132,7 @@ This research work presented here is a step forward in addressing one of the mai
 # 
 <div align="center">
 
-[Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction) <<  **Open Scientific Data**  >> [Experimental Data Repositories](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/p%E2%80%90Experimental-Data-Repositories)
+[Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction) <<  **Open Scientific Data**  >> [Experimental Data Authenticity and Trustworthiness](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)
 </div>
 
 #
