@@ -4,13 +4,20 @@
 
 ### 4	Sharing, Notification, and Diffusion of Experimental Data
 In the 90s when scientific publishing transitioned to this digital reality, to promote sharing of research data, editors and publishers began accepting what became known as “supplementary data files”, in the submission form with an addition of an additional file upload option. These “supplementary files” were not part of the published publication and served only the purpose of facilitating the review process and evaluation of work. They were also associated with a single journal publication, and sharing only happened upon formal contact and request. 
+Supplementary data files always had an ambiguous status as part of a publication and over time the released datasets became subject of detail and often specifically curated for publication. 
+
+A Data Availability Statement also known as Data Access Statement is a statement about the availability of the data utilized in a particular scientific communication. It includes the type of access, where to access it, and also the type of licensing. In 2018 Lisa Federer et al.  [6] and again in 2020 Colavizza et al.[7][8] research works identified three main categories for access of data:
+- DAS 1: "Data available on request or similar" 
+- DAS 2: "Data available with the paper and its supplementary files"
+- DAS 3: "Data available in a repository"
+
+Elsevier recommends, on their website (August, 2023, see [here](https://scientific-publishing.webshop.elsevier.com/manuscript-preparation/data-availability-statement/)), authors include publicly accessible data repositories. Springer Nature also recommends [here](https://www.springernature.com/gp/authors/research-data-policy/data-availability-statements) (August, 2023) the same level of access. On Sage Publishing Online Platform can be found ((August, 2023) as “Research Data Sharing Policies” and defines 3 levels of publication acceptance according to the access type authors are sharing their data. Many other publishers can be found on a Google search for “Data Accessibility Statement”.
+
+When considering the public availability of experimental data, it can only be found by another researcher when actively searched on the internet as part of the literature and bibliographic research process. With the current state of availability of research works and publications, searching for similar works on a search engine limits immensely the scientific research work of a researcher, in particular in small research teams. Search results are often displayed in a short list of 10 results and refer to static documents of publications and data files in repositories without any information about future and past updates and revisions. This limits the diffusion of experimental research knowledge, not having information about document and data file revisions and also requiring subsequent internet searches, in the future and during the duration of the research project, to update the local knowledge database in a specific research project.
+
+#### Notification, and Diffusion of Experimental Data
 
 (...)
-
-A Data Availability Statement also called Data Access Statement) is a statement about the availability of the data utilized in a particular scientific communication. It includes the type of access, w[here](https://scientific-publishing.webshop.elsevier.com/manuscript-preparation/data-availability-statement/) to access it, and also the type of licensing. Elsevier recommends on their website (see [here](https://www.springernature.com/gp/authors/research-data-policy/data-availability-statements)) authors include publicly accessible data repositories. Springer Nature also recommends here the same level of access. On Sage Publishing Online Platform can be found as “Research Data Sharing Policies” and defines 3 levels of publication acceptance according to the access type authors are sharing their data. Many other publishers can be found on a Google search for “Data Accessibility Statement”.
-
-(...)
-
 
 Push notifications
 
@@ -30,7 +37,7 @@ Types of notifications:
 - Personalized notifications
 - Time-aware notifications
 
-
+(...)
 
 <br>
 
