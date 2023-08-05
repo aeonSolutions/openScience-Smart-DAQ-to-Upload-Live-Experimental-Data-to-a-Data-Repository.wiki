@@ -26,4 +26,3 @@ During the day, at work hours, and during the night when all is dark.
 
 <br>
 
-### References
