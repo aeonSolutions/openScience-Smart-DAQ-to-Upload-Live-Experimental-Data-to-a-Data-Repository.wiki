@@ -55,7 +55,7 @@ This additional data string added to the experimental data hashed to generate a 
 # 
 <div align="center">
 
-[Experimental Data Redundancy](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/p%E2%80%90Experimental-Data-Redundancy)  <<  Experimental Data Authenticity and Trustworthiness  >>  [Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)
+[Experimental Data Redundancy](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/p%E2%80%90Experimental-Data-Redundancy)  <<  **Experimental Data Authenticity and Trustworthiness**  >>  [Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)
 </div>
 
 #
