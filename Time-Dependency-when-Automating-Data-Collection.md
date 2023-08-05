@@ -9,3 +9,14 @@
 <br>
 
 </div>
+<br>
+
+# 
+<div align="center">
+
+[Proposed PCB electronics hardware for Live Data Acquisition](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-PCB-electronics-hardware-for-Live-Data-Acquisition)  <<  Time Dependency when Automating Data Collection  >>  Experimental Setup Concept and Prototype](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Setup-Concept-and-Prototype)
+</div>
+
+#
+
+<br>
