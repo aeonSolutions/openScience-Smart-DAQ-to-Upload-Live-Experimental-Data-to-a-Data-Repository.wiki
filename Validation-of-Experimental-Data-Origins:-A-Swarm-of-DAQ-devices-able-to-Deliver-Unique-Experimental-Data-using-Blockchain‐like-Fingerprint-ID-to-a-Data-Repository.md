@@ -40,7 +40,7 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 <br>
 
 **CRediT Author Statement**<br>
-Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
+Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, Hardware, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
 
 <br>
 
