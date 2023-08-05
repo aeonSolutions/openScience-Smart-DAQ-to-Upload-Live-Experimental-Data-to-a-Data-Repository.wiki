@@ -55,7 +55,7 @@ This additional data string added to the experimental data hashed to generate a 
 # 
 <div align="center">
 
-[Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data)  <<  **Experimental Data Authenticity and Trustworthiness**  >>  [Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)
+[Open Scientific Data](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Scientific-Data)  <<  **Experimental Data Authenticity and Trustworthiness**  >>   [Swarm Intelligence](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Swarm-Intelligence)
 </div>
 
 #
