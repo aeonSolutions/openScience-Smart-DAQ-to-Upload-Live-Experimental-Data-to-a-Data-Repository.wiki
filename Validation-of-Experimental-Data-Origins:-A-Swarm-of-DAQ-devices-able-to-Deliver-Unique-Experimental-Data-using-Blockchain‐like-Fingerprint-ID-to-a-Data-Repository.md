@@ -50,7 +50,7 @@ Data used to support the findings of this study are available for anyone to down
 <br>
 
 **Declaration of generative AI and AI-assisted technologies in the writing process**<br>
-During the preparation of this work the author(s) used the Grammarly Extension for MS Word in order to Mitigate possible plagiarism on copy and editing from the internet. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+During the preparation of this work the author(s) used the [Grammarly Extension for MS Word]([References and Symbols used](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/References-and-Symbols-used)) in order to Mitigate possible plagiarism on copy and editing from the internet. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
 
 
 <br>
