@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 In 2023, storing experimental data makes more sense by doing it in an individual file rather than a common centralized database server. The advantages of individual files such as Microsoft Excel and [SQLite](https://en.wikipedia.org/wiki/SQLite), over a common database, can be summarized due to the centralized nature of the latter. In a centralized form, is more difficult and more complex to share experimental data contents. It also requires additional software and setup for someone wanting to access it offline. Another advantage over a centralized DB server is the fact individual files can be stored in a censorship-resistant, for instance on the [Interplanetary File System](https://en.wikipedia.org/wiki/InterPlanetary_File_System) (IPFS) Network. Accessing data stored in individual files is simple and easy nowadays. For cases of Big Data records above Excel’s maximum number of allowed data rows, SQLite database files are well-suited and fully compatible with Python or any other programming language with more than enough open-source libraries available on [GitHub](https://www.linkedin.com/post/edit/6972118494293200896/?author=urn%3Ali%3Afs_miniProfile%3AACoAAALtC6EBJ6d6JXhX9Z-GETHmJ7t82HoQ1GY). 
 
 <br>
@@ -45,3 +47,5 @@ In summary, the smart data acquisition device (SDAD) presented here enables a re
 #
 
 <br>
+
+</div>
