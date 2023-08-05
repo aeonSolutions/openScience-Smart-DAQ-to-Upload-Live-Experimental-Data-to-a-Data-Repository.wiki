@@ -17,7 +17,10 @@ When considering public availability of experimental data, it can only be found 
 
 #### Notification, and Diffusion of Experimental Data
 
-The first notification systems appeared in the 1980s in computers using operating systems such as AmigaOS and Windows 1.0 when the first taskbars were introduced.  However, it was only with Windows 95 that term became known and used.  The notification area is usually located at the bottom or at the top of a screen and initially had the purpose to provide short text notifications about any tasks running in the background of a system. Nowadays, it serves all kinds of purposes, and in particular, the ability to receive a notification from another device connected to the network or internet, and is referred to as push notification. This type of notification is typically used to deliver updates from the network, on any information that requires special attention, or immediate human interaction. Can be classified into update notifications, location trigger notifications, real-time notifications, subscription notifications, achievement notifications, reminder notifications, personalized notifications, and time-aware notifications. 
+The first notification systems appeared in the 1980s in computers using operating systems such as AmigaOS and Windows 1.0 when the first taskbars were introduced.  However, it was only with Windows 95 that term became known and used.  The notification area is usually located at the bottom or at the top of a screen and initially had the purpose to provide short text notifications about any tasks running in the background of a system. 
+
+Nowadays, it serves all kinds of purposes, and in particular, the ability to receive a notification from another device connected to the network or internet, and is referred to as push notification. This type of notification is typically used to deliver updates from the network, on any information that requires special attention, or immediate human interaction. Can be classified into update notifications, location trigger notifications, real-time notifications, subscription notifications, achievement notifications, reminder notifications, personalized notifications, and time-aware notifications.  In a research work by Sahami et al. [9] were analyzed approximately 200 million notifications from more than 40,000 users. Their work included subjective perceptions of users in the analysis and a total of five major findings are presented as recommendations for developers on how to effectively use them.  Mehrotra et al. [10] research work is possible to find a classification model to predict notification acceptance using as inputs the notification content and context.  Pielot et al. [11] introduced a machine-learning model that can anticipate if a user will read a message within the next few minutes after receiving a notification.  In another research work by Pielot et al. [12] a machine-learning model was developed to predict whether a user would click on a notification and engage with the content. This model can assist in determining the best moments to send notifications.
+
 
 (...)
 
@@ -35,12 +38,3 @@ The first notification systems appeared in the 1980s in computers using operatin
 <br>
 
 
-
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
-### References
-[3.1] - [A State Transition Model for Mobile Notifications via Survival Analysis](https://arxiv.org/abs/2207.03099)
