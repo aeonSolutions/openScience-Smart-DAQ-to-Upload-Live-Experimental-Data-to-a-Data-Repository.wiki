@@ -115,4 +115,14 @@ PCB design was made to fit any universal ABS box with dimensions of 54x46mm. On 
 
 <br>
 
+# 
+<div align="center">
+
+[Swarm Intelligence](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Swarm-Intelligence)  <<  Proposed PCB electronics hardware for Live Data Acquisition  >>  [Time Dependency when Automating Data Collection](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Time-Dependency-when-Automating-Data-Collection)
+</div>
+
+#
+
+<br>
+
 </div>
