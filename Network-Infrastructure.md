@@ -4,8 +4,11 @@
 
 <div align="justify"> 
 
+(...)
 
 ## Time Dependency when Automating Data Collection
+
+(...)
 
 <br>
 
