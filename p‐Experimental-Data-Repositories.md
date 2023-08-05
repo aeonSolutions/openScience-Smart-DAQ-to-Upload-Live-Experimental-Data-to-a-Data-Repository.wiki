@@ -8,6 +8,9 @@ In 2023, storing experimental data makes more sense by doing it in an individual
 
 <br>
 
+
+<div align="center"> 
+
 <p>
 Table 1 List of data repositories with an API
 
@@ -22,6 +25,8 @@ Data in Brief: | No | No
 Scientific Data | No | No
 
 </p>
+
+</div>
 
 <br>
 
