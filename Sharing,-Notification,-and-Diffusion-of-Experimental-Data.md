@@ -21,9 +21,7 @@ The first notification systems appeared in the 1980s in computers using operatin
 
 Nowadays, it serves all kinds of purposes, and in particular, the ability to receive a notification from another device connected to the network or internet, and is referred to as push notification. This type of notification is typically used to deliver updates from the network, on any information that requires special attention, or immediate human interaction. Can be classified into update notifications, location trigger notifications, real-time notifications, subscription notifications, achievement notifications, reminder notifications, personalized notifications, and time-aware notifications.  In a research work by Sahami et al. [9] were analyzed approximately 200 million notifications from more than 40,000 users. Their work included subjective perceptions of users in the analysis and a total of five major findings are presented as recommendations for developers on how to effectively use them.  Mehrotra et al. [10] research work is possible to find a classification model to predict notification acceptance using as inputs the notification content and context.  Pielot et al. [11] introduced a machine-learning model that can anticipate if a user will read a message within the next few minutes after receiving a notification.  In another research work by Pielot et al. [12] a machine-learning model was developed to predict whether a user would click on a notification and engage with the content. This model can assist in determining the best moments to send notifications.
 
-
-(...)
-
+This research work presented here is a step forward in enabling automated time-aware notifications about experimental data updates. For instance, is possible to configure a notification subscription list, on an update to a public data repository, to send a notification to all subscribers of that list. 
 
 <br>
 
