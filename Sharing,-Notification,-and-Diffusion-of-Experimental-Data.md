@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 ### 4	Sharing, Notification, and Diffusion of Experimental Data
 In the 90s when scientific publishing transitioned to this digital reality, to promote sharing of research data, editors and publishers began accepting what became known as “supplementary data files”, in the submission form with an addition of an additional file upload option. These “supplementary files” were not part of the published publication and served only the purpose of facilitating the review process and evaluation of work. They were also associated with a single journal publication, and sharing only happened upon formal contact and request. 
 Supplementary data files always had an ambiguous status as part of a publication and over time the released datasets became subject of detail and often specifically curated for publication. 
@@ -36,3 +38,4 @@ This research work presented here is a step forward in enabling automated time-a
 <br>
 
 
+</div>
