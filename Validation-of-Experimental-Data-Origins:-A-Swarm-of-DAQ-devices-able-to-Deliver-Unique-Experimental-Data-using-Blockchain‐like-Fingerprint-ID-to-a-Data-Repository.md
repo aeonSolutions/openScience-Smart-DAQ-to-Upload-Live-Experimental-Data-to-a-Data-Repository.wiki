@@ -14,7 +14,7 @@ This paper discusses an innovative experimental setup and procedure for the auto
 Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository (September 5, 2022). Available at [http://dx.doi.org/10.2139/ssrn.4210504](https://dx.doi.org/10.2139/ssrn.4210504)
 #
 
-**Status:**  work in progress   **document revision:** 05-08-2023     **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx) with embedded 360 videos
+**Status:**  work in progress   **document revision:** 05-08-2023     **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx) with embedded 360 videos<br>*Corresponding author: +32 471 632 520 (WhatsApp only)
 
 <br>
 
@@ -34,45 +34,34 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 12. [References and Symbols used](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/References-and-Symbols-used)
 
 <br>
-<br>
 
-*Corresponding author: +32 471 632 520 (WhatsApp only)
-
-<br>
-
-**CRediT Author Statement**
- 
+**CRediT Author Statement**<br>
 Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
 
 <br>
 
-**Data Availability**
-
+**Data Availability**<br>
 Data used to support the findings of this study are available for anyone to download and use on the following dataverse: https://dataverse.harvard.edu/dataverse/MiguelTomasMainDataverse. PCB electronics hardware design KiCad files are available on GitHub with a Creative Commons License: https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo
  
 <br>
 
-**Declaration of generative AI and AI-assisted technologies in the writing process** 
-
+**Declaration of generative AI and AI-assisted technologies in the writing process**<br>
 During the preparation of this work the author(s) used the Grammarly Extension for MS Word in order to Mitigate possible plagiarism on copy and editing from the internet. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
 
 
 <br>
 
-**Declaration of Competing Interest**
-
+**Declaration of Competing Interest**<br>
 To this date, the author declares to have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 <br>
 
-**About the Author**
-
+**About the Author**<br>
 Miguel Tomás has been researching and implementing technology solutions for start-up businesses and public institutions for the past 20 years. To learn more about the author, connect to his LinkedIn profile page using the following web address: https://www.linkedin.com/in/migueltomas/
 
 <br>
 
-**A final statement about Mental Health in Science**
-
+**A final statement about Mental Health in Science**<br>
 It is found recurrently on the internet news and comments about another scientific researcher, in particular junior and medior researchers, going through some kind of mental health difficulties in particular those associated with sensory overload events. Promoted by abusive usage of wireless devices, assembled or modified to actuate at a distance and invisible, causing harm to a victim’s neurobiology. This is an old area of knowledge, that now needs to be openly discussed and commented, in a peaceful constructive way towards identification of solutions to all abusive usages of wireless frequency waves (radiation or vibration) in electronic devices. Open solutions are the correct path toward safety in usage of all things related to such technologies. Be knowledgeable to stay safe.  
 
 <br>
