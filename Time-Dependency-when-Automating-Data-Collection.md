@@ -2,15 +2,10 @@
 
 <br>
 
+<div align="justify"> 
+
 ...
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
-### References
-[10.0] - 
+</div>
