@@ -1,3 +1,5 @@
+<div align="justify"> 
+
 ### Symbols used 
 
                      ∆     Max({i})- Min({i})
@@ -28,3 +30,5 @@
 [11]	Martin Pielot, Rodrigo de Oliveira, Haewoon Kwak, and Nuria Oliver. 2014. Didn’t you see my message?: predicting attentiveness to mobile instant messages. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. ACM, 3319–3328.
 
 [12]	 Martin Pielot, Bruno Cardoso, Kleomenis Katevas, Joan Serrà, Aleksandar Matic, and Nuria Oliver. 2017. Beyond interruptibility: Predicting opportune moments to engage mobile phone users. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 1, 3 (2017), 91.
+
+</div>
