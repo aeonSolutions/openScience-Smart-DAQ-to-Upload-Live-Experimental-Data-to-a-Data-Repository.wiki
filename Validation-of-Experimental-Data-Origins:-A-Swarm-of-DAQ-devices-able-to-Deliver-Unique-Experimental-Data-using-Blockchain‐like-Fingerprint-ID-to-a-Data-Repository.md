@@ -1,5 +1,5 @@
-## Miguel Tomás(1)*, Kiera Tabatha(2)
-(1,2) ~~Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona~~
+## Miguel Tomás<sup>1*</sup>, Kiera Tabatha<sup>2</sup>
+<sup>1,2</sup> ~~Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona~~
 
 <div align="justify"> 
 
