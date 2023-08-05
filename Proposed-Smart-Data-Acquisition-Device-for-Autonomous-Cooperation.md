@@ -15,7 +15,7 @@ Network connectivity on the hardware is possible through a CAN V2.0B, a TSSOP-20
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_154042878.png" width="45%">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/image_2023-07-27_154218338.png" width="45%">
   <br>
-  Figure 9.1 - Hardware Electronics Prototyped for "live" acquisition of experimental data
+  Figure 9.1 - SDAD assembled into a waterproof acrylic case and ready to be installed on top of a cylindrical specimen 
 </p>
 
 The hardware has cryptographic capabilities, a SOIC-8 ATSHA204A IC from Microchip, to provide secure data communications (SHA-256), and more importantly, to provide unique sensor data measurements to the network in real-time. This is a mandatory component that serves the purpose of delivering a unique hash signature on any individual sensor data measurements made, including from the smart structural composites it connects, while providing information about the relative location of live (time) sensor measurements and also the electronics itself that did the measurements. 
