@@ -42,7 +42,7 @@
 # 
 <div align="center">
 
-[Introduction](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Introduction) <<  References and Symbols used  
+[Conclusions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Conclusions) <<  References and Symbols used  
 </div>
 
 #
