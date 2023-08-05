@@ -17,27 +17,10 @@ When considering public availability of experimental data, it can only be found 
 
 #### Notification, and Diffusion of Experimental Data
 
-(...)
-
-Push notifications
-
-A push notification is a message sent by an application to an endpoint device. 
-
-push notifications are typically used to deliver updates, on any information that requires special attention, or needs to be actioned quickly.
-
-
-Types of notifications:
-
-- Update notifications
-- Location trigger notifications
-- LIVE notifications
-- Subscription notifications
-- Achievement notifications
-- Reminder notifications
-- Personalized notifications
-- Time-aware notifications
+The first notification systems appeared in the 1980s in computers using operating systems such as AmigaOS and Windows 1.0 when the first taskbars were introduced.  However, it was only with Windows 95 that term became known and used.  The notification area is usually located at the bottom or at the top of a screen and initially had the purpose to provide short text notifications about any tasks running in the background of a system. Nowadays, it serves all kinds of purposes, and in particular, the ability to receive a notification from another device connected to the network or internet, and is referred to as push notification. This type of notification is typically used to deliver updates from the network, on any information that requires special attention, or immediate human interaction. Can be classified into update notifications, location trigger notifications, real-time notifications, subscription notifications, achievement notifications, reminder notifications, personalized notifications, and time-aware notifications. 
 
 (...)
+
 
 <br>
 
