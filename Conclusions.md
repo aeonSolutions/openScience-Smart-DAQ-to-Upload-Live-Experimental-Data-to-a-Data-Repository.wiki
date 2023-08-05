@@ -13,7 +13,7 @@
 # 
 <div align="center">
 
-[Experimental Setup Concept and Prototype](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Setup-Concept-and-Prototype) <<  **Conclusions**  >>  [References and Symbols used](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/References-and-Symbols-used)
+[Proposed Smart Data Acquisition Device](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-Smart-Data-Acquisition-Device-for-Autonomous-Cooperation) <<  **Conclusions**  >>  [References and Symbols used](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/References-and-Symbols-used)
 </div>
 
 #
