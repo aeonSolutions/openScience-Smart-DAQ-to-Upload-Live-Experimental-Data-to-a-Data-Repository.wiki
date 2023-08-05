@@ -40,7 +40,7 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 <br>
 
 **CRediT Author Statement**<br>
-Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, Hardware, Software, Data curation, Visualization, Investigation. Validation, Writing, Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) Writing, Reviewing and Editing
+Miguel Tomás (https://orcid.org/0000-0002-5910-5179) Conceptualization, Methodology, [Hardware](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/PCB%20Schematic), [Software](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/Firmware%20Code), Data curation, Visualization, Investigation. Validation, [Writing](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx), Funding, Kiera Tabatha (https://orcid.org/0000-0003-2656-4798) [Writing](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Validation%20of%20Experimental%20Data%20Origins%3A%20A%20Swarm%20of%20DAQ%20devices%20able%20to%20Deliver%20Unique%20Experimental%20Data/paper.docx), Reviewing and Editing
 
 <br>
 
