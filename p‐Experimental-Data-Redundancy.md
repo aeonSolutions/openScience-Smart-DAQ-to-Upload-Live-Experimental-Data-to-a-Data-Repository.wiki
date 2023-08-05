@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 Experimental Data Redundancy during an experiment is made on every dataset uploaded to a data repository, for instance, a dataverse, where previously uploaded dataset values are reuploaded on each subsequent dataset with newer data. On the repository side, as an experiment advances, the number of dataset files available increases, with overlapping measured sensor data values between consecutive files.
 
 The last dataset upload holds all data values with a unique fingerprint ID and is linked together in a blockchain-like kind of logic.
@@ -26,3 +28,4 @@ During the day, at work hours, and during the night when all is dark.
 
 <br>
 
+</div>
