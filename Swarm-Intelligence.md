@@ -18,7 +18,7 @@
 <div align="center">
 
 
-[Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)  <<  **Swarm Intelligence** >>  [Proposed PCB electronics hardware for Live Data Acquisition](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-PCB-electronics-hardware-for-Live-Data-Acquisition)
+[Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)  <<  **Swarm Intelligence** >>  [Network Infrastructure](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Network-Infrastructure)
 </div>
 
 #
