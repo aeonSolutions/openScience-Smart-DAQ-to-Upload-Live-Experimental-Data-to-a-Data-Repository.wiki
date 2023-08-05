@@ -152,13 +152,26 @@ It is also possible to link experimental data blocks collected from different ba
 Finally, this smart DAQ, allows the linkage of individual sensor data measurements across different research projects, whether happening in the same physical laboratory or at different laboratory locations. The same principles previously stated are applied. Individual Smart DAQs are set up and configured to exchange data autonomously, with the purpose of generating, storing, managing, and exchanging unique data fingerprint IDs from the different experimental data sources.
 
 
+## Experimental Setup Concept and Prototype
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=EvLZCIj2IXs" target="_blank">
+    <img src="http://img.youtube.com/vi/EvLZCIj2IXs/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a>
+
+ <br>
+  Video 1 – 360° view preliminary setup instrumentation of a "rammed earth" specimen with a 12-bit Smart DAQ
+</p>
+
+<br>
+
 
 <br>
 
 # 
 <div align="center">
 
-[Network Infrastructure](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Network-Infrastructure)  <<  **Proposed PCB electronics hardware for Live Data Acquisition**  >>  [Experimental Setup Concept and Prototype](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Setup-Concept-and-Prototype)
+[Network Infrastructure](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Network-Infrastructure)  <<  **Proposed PCB electronics hardware for Live Data Acquisition**  >>  [Conclusions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Conclusions)
+</div>
 </div>
 
 #
