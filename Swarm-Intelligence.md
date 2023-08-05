@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 **Five Principles of Swarm Intelligence**
 
 - Awareness: each member must be aware of its surroundings and abilities
@@ -12,11 +14,4 @@
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
-### References
-[7.0] - 
+</div>
