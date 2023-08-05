@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 Current scientific methods use traditional data acquisition devices (DAD) for doing experimental data measurements and collection. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worst, forgery of experimental data. To this date, there are no DADs able to automate experimental data acquisition in a scientific experiment, making it transparent and trustworthy beyond common critiques found nowadays. 
 
 This scientific research presents an innovative experimental setup and procedure acquisition of experimental data and management in real-time compatible with any open environment. The proposed prototype for a smart data acquisition device (SDAD) has the minimum hardware characteristics to handle data measurements collected from sensors locally connected to it, store it on a local database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a [dataverse](https://dataverse.org/).
@@ -27,3 +29,4 @@ Early concept versions of the proposed SDAD were simple component assemblies of 
 
 
 
+</div>
