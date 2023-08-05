@@ -158,7 +158,7 @@ Finally, this smart DAQ, allows the linkage of individual sensor data measuremen
 # 
 <div align="center">
 
-[Swarm Intelligence](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Swarm-Intelligence)  <<  **Proposed PCB electronics hardware for Live Data Acquisition**  >>  [Time Dependency when Automating Data Collection](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Time-Dependency-when-Automating-Data-Collection)
+[Network Infrastructure](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Network-Infrastructure)  <<  **Proposed PCB electronics hardware for Live Data Acquisition**  >>  [Experimental Setup Concept and Prototype](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Setup-Concept-and-Prototype)
 </div>
 
 #
