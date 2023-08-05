@@ -55,6 +55,13 @@ Data used to support the findings of this study are available for anyone to down
  
 <br>
 
+**Declaration of generative AI and AI-assisted technologies in the writing process** 
+
+During the preparation of this work the author(s) used the Grammarly Extension for MS Word in order to Mitigate possible plagiarism on copy and editing from the internet. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+
+
+<br>
+
 **Declaration of Competing Interest**
 
 To this date, the author declares to have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
