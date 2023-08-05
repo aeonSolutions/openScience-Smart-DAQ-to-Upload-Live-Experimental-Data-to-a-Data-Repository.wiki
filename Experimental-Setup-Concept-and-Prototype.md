@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 <p align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=EvLZCIj2IXs" target="_blank">
     <img src="http://img.youtube.com/vi/EvLZCIj2IXs/mqdefault.jpg" alt="Watch the video"  border="10" />
@@ -13,11 +15,16 @@
 
 <br>
 
-### Symbols used 
+</div>
 
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
+<br>
 
+# 
+<div align="center">
 
-### References
-[11.0] - 
+[Time Dependency when Automating Data Collection](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Time-Dependency-when-Automating-Data-Collection)  <<  Experimental Setup Concept and Prototype  >>  [Conclusions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Conclusions)
+</div>
+
+#
+
+<br>
