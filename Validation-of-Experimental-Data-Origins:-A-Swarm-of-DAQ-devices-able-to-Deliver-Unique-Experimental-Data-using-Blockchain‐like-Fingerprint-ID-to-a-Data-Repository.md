@@ -27,8 +27,7 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 3. [Experimental Data Authenticity and Trustworthiness](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)
 4. [Smart DAQ Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Autonomous-Cooperation)
 5. [Swarm Intelligence](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Swarm-Intelligence)
-
-6. [Proposed PCB electronics hardware for Live Data Acquisition](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-PCB-electronics-hardware-for-Live-Data-Acquisition)
+6. [Proposed Smart Data Acquisition Device for Autonomous Cooperation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-Smart-Data-Acquisition-Device-for-Autonomous-Cooperation)
 7. [Time Dependency when Automating Data Collection](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Time-Dependency-when-Automating-Data-Collection)
 8. [Experimental Setup Concept and Prototype](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Setup-Concept-and-Prototype)
 9. [Conclusions]()
