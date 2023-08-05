@@ -57,14 +57,3 @@ This research work presented here is a step forward in addressing one of the mai
 #
 
 <br>
-
-### References
-[1]	Borgman, Christine L. (2015-01-02). Big Data, Little Data, No Data: Scholarship in the Networked World. Cambridge, MA, USA: MIT Press. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier)) [978-0-262-02856-1](https://en.wikipedia.org/wiki/Special:BookSources/978-0-262-02856-1).
-
-[2]	Ficarra, Victoria; Fosci, Mattia; Chiarelli, Andrea; Kramer, Bianca; Proudman, Vanessa (2020-10-30). Scoping the Open Science Infrastructure Landscape in Europe (Report). Retrieved 2021-10-31.
-
-[3]	Baker, M. 1,500 scientists lift the lid on reproducibility. Nature 533, 452–454 (2016). https://doi.org/10.1038/533452a
-
-[4]	ATCC, “Six factors affecting reproducibility in life science research and how to handle them”, available as an article on Nature website: https://www.nature.com/articles/d42473-019-00004-y
-
-[5]	Olavo B. Amaral, Kleber Neves. “Reproducibility: expect less of the scientific paper”, Nature 597, 329-331 (2021) doi: https://doi.org/10.1038/d41586-021-02486-7
