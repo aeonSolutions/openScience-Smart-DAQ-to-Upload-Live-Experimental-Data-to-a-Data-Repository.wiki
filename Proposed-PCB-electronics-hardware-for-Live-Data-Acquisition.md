@@ -2,7 +2,7 @@
 
 <br>
 
-
+<div align="justify"> 
 
 [*] Structural smart, carbon fiber-based, composites can be utilized for automation of Structural Health Monitoring and structural self-repair [19][20]. Connected with hardware electronics capable of running more complex tasks beyond the simple ability of automatic sensing and calibration enhance further autonomous sensing ability of this type of structural composite materials.
 For this research work, was designed in KiCad and prototyped hardware electronics (figure 4) capable of local edge server computing tasks such as machine learning and artificial intelligence modeling of live data, collected onboard plus live data being relayed over the structural monitoring network. It also has the ability to store data locally and perform autonomous real-time decision-making in regards to structural health & serviceability.
@@ -115,11 +115,4 @@ PCB design was made to fit any universal ABS box with dimensions of 54x46mm. On 
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
-### References
-[9.0] - 
+</div>
