@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 ## Open Science
 
 Initial concepts of scientific data, as we know it today, were developed in the last century in tandem with advances in computing technologies in particular the desktop PC and network connectivity. This enabled scientific researchers faster processing of experimental data and analysis as computing power increased over the decades. The increased data availability and the possibility to connect to remote scientific teams. 
@@ -57,3 +59,5 @@ This research work presented here is a step forward in addressing one of the mai
 #
 
 <br>
+
+</div>
