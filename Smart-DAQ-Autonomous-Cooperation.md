@@ -2,6 +2,8 @@
 
 <br>
 
+<div align="justify"> 
+
 With the proposed Swarm model is possible to set up many Smart Data Acquisition Devices (SDAD) to collaborate together autonomously and link individual measurements on each individual specimen, together, by sharing individual unique data fingerprint data IDs (UDFID) with each other stored redundantly, across the different local databases.
 
 **DAQ Cooperation in the same batch and the same experiment**
@@ -39,11 +41,4 @@ Finally, this smart DAQ, allows the linkage of individual sensor data measuremen
 
 <br>
 
-### Symbols used 
-
-                     ∆     Max({i})- Min({i})
-                     θ     node weight 
-
-
-### References
-[6.0] - 
+</div>
