@@ -20,7 +20,7 @@ These resources play a crucial role in facilitating the sharing and accessibilit
 
 <br>
 
-### Open scientific data
+## Open scientific data
 Open scientific data, also known as open research data, refers to a type of open data where observations and outcomes of scientific activities are available in a publicly accessible format. This scientific information is made available to anyone who wishes to analyze or reuse it. The primary need when advocating for open data is to enable broader and faster verification of scientific claims. This is done by allowing others, elsewhere, to examine the reproducibility of results. 
 
 According to Christine Borgman[1], there are four main rationales for sharing data that are commonly discussed in regulatory and public discussions about scientific open data: research reproducibility, public accessibility, research valorization, and increased research and innovation. 
