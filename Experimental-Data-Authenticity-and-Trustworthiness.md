@@ -15,13 +15,8 @@ The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. 
 
 **Universal Numerical Fingerprint**
  
-The Universal Numerical Fingerprint (UNF) is a unique signature of the semantic content of a digital object. It is not simply a checksum of a binary data file. Instead, the UNF algorithm approximates and normalizes the data stored within. A cryptographic hash of that normalized (or canonicalized) representation is then computed. The signature is thus independent of the storage format. E.g., the same data object stored in, say, SPSS and Stata, will have the same UNF.
-
-UNF version 5, on which current version 6 is based, was originally described in Dr. Micah Altman’s paper “A Fingerprint Method for Verification of Scientific Data”, Springer Verlag, 2008. The reader is encouraged to consult it for an explanation of the theory behind UNF.
-
-More detailed information can be found on the dataverse.org website here.
-
-An artificial” list of sample UNFs of various data types is provided with the source of the UNF v6 Java implementation.
+The Universal Numerical Fingerprint (UNF) is a unique signature to represent the meaning of a digital object. The UNF algorithm creates a unique code from an initial data string after normalization. 
+This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13]. 
 
 
 **Custom Implementation of a UNF**
