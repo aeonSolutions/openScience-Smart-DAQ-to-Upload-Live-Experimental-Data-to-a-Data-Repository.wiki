@@ -116,15 +116,12 @@ This research work presented here is a step forward in enabling automated time-a
 <br>
 
 ### 2.3 - Experimental Data Redundancy
-Experimental Data Redundancy during an experiment is made on every dataset uploaded to a data repository, for instance, a dataverse, where previously uploaded dataset values are reuploaded on each subsequent dataset with newer data. On the repository side, as an experiment advances, the number of dataset files available increases, with overlapping measured sensor data values between consecutive files.
+Data redundancy is a terminology utilized to refer to identical or duplicate data elements persistently stored and maintained in multiple locations within a database or system.  The main advantage of having duplicate exact copies of a dataset is the availability of the data it contains in the event of corruption, failure, or deletion of any other copy.  Hosting multiple copies of the same experimental data on multiple data servers enables separate auditing of the datasets to examine for variance and discrepancies and reduces the risk of discrepancies or data forging that any other way goes unnoticed. 
+The proposed data acquisition method on this work, experimental data redundancy happens during an experiment made on every dataset uploaded to a data repository, for instance, a dataverse, where previously uploaded dataset values are reuploaded on each subsequent upload with newer data. On the repository side, as an experiment advances, the number of dataset files available increases, with overlapping measured sensor data values between consecutive files. The last dataset upload holds all data values with a unique fingerprint ID and is linked together in a blockchain-like kind of logic.
+It is important to mention here, the importance of randomized time intervals for the dataset uploads as a way to improve data trustworthiness during acquisition of sensor data. Therefore, with the SDAD is possible to implement the following functionalities on the device itself:
+-	randomized dataset uploads to a data repository, made by the SDAD during an experiment and without human intervention. 
+-	dataset uploads upon request made remotely by the data repository.
 
-The last dataset upload holds all data values with a unique fingerprint ID and is linked together in a blockchain-like kind of logic.
-
-It is important to mention here, the importance of linear timed dataset uploads as a way to assist in data acquisition validation of experimental data origins. Therefore, is important to happen:
-
-TRUE randomized dataset uploads to a data repository, by the smart DAQ setup in any experiment and during the course of an experimental campaign
-TRUE randomized dataset uploads requests made remotely by the data repository.
-During the day, at work hours, and during the night when all is dark.
 
 
 
