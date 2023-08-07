@@ -51,6 +51,10 @@ The proposed SDAD is of type "Internet of Everything" (IoE) able to connect with
 
 The main principle of operation behind blockchain technology, to make difficult modifications to a data record once it’s written to a block and consists in connecting all data blocks among each other since the creation of the first at the beginning of an experiment, experimental campaign, or beginning of a research project. Every block of data created references the UFPID of the previous block. This way, for modification to the data record stored in a block, the corresponding UFPID changes, forcing the next blocks to modify accordingly. To modify a block is needed a rewrite on all blocks.
 
+The proposed changes in section 3.2 to the data vector of the UNF to be normalized is added two final data values to include the following data values:
+- The UFPID of the previous data record. On creation of the first block holds a NULL value
+- The UFPID of the data record being creation upon sensor data measurements 
+
 
 <br>
 
