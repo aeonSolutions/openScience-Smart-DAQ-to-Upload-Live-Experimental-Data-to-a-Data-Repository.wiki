@@ -14,24 +14,19 @@ The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. 
 
 
 ## Universal Numerical Fingerprint 
-The Universal Numeric Fingerprint (UNF) is a tool that uses an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format.
+The Universal Numeric Fingerprint (UNF) is a tool that uses an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format. This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized on Algorithm 1.
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/algorithm%201.png" height="450px">
-</p>
 
-
-This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized on Algorithm 1.
-
-
-<p align="center">
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%201.png" height="190px">
 </p>
 
 To calculate the UNF of a vector is required to terminate each character string ,VCSi, with a POSIX end-of-line character ,\n, and a null byte \000. A missing value is represented with 3 null bytes \000\000\000. Next concatenate, Ve, all the individual character strings, VCSi, and compute the SHA256 hash of the combined string truncated to 128. Encode the resulting string in base64, for readability. Prepend the encoded hash string with the signature header UNF:6: , where 6 indicates the current version of the algorithm in use (see [www.dataverse.org](http://www.dataverse.org/)). Below is an example for a more visual comprehension of the procedure for a numeric vector {1.23456789, <MISSING VALUE>, 0} and a default normalization of N=7:
 
 
 <p align="center">
+  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%201.png" height="190px">
+
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%202.png" height="250px">
 </p>
   
@@ -62,7 +57,7 @@ The proposed changes to Micah Altman's [13] UNF algorithm are on the data vector
 
 - local date & time [1];
 - sensor data array [1...n];
--onboard temperature [1];
+- onboard temperature [1];
 - onboard humidity [1];
 - onboard motion vector [x, y, z];
 - onboard yaw vector [x, y, z];
