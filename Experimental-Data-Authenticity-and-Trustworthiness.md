@@ -54,6 +54,11 @@ The main principle of operation behind blockchain technology is to make difficul
 The proposed changes in section 3.2 to the data vector of the UNF to be normalized is added one final data value to include the UFPID of the previous data record. On creation of the first block holds a NULL value.
 
 
+**Verification of the blockchain integrity**
+
+Verification of the blockchain integrity is made in parallel during an experimental campaign and using separate computing resources. It can be made on any Laptop/computer of the scientific researcher responsible for the experimental data measurements and collection, by any of the team members, or by any other person, who wants to perform a data auditing, for instance, the editorial team of a journal when submitting any communication related to existing datasets in a data repository. The task consists of generating the UFPID for each stored experimental data record in a dataset file or database and comparing it with the existing UFPID for the same data record.  Both records must exactly match and for all data records stored in a dataset file or database file.    
+
+
 <br>
 
 # 
