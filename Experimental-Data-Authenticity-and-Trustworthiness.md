@@ -46,6 +46,11 @@ The proposed changes to Micah Altman's [13] UNF algorithm are made to the data v
 
 This additional data string added to the data vector holding a single experimental data record is then used to generate a UNF that enables linkage to a specific SDAD by adding specific environmental time-dependent sensor data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it is included information about the motion/displacement of the SDAD itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.
 
+## 3.3 - Blockchain
+The proposed SDAD is of type "Internet of Everything" (IoE) able to connect with others using swarm intelligence.  Experimental data collected is stored in a block format, meaning, a single block stores an individual data record of experimental data written to it, the UFPID of the previous block, and its own UFPID.
+
+The main principle of operation behind blockchain technology, to make difficult modifications to a data record once it’s written to a block and consists in connecting all data blocks among each other since the creation of the first at the beginning of an experiment, experimental campaign, or beginning of a research project. Every block of data created references the UFPID of the previous block. This way, for modification to the data record stored in a block, the corresponding UFPID changes, forcing the next blocks to modify accordingly. To modify a block is needed a rewrite on all blocks.
+
 
 <br>
 
