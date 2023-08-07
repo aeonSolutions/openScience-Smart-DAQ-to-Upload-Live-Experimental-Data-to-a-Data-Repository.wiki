@@ -14,7 +14,7 @@ The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. 
 
 
 ## Universal Numerical Fingerprint 
-The Universal Numeric Fingerprints (UNF’s) is an algorithmic tool used to verify that a data matrix or related digital object that is produced in one software environment and/or format has been correctly interpreted when moved to a different environment and/or format. 
+The Universal Numeric Fingerprint (UNF) is a tool that uses an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format.
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/algorithm%201.png" height="450px">
