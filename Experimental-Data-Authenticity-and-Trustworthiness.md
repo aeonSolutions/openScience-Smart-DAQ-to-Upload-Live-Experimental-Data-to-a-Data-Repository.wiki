@@ -14,47 +14,30 @@ The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. 
 
 
 ## Universal Numerical Fingerprint 
-The Universal Numeric Fingerprint (UNF) is a tool that uses an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format. This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized on Algorithm 1.
+The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format. This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized in Algorithm 1 below.
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/algorithm%201.png" height="450px">
 
 </p>
 
-To calculate the UNF of a vector is required to terminate each character string ,VCSi, with a POSIX end-of-line character ,\n, and a null byte \000. A missing value is represented with 3 null bytes \000\000\000. Next concatenate, Ve, all the individual character strings, VCSi, and compute the SHA256 hash of the combined string truncated to 128. Encode the resulting string in base64, for readability. Prepend the encoded hash string with the signature header UNF:6: , where 6 indicates the current version of the algorithm in use (see [www.dataverse.org](http://www.dataverse.org/)). Below is an example for a more visual comprehension of the procedure for a numeric vector {1.23456789, <MISSING VALUE>, 0} and a default normalization of N=7:
-
+To calculate the UNF of a vector the first step consists in calculating a rounded number of each sensor data value with a precision of N, converted to a character string, 〖VCS〗_i, and terminated with a POSIX end-of-line character, \n, plus a null byte \000.  To convert a zero value to a positive zero the notation to use is +0.e+ , for a negative zero -0.e+. When a data value is NULL is added as a missing value represented with 3 null bytes \000\000\000.  Boolean values are integer representations of 0 and 1. 
+If an element is an IEEE 754, non-finite, special floating-point value, the corresponding value representation is made using lowercase +inf, -inf, or +nan.  For cases where value V_i is a character string, it needs to be in Unicode UTF-8 bit encoding and truncated to the number of bytes used to hash. The default value is 128.
+	In regards to date and time values, the date follows the zero-padded form YYYY-MM-DD, YYYY, or YYYY-MM. The ISO 8601 is used for the representation of Time using the format hh:mm:ss.fffff with 2 digits, zero-padded numbers except for fffff must contain no non-significant zeroes, to represent fractions of a second. To format a combined date and time value the (full) date representation, a single letter “T”, and the time representation are concatenated together to form a single character string value (partial date representations are not allowed). Finally, to represent a date-time interval concatenate two date-time values separated by a slash “/”. 
+When all character strings are converted and formatted the next step consists of concatenating, V_e, with all the individual character strings, 〖VCS〗_i, to compute the SHA256 hash of the combined string truncated to 128.  Finally the produced hash string is encoded in base64, for readability purposes, and prepend with the signature header UNF:Y: , where Y indicates the current version of the algorithm in use (see [www.dataverse.org](http://www.dataverse.org/)). Example 2 shows this procedure in a more visual manner for a numeric vector {1.23456789, <MISSING VALUE>, 0} and a default normalization of N=7:
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%201.png" height="190px">
 
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%202.png" height="250px">
 </p>
-  
-
-An exception to the “leading non-zero digit” rule exit for representation of zero values as follows:
--	+0.e+ for positive zero
--	-0.e+ for negative zero.
-
-If an element is an IEEE 754, non-finite, special floating-point value, represent it as the signed, lowercase, IEEE minimal printable equivalent, that is, +inf, -inf, or +nan. No attempt is made to differentiate between various types of NaNs allowed under IEEE 754.
-
-Encode each character string with Unicode UTF-8 bit encoding. Truncate each string to X characters; the default value of X is 128. No further normalization is performed.
-
-Should be treated as numeric vectors of 0 s and 1 s.
-
-
-Convert calendar dates to a character string of the form YYYY-MM-DD, zero padded. Partial dates in the form YYYY or YYYY-MM are permitted
-
-Time representation is based on an ISO 8601 format hh:mm:ss.fffff. hh, mm and ss are 2 digit, zero-padded numbers. fffff represents fractions of a second, it must contain no trailing (non-significant) zeroes, and must be omitted altogether the value is zero
-
-Format elements that comprise a combined date and time by concatenating the (full) date representation, a single letter “T”, and the time representation. Partial date representations are prohibited in combined date and time values.
-
-Represent intervals by using two date-time values, each formatted as defined previously, and separated by a slash (“/”).
 
 ## Unique Fingerprint Identification
 Micah Altman [13] UNF is a step forward in the verification of scientific data, however, an additional requirement is needed for data measurements themselves can be traced back to their origin.  In particular, the physical location where measurements are collected and transformed into an experimental data record.
-The proposed Unique Fingerprint Identification (UFPID) utilizes Micah Altman's [13] algorithm with specific data values that are unique to the specimen being tested.  Each SDAD has two static serial numbers, that can only change with the replacement of hardware components, this means regardless of the firmware code installed and running the proposed specific values appended to a UNF those signature values do not change. The OEM firmware code proposed here in this work includes, in the generation of the UFPID, sensor data values about the conditions of measurements made. To the sensor data measurements collected at any given point in time, during an experiment, are also added two environmental data values, characteristic of the environment where the experiment is running: the onboard temperature and onboard humidity. A value for motion and yaw with the purpose of motion detection of the specimen itself. Finally, the proposed firmware has the capability to include geo-location data obtained from IP Geo tracing from the internet. The Latitude, Longitude, and also the time of request. This is a configurable and optional data value part of the UFPID when disabled is represented with 3 null bytes \000\000\000.
-The proposed changes to Micah Altman's [13] UNF algorithm are on the data vector to be normalized to add and include the following data values:
 
+The proposed Unique Fingerprint Identification (UFPID) utilizes Micah Altman's [13] algorithm with specific data values that are unique to the specimen being tested.  Each SDAD has two static serial numbers, that can only change with the replacement of hardware components, this means regardless of the firmware code installed and running the proposed specific values appended to a UNF those signature values do not change. The OEM firmware code proposed here in this work includes, in the generation of the UFPID, sensor data values about the conditions of measurements made. To the sensor data measurements collected at any given point in time, during an experiment, are also added two environmental data values, characteristic of the environment where the experiment is running: the onboard temperature and onboard humidity. A value for motion and yaw with the purpose of motion detection of the specimen itself. Finally, the proposed firmware has the capability to include geo-location data obtained from IP Geo tracing from the internet. The Latitude, Longitude, and also the time of request. This is a configurable and optional data value part of the UFPID when disabled is represented with 3 null bytes \000\000\000.
+
+The proposed changes to Micah Altman's [13] UNF algorithm are on the data vector to be normalized to add and include the following data values:
 - local date & time [1];
 - sensor data array [1...n];
 - onboard temperature [1];
@@ -64,8 +47,6 @@ The proposed changes to Micah Altman's [13] UNF algorithm are on the data vector
 - Geo-location data (external IP address and geo-location coordinate resolution from an external public website)
 
 This additional data string added to the data vector holding a single experimental data record is then used to generate a UNF enables linkage to a specific SDAD by adding specific environmental time-dependent sensor data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it is included information about the motion/displacement of the SDAD itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.
-
-
 
 <br>
 
@@ -80,3 +61,4 @@ This additional data string added to the data vector holding a single experiment
 <br>
 
 </div>
+
