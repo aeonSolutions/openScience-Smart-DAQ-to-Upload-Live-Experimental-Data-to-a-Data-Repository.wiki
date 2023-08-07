@@ -12,7 +12,7 @@ Finally, is also possible to implement MD5 checksum, or other authenticity file 
 
 The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. This IC utilizes an SHA-256 Hash Algorithm and has a Unique 72-bit Serial Number that is utilized for the identification of the smart device on an experimental setup, and later when performing experimental data origins validation tasks. This is necessary so any sensor data measurements made with this smart DAQ can be traced back to its origins in the laboratory where experimental testing was made, combined with a Unique 72-bit Serial Number. This kind of experimental data validation is unique to each experimental data measurement made and uploaded to any data repository. 
 
-## Universal Numerical Fingerprint 
+## 3.1 - Universal Numerical Fingerprint 
 The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format. This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized in Algorithm 1 below.
 
 <p align="center">
@@ -30,7 +30,7 @@ The next step consists of concatenating, Ve, with all the individual character s
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%202.png" height="250px">
 </p>
 
-## Unique Fingerprint Identification
+## 3.2 - Unique Fingerprint Identification
 Micah Altman [13] UNF is a step forward in the verification of scientific data, however, an additional requirement is needed for data measurements themselves to be traced back to their origin.  In particular, the physical location where measurements are collected and transformed into an experimental data record.
 
 The proposed Unique Fingerprint Identification (UFPID) utilizes Micah Altman's [13] algorithm with specific data values that are unique to the specimen being tested.  Each SDAD has two static serial numbers, that can only change with the replacement of hardware components, this means regardless of the firmware code installed and running on the proposed open hardware electronics, specific values appended to a UNF those signature values do not change. The OEM firmware code proposed in this work includes, in the generation of a UFPID, sensor data values about the conditions of measurements made during each experimental data record creation. To the sensor data measurements collected at any given point in time, during an experiment, are also added two environmental data values, characteristic of the environment where the experiment is running: the onboard temperature and onboard humidity. A value for motion and yaw with the purpose of motion detection of the specimen itself. Finally, the proposed firmware has the capability to include geo-location data obtained from IP Geo tracing from the internet. The Latitude, Longitude, and the time of request. This is a configurable and optional data value part of the UFPID when disabled is represented with 3 null bytes \000\000\000.
