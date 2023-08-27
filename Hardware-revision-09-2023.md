@@ -36,7 +36,7 @@ This page describes all hardware specifications for the 09-2023 revision.
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
   - TEMT6000 Luminosity Sensor;
   - SOT 23-3 reference voltage sensor;
-  - Hard reset of all onboard and also all external sensors connected
+  - Hard reset of all onboard sensors and also all external sensors connected
 
 <br>
 
