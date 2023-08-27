@@ -4,16 +4,14 @@
 This page describes all hardware specifications for the 09-2023 revision.
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
-  -	RISC V ultra-low power co-processor
+  - RISC V ultra-low power co-processor
   - 512Kb RAM (PSRAM max 1 Gb);
-  - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
   - 2.4GHz ISM wireless connectivity;
-  - Up to 118 12bit ADC Multiplexed DAQ channels;
 
 <br>
 
 - Onboard Storage:
-  - NONE
+  - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
 
 <br>
 
