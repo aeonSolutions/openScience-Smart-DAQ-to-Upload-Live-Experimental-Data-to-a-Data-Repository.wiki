@@ -1,5 +1,5 @@
 [Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >> [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) >>
-[12-bit Smart DAQ Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/12bit-Smart-DAQ--Hardware-Specifications) >> Hardware revision 04-2023
+[12-bit Smart DAQ Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/12bit-Smart-DAQ--Hardware-Specifications) >> Hardware revision 09-2023
 
 <p align="center">
  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_09_2023.png" height="300">
