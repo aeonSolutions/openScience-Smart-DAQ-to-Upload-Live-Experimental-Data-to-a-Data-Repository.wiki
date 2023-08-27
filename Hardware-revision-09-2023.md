@@ -1,7 +1,7 @@
 [Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >> [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) >>
 [12-bit Smart DAQ Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/12bit-Smart-DAQ--Hardware-Specifications) >> Hardware revision 04-2023
 
-This page describes all hardware specifications for the 04-2023 revision.
+This page describes all hardware specifications for the 09-2023 revision.
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   -	RISC V ultra-low power co-processor
@@ -13,7 +13,7 @@ This page describes all hardware specifications for the 04-2023 revision.
 <br>
 
 - Onboard Storage:
-  - 2x SPI Flash WSON-8 Chips for local storage upwards of 4Gbytes. 
+  - NONE
 
 <br>
 
@@ -36,6 +36,7 @@ This page describes all hardware specifications for the 04-2023 revision.
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
   - TEMT6000 Luminosity Sensor;
   - SOT 23-3 reference voltage sensor;
+  - Hard reset of all onboard and also all external sensors connected
 
 <br>
 
