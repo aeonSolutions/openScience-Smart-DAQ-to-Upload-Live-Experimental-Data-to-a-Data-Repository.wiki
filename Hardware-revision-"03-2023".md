@@ -17,7 +17,6 @@ This page describes all hardware specifications for the 03-2023 revision.
 
 - Onboard Storage:
   - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
-  - 2x SPI Flash WSON-8 Chips for local storage upwards of 4Gbytes. 
 
 <br>
 
