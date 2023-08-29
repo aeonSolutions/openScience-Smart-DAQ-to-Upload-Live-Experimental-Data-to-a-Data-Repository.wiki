@@ -19,8 +19,7 @@ The proposed data acquisition hardware electronics, SDAD, is able to connect amo
 
 ## 4.1	Swarm Network Infrastructure
 
-An important aspect when implementing a smart data acquisition device is the network structure, and how smart devices connect and transmit collected data measurements to a database (DB). When automating data collection from sensors installed on smart data acquisition devices, it is important to understand time dependency in measurements and how it affects the parameters in an experimental setup, in particular when data measurements need to be related by time proximity.
-
+An important aspect when implementing a smart data acquisition device is the network structure, and how smart devices connect and transmit collected data measurements to a database (DB), in particular, time dependency in measurements and how it affects the parameters in an experimental setup when data measurements need to be related by time proximity.
 
 <br>
 
