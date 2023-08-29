@@ -12,7 +12,9 @@ Swarm intelligence was first introduced by Gerardo Beni and Jing Wang  [14] in 1
 5.	Swarm systems can be scaled up or down easily, as they do not require centralized coordination and can maintain their efficiency as the number of machines changes.
 
 Swarm intelligence draws upon the idea that complex and intelligent behaviors can emerge from the interactions of simple, individual entities. This concept has inspired various computational and algorithmic approaches that seek to harness the power of collective decision-making and problem-solving. Applications of swarm intelligence can be found in various fields, including robotics, optimization, computer science, and engineering. 
-In everyday science at a laboratory, the proposed data acquisition hardware electronics, SDAD, are able to connect among each other, in a swarm-like manner using Bluetooth mesh or WIFI mesh communication protocols.
+
+In everyday science at a laboratory, the proposed data acquisition hardware electronics, SDAD, is able to connect among each other, in a swarm-like manner using Bluetooth or WIFI mesh communication protocols. The mode of operation is based on the simple principles mentioned above where the collective common objective is the one of doing UFPID validation and authentication using data redundancy and sharing computational resources.
+
 
 
 <br>
