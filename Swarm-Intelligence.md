@@ -21,6 +21,7 @@ The proposed data acquisition hardware electronics, SDAD, is able to connect amo
 
 An important aspect when implementing a smart data acquisition device is the network structure, and how smart devices connect and transmit collected data measurements to a database (DB), in particular, time dependency in measurements and how it affects the parameters in an experimental setup when data measurements need to be related by time proximity.
 
+When requesting data measurements through a network, there is a time delay known as latency. This delay starts with the time it takes for a smart device's microcontroller unit (MCU) to process the request for sensor measurement and acquire a digital or analog sensor value (Data Acquisition, DAQ). Latency also occurs during the transmission of data through the RF transmitter to the gateway and when the data packet is forwarded over an IP network for processing. Finally, the data is delivered to the end-user application for further processing. A. Pötsch et al. [16] found end-to-end delays of 400 ms for low transmission distances, and above one second for long transmission distances above 15 km. This poses an additional challenge when synchronizing experimental sensor data values among devices connected to the swarm network.  
 <br>
 
 # 
