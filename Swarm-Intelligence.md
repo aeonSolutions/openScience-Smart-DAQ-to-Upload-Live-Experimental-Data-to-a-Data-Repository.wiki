@@ -19,7 +19,7 @@ The proposed data acquisition hardware electronics, SDAD, is able to connect amo
 
 ## 4.1	Swarm Network Infrastructure
 
-An important aspect when prototyping a smart data acquisition device is the network structure, and how smart devices connect and transmit collected sensor data measurements to a database (DB), in particular time dependency in measurements, and how it affects the parameters in an experimental setup when need to be related by time proximity.
+An important consideration to make when prototyping a smart data acquisition device is the network structure, and how smart devices connect and transmit collected sensor data measurements to a database (DB), in particular time dependency in measurements, and how it affects the parameters in an experimental setup when need to be related by time proximity.
 
 When requesting data measurements through a network, there is a time delay known as latency. This delay starts with the time it takes for a smart device's microcontroller unit (MCU) to process the request for sensor measurement and acquire a digital or analog sensor value (Data Acquisition, DAQ). Latency also occurs during the transmission through the RF transmitter to another device (a gateway, access point, or any other) and when the data packet is forwarded over an IP network until delivered to the end-user application for processing. A. Pötsch et al. [16] found end-to-end delays of 400 ms for low transmission distances, and above one second for long transmission distances above 15 km. This poses an additional challenge when synchronizing experimental sensor data values among devices connected to the swarm network. 
 
