@@ -29,7 +29,8 @@ When requesting data measurements through a network, there is a time delay known
 <div align="center">
 
 
-[Experimental Data Authenticity and Trustworthiness](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)  <<  **Swarm Intelligence** >>  [Network Infrastructure](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Network-Infrastructure)
+[Experimental Data Authenticity and Trustworthiness](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)  <<  **Swarm Intelligence** >>  [Proposed Smart Data Acquisition Device](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proposed-Smart-Data-Acquisition-Device-for-Autonomous-Cooperation)
+
 </div>
 
 #
