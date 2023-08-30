@@ -27,7 +27,26 @@ When requesting data measurements through a network, there is a time delay known
 
 <br>
 
-## 4.2	Time Synchronization 
+## 4.2	Time Synchronization[1]
+
+The two-way method treats the two systems that use it as equal partners in the message exchange. In principle, either partner can initiate the message exchange or both can transmit asynchronously. In practice, digital networks are generally configured in a client-server mode; one system always initiates the exchange and the other responds. The remote client generally initiates the conversation in packet-switched networks. The following discussion will use a client-server model in which the client initiates the conversation. However, the basic method would be unchanged if the roles of the client and the server were interchanged.
+
+The client initiates the conversation by sending a request to the server at time t1 as measured by its local clock. The message is received by the server when its time is t2 and it sends a reply at time t3, where both of these times are measured by the clock on the server. The response reaches the client at time t4 as measured by its clock. The round-trip travel time is given by
+
+Δ = (t_4   - t_1)-(t_3  - t_2)	(1)
+
+where the first term is the total elapsed time for the round-trip message exchange as measured by the client and the second term is the time delay in the server, as measured by its clock, between when it received the request and when it responded. The method assumes that the one-way transmission delay, d, is the same in both directions so that the one-way delay in either direction is given by
+
+d=Δ/2  	 (2)
+
+Substituting eq. 1 into eq. 2 and then eq. 2 into eq. 3, the time difference between the client and the server is given by
+
+T_CS=(t_1-t_2)/2+(t_4-t_3)/2 	(3)
+
+where the first term on the right-hand side is the time of the client when the outbound message was received by the server, and the second term is the time of the server at that instant. A positive value implies that the client system time is fast with respect to the time of the server. 
+
+[1] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4821719/
+
 
 <br>
 
