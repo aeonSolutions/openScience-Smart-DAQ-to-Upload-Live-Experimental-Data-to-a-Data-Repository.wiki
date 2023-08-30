@@ -27,6 +27,10 @@ When requesting data measurements through a network, there is a time delay known
 
 <br>
 
+## 4.2	Time Synchronization 
+
+<br>
+
 # 
 <div align="center">
 
