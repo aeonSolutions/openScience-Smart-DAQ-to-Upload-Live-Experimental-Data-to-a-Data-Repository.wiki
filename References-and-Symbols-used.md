@@ -37,6 +37,12 @@
 
 [13]	Altman, M. (2008). A Fingerprint Method for Scientific Data Verification. In: Sobh, T. (eds) Advances in Computer and Information Sciences and Engineering. Springer, Dordrecht. https://doi.org/10.1007/978-1-4020-8741-7_57
 
+[14]	Beni, G.; Wang, J. (1993). "Swarm Intelligence in Cellular Robotic Systems". Proceed. NATO Advanced Workshop on Robots and Biological Systems, Tuscany, Italy, June 26–30 (1989). Berlin, Heidelberg: Springer. pp. 703–712. [doi](https://en.wikipedia.org/wiki/Doi_(identifier)):[10.1007/978-3-642-58069-7_38](https://doi.org/10.1007%2F978-3-642-58069-7_38). [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier)) [978-3-642-63461-1](https://en.wikipedia.org/wiki/Special:BookSources/978-3-642-63461-1)
+
+[15]	Marcelo Paulon J.V., Bruno J. O. Souza, et al., “Exploring data collection on Bluetooth Mesh networks”, Journal Ad Hoc Networks, vol. 130 (2022), [doi:10.1016/j.adhoc.2022.102809](https://doi.org/10.1016/j.adhoc.2022.102809)
+
+[16]	A. Pötsch and F. Hammer, "Towards End-to-End Latency of LoRaWAN: Experimental Analysis and IIoT Applicability," 2019 15th IEEE International Workshop on Factory Communication Systems (WFCS), 2019, pp. 1-4, doi: 10.1109/WFCS.2019.8758033
+
 </div>
 
 <br>
