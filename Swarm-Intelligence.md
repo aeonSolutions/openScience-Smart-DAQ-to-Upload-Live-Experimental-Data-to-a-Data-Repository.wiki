@@ -15,7 +15,9 @@ Swarm intelligence draws upon the idea that complex and intelligent behaviors ca
 
 The proposed data acquisition hardware electronics, SDAD, is able to connect among each other, in a swarm-like manner using Bluetooth or WIFI mesh communication protocols. The mode of operation is based on the simple principles mentioned above where the collective common objective is the one of doing UFPID validation and authentication using data redundancy and sharing of computational resources.
 
-<br>
+<p align="center">
+    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/Figure%201%20%E2%80%93%20Swarm%20Network%20Architecure%20for%20an%20Experimental%20Setup%20with%205%20Specimens%20in%20one%20Site.png" width="100%">
+</p>
 
 ## 4.1	Swarm Network Infrastructure
 
