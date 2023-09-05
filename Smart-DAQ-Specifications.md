@@ -1,12 +1,20 @@
 [Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >> Smart DAQ Specifications
 
 <p align="center">
-   <img src="https://github.com/aeonSolutions/Open-Science-12bit-Smart-DAQ-unique-data-fingerprint-made-for-an-Acrylic-52x48mm-/raw/main/media/20230427_182904.jpg" width="70%">
+   <img src="https://github.com/aeonSolutions/Open-Science-12bit-Smart-DAQ-unique-data-fingerprint-made-for-an-Acrylic-52x48mm-/raw/main/media/20230427_182904.jpg" width="60%">
 </p>
 
 ### 12-bit Smart DAQ Device**
 
   - [Hardware Specifications](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/12bit-Smart-DAQ--Hardware-Specifications)
+  - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
+
+To view the full catalog with these open hardware smart data acquisition devices click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Laboratory%20Automation).
+<br>
+
+### 16-bit Smart DAQ Device
+
+  - [Hardware Specifications]() [soon]
   - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
 
 <br>
