@@ -98,6 +98,7 @@ I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-
 ## Index of Contents
 
 - [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)
+- [ToDo List]()
 - [Setup and Configure the Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Setup-and-Configure-the-Smart-DAQ)
 - [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
 
