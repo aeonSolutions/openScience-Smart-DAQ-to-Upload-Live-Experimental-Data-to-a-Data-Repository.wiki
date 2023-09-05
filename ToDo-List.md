@@ -21,3 +21,14 @@
   - ✓ ~~Smart Device Language Pack Downloader and Language Selection~~
   - ✓ ~~Github Certificate of Authority (CA) Updater~~
   - ✓ ~~Dataverse Certificate of Authority (CA) Updater~~
+
+<br>
+
+**Smart DAQ setup and configuration**
+- Multi-environment smart DAQ manager coded in QT6 (Android, Windows, Linux,...)  for setup and configuration of individual smart DAQ devices to each specimen or sample (using RFID NFC technologies).
+- Ability to define a policy of experimental expected/ possible warnings on measured results (when in autonomous mode). 
+
+<br>
+
+**Experimental Data Media Manager**
+- Multi environment experimental files media manager coded in QT6 (Android, Windows, Linux,...) able to upload an Edit metadata of photos and video files to a dataverse repository.
