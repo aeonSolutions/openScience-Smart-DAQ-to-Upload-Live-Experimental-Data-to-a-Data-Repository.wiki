@@ -30,6 +30,8 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 6. [Conclusions]()
 7. [References and Symbols used](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/References-and-Symbols-used)
 
+<br>
+
 <p align="center">
 
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/20230906_094201.jpg" width="30%">
