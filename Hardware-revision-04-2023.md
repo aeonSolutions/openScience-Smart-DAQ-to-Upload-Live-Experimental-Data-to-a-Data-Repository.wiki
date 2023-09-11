@@ -5,7 +5,7 @@
    <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_04_2023.png" height="300">
 </p>
 
-This page describes all hardware specifications for the 04-2023 revision. This PCB revision is a complete component redesign and placement with several improvements in regards to the previous revision.
+This page describes all hardware specifications for the 04-2023 revision. This PCB revision is a complete component redesign and placement with several improvements in regards to the previous revision. To goto to the Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Smart%20DAQ/12-bit).
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   - RISC V ultra-low power co-processor
