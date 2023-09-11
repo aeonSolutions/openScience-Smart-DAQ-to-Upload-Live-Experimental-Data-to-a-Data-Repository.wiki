@@ -21,7 +21,7 @@
 [Open Scientific Research](https://github.com/aeonSolutions/Open-Scientific-Research)  >>  Real time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository
 
 <p align="right">
-Last update: 05-09-2023
+Last update: 11-09-2023
 </p>
 
 ## A brief history of how an idea of a smart device turned into an Open Science Project
