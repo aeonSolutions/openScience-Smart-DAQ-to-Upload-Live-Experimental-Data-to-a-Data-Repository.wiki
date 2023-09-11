@@ -52,8 +52,8 @@ This page describes all hardware specifications for the 03-2023 revision. To got
 
 - External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
   -  1x I2C pin terminal connector (4 pin)
-  -  1x ADC 12 to 16bit (with oversampling & digitization) digital terminal connector (3 pin)
-  -  1x ADC Ohmmeter connection with 12 to 16bit (with oversampling & digitization) with manual scale selection via dip switch
+  -  1x ADC with 12-bit resolution (plus oversampling & digitization) digital terminal connector (3 pin)
+  -  1x ADC Ohmmeter connection with 12-bit resolution (plus oversampling & digitization) with manual scale selection via dip switch
  
 <br>
 
