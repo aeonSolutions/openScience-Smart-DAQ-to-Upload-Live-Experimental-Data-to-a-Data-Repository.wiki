@@ -25,6 +25,8 @@ To view the full catalog with these open hardware smart data acquisition devices
 
 **Onboard Sensors**
 
+  - Analog Measurements (ADC)
+    - 16-bit [AD5693]() [[Datasheet with sensor specs](http://www.analog.com/AD5693R?doc=AD5693R_5692R_5691R_5693.pdf)] 
   - Temperature & Humidity
     - [AHT20](https://s.click.aliexpress.com/e/_DFjrH2h) [[Datasheet with sensor specs](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0rq7Fmaf9AhXihP0HHeq_DosQFnoECBIQAQ&url=https%3A%2F%2Fcdn.sparkfun.com%2Fassets%2Fd%2F2%2Fb%2Fe%2Fd%2FAHT20.pdf&usg=AOvVaw0a1pZnJxq22eNOYSbZq72n)]
     - [SHT30](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
