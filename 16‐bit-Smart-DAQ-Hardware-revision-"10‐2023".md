@@ -35,6 +35,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 <br>
 
 - Onboard sensors:
+  - LFSP-8 AD5683 nano DAC for 16-bit data acquisition;
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
   - DFN-8 AHT20 humidity sensor;
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
@@ -54,8 +55,8 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 
 - External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
   -  1x I2C pin terminal connector (4 pin)
-  -  1x ADC 12 to 16bit (with oversampling & digitization) digital terminal connector (3 pin)
-  -  1x ADC Ohmmeter connection with 12 to 16bit (with oversampling & digitization) with manual scale selection via dip switch
+  -  1x ADC with 16-bit resolution (plus oversampling & digitization) digital terminal connector (3 pin)
+  -  1x ADC Ohmmeter connection with 16-bit resolution (plus oversampling & digitization) with manual scale selection via dip switch
  
 <br>
 
