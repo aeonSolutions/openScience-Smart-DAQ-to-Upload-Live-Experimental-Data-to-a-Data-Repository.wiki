@@ -1,0 +1,1 @@
+16-bit Smart DAQ Hardware revision "10-2023"
