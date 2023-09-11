@@ -6,7 +6,7 @@
 
 </p>
 
-This page describes all hardware specifications for the 09-2023 revision.
+This page describes all hardware specifications for the 09-2023 revision. To goto to the Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Smart%20DAQ/12-bit).
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   - RISC V ultra-low power co-processor
