@@ -11,7 +11,7 @@ To view the full catalog with these open hardware smart data acquisition devices
 
 ### 16-bit Smart DAQ Device
 
-  - [Hardware Specifications]() [soon]
+  - [Hardware Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/16‐bit-Smart-DAQ-Hardware-Specifications)
   - [Mode of Operation](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Mode-of-operation-(power-requirements)) (power requirements)
 
 <br>
