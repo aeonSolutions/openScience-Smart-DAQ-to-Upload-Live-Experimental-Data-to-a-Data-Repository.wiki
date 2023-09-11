@@ -112,6 +112,10 @@ I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-
 
 <br>
 
+Available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Classification-Using-Stylometric-Analysis), an intelligent system that takes a single document and classifies different writing styles within the document using stylometric analysis, that is worth have a run in python. 
+
+<br>
+
 ### Open Science elsewhere
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Data-Repositories)
