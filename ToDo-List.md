@@ -33,17 +33,16 @@
 
 <br>
 
+**[4D Science Project - beyond static research communications](https://github.com/aeonSolutions/Aeonlabs-4D-Science-Project---beyond-static-research-communications/tree/main)**
+
+The main idea foe this project is to develop a work environment using Unreal Engine 5.x where is possible to work experimental data beyond a 2D spread sheet , in particular  time dependent experimental data that requires motion graphics and animated chart plots. 
+
 **Smart DAQ setup and configuration**
 - Multi-environment smart DAQ manager coded in QT6 (Android, Windows, Linux,...)  for setup and configuration of individual smart DAQ devices to each specimen or sample (using RFID NFC technologies).
 - Ability to define a policy of experimental expected/ possible warnings on measured results (when in autonomous mode). 
 
-<br>
 
 **Experimental Data Media Manager**
 - Multi environment experimental files media manager coded in QT6 (Android, Windows, Linux,...) able to upload an Edit metadata of photos and video files to a dataverse repository.
 
 <br>
-
-**[4D Science Project - beyond static research communications](https://github.com/aeonSolutions/Aeonlabs-4D-Science-Project---beyond-static-research-communications/tree/main)**
-
-The main idea foe this project is to develop a work environment using Unreal Engine 5.x where is possible to work experimental data beyond a 2D spread sheet , in particular  time dependent experimental data that requires motion graphics and animated chart plots. 
