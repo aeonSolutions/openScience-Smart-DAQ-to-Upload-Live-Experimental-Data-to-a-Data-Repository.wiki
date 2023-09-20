@@ -21,6 +21,7 @@
   - ✓ ~~Smart Device Language Pack Downloader and Language Selection~~
   - ✓ ~~Github Certificate of Authority (CA) Updater~~
   - ✓ ~~Dataverse Certificate of Authority (CA) Updater~~
+  - Implement other cypher algorithms different of the current SHA256. For instance AES, DES, etc ...
 
 <br>
 
