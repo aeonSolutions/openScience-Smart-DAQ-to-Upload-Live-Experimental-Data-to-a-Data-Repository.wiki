@@ -22,6 +22,7 @@
   - ✓ ~~Github Certificate of Authority (CA) Updater~~
   - ✓ ~~Dataverse Certificate of Authority (CA) Updater~~
   - Implement other cypher algorithms different of the current SHA256. For instance AES, DES, etc ...
+  -  [issue 9687: Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 
 <br>
 
