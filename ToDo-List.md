@@ -9,7 +9,7 @@
   - ✓ ~~accept GBRL like setup and config $ commands.~~
   - SQLite database to store measured experimental data and upload to a dataverse repository
   - Swarm connectivity to other nearby Smart DAQ devices for experimental data redundancy and sharing (IoE - Internet of Everything). 
-  - Blockchain-like data storage and exchange of experimental data collected
+  - ✓ ~~Blockchain-like data storage and exchange of experimental data collected~~
   - Experimental Data multiple Signing with multiple unique Fingerprint ID requests to other Smart DAQ devices:
     - from nearby devices on the same research project
     - from nearby devices in the same Laboratory
