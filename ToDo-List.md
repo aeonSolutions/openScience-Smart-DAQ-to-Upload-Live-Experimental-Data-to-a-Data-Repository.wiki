@@ -24,7 +24,7 @@
 
 <br>
 
-**Dataverse repositories**
+**I.Q.S.S. dataverse.org**
 
 - [issue 9687: Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 - [issue 8956: DAQ smart devices: API to automate publishing of live data collected on my research experiments ](https://github.com/IQSS/dataverse/issues/8956)
