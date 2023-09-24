@@ -98,9 +98,10 @@ I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-
 
 ### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png) Status
   
-  The 12-Bit Smart DAQ is now Fully tested and working.  <br>
-  The 16-Bit Smart DAQ is now Fully tested and working. 
+  :white_check_mark: The 12-Bit Smart DAQ is now fully tested and working.  <br>
+  :white_check_mark: The 16-Bit Smart DAQ is now fully tested and working. 
 
+See the hardware specifications on the Index below, to view a specific hardware revision operational status. <br>
 Nowadays, I've been coding the firmware for the first public beta stable release.
   
   <p align="center">
