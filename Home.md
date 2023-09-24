@@ -89,7 +89,7 @@ This is the main principle of operation behind blockchain technologies, to make 
 - Ability to upload individual experimental data records to a data repository in real-time / LIVE;
 - Ability to connect to other SDADs on other experiments and link experimental data in a Blockchain-like manner with the purpose of increasing experimental data authenticity and trustworthiness on a scientific project or research campaign. For instance, link experimental data measurements from two or more ongoing experiments on the same project;
 
-A document is currently being written, vis-à-vis a "paper", in an open-environment format. Available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504 . 
+A document is currently being written, vis-à-vis a "paper", in an open-environment format. See the Index below to access it. Is also available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504 and as a MS Word .docX document with embedded 360 videos of both hardware electronics and test specimens.  To access it click [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/Scientific%20Publications/Data%20Origins%20Validation).
 
 I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Classification-Using-Stylometric-Analysis), an intelligent system that takes a single document and classifies different writing styles within the document using stylometric analysis, that is worth have a run in python. 
 
@@ -118,9 +118,9 @@ Nowadays, I've been coding the firmware for the first public beta stable release
 - [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
 
 ### Access Remotely LIVE Experimental Data
-  - MS Excel Power Query
-  - Jupiter Notebooks
-  - Python Code
+  - [MS Excel Power Query Tutorials](https://www.youtube.com/watch?v=6lBqYInBldk&list=PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-) on YouTube by [Leila Gharani](https://www.youtube.com/@LeilaGharani)
+  - [Jupiter Notebooks tutorials](https://www.youtube.com/watch?v=Rc4JQWowG5I&list=PL1m-6MPBNAZfF-El7BzqaOrCrTBRgH1Nk) on YouTube by [Roshan](https://www.youtube.com/@Tcsaroshan)
+  - [How to code in Python](https://www.youtube.com/watch?v=kqtD5dpn9C8) on YouTube by [Programming with Mosh](https://www.youtube.com/@programmingwithmosh)
   
 ### Open Writing of Scientific Communications 
  - [Real time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)
