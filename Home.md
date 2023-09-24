@@ -87,7 +87,7 @@ This is the main principle of operation behind blockchain technologies, to make 
 - Ability to upload individual experimental data records to a data repository in real-time / LIVE;
 - Ability to connect to other SDADs on other experiments and link experimental data in a Blockchain-like manner with the purpose of increasing experimental data authenticity and trustworthiness on a scientific project or research campaign. For instance, link experimental data measurements from two or more ongoing experiments on the same project;
 
-A document is currently being written ("paper"), in an open-environment format. Available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504 . 
+A document is currently being written, vis-à-vis a "paper", in an open-environment format. Available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504 . 
 
 I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Classification-Using-Stylometric-Analysis), an intelligent system that takes a single document and classifies different writing styles within the document using stylometric analysis, that is worth have a run in python. 
 
