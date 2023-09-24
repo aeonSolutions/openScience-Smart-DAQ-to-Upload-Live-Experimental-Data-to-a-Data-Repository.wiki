@@ -79,6 +79,8 @@ This is the main principle of operation behind blockchain technologies, to make 
 
 **In everyday science at a laboratory these Smart DAQ devices are able to connect among each other, in a swarm-like manner, and when doing so, increase experimental data trustworthiness and authenticity in an experiment part of a research project or experimental campaign.** Setting up a Swarm network of smart DAQ devices not only increases the quality of research results, by tagging each individual piece of experimental data collected from each individual sensor, with a unique data fingerprint ID (hash) at the exact same moment of data collection, broadcast it to other nearby smart DAQ devices and finally do data upload to a repository where a new, additional data fingerprint is added to existing ones (generated locally). This way is maintained and guaranteed data collection integrity locally, from the laboratory, until the moment is received and stored in a data repository in a cloud server.     
 
+<br>
+
 **Summary of advantages of these Smart Data Acquisition Devices (S.D.A.D.)**
 - Ability to collect sensor measurements in real-time / LIVE and generate a unique fingerprint identification (UFPID) from and for a sensor data record;
 - Ability to store sensor measurement records on a dataset (Excel CSV file, SQLite Database) using blockchain technologies;
@@ -95,7 +97,11 @@ I also have available [here](https://github.com/aeonSolutions/AeonLabs--Writing-
 <br>
 
 ### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png) Status
-  The 12-Bit Smart DAQ is now Fully operational. Nowadays, coding the firmware for the first public beta stable release.
+  
+  The 12-Bit Smart DAQ is now Fully tested and working.  <br>
+  The 16-Bit Smart DAQ is now Fully tested and working. 
+
+Nowadays, I've been coding the firmware for the first public beta stable release.
   
   <p align="center">
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
