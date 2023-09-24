@@ -83,9 +83,9 @@ This is the main principle of operation behind blockchain technologies, to make 
 - Ability to collect sensor measurements in real-time / LIVE and generate a unique fingerprint identification (UFPID) from and for a sensor data record;
 - Ability to store sensor measurement records on a dataset (Excel CSV file, SQLite Database) using blockchain technologies;
 - Ability to connect with other SDADs on the same experiment using SWARM technology to increase experimental data authenticity and trustworthiness;
-- Ability to exchange data with a data repository in real-time / LIVE , for instance [www.dataverse.org](http://www.dataverse.org/), autonomously and without any human intervention with the purpose to increase experimental data authenticity and trustworthiness;
+- Ability to exchange data with a data repository in real-time / LIVE , for instance [www.dataverse.org](http://www.dataverse.org/), autonomously and without any human intervention with the purpose of increasing experimental data authenticity and trustworthiness;
 - Ability to upload individual experimental data records to a data repository in real-time / LIVE;
-- Ability to connect to other SDADs on other experiments and link experimental data in a Blockchain-like manner with the purpose to increase experimental data authenticity and trustworthiness on a scientific project or research campaign. For instance, link experimental data measurements from two or more ongoing experiments on the same project;
+- Ability to connect to other SDADs on other experiments and link experimental data in a Blockchain-like manner with the purpose of increasing experimental data authenticity and trustworthiness on a scientific project or research campaign. For instance, link experimental data measurements from two or more ongoing experiments on the same project;
 
 A document is currently being written ("paper"), in an open-environment format. Available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504 . 
 
