@@ -124,6 +124,17 @@ Available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Class
 
 <br>
 
+### Research Laboratories currently using the S.D.A.D. 
+Research Laboratories currently currently using these open software and open hardware technologies:
+- [Civil Engineering Department of Federal University of Santa Maria](https://www.ufsm.br/cursos/graduacao/santa-maria/engenharia-civil), Brazil;
+- [Civil Engineering Department of Federal University of Santa Catarina](https://ecv.ufsc.br), Brazil;
+- [Civil Engineering Department of Beira Interior University](https://www.ubi.pt/entidade/Departamento_de_Engenharia_Civil_e_Arquitectura), Portugal;
+
+Want to join this open science project and start using these technologies. Send an email to mtpsilva@gmail.com or a WhatsApp message to +32 471 632 520. 
+Please include in your message the link to your LinkedIn profile. Thank you.
+
+<br>
+
 ### Open Science elsewhere
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Data-Repositories)
