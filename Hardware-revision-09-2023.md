@@ -35,6 +35,8 @@ This page describes all hardware specifications for the 09-2023 revision. To got
 <br>
 
 - Onboard sensors:
+  - BMP280 Atmospheric Pressure Sensor
+  - ENS160 TrueVOC sensor;
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
   - DFN-8 AHT20 humidity sensor;
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
