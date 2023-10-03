@@ -105,9 +105,10 @@ See the hardware specifications on the Index below, to view a specific hardware 
 Nowadays, I've been coding the firmware for the first public beta stable release.
   
   <p align="center">
-<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+  </p>
 
-</p>
+See [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History) for a more detailed information about the status of a particular hardware electronics. Thank you.
 
 <br>
 
