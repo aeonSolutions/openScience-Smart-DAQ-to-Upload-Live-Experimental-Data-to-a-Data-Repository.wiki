@@ -12,3 +12,6 @@ Nowadays, I've been coding the firmware for the first public beta stable release
 
 ### Update History
 - hardware revision 10-2023 now includes: a Digital Metal Oxide Multi-Gas Sensor for both The 12-Bit and 16-bit hardware. See the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf).
+
+<br>
+<br>
