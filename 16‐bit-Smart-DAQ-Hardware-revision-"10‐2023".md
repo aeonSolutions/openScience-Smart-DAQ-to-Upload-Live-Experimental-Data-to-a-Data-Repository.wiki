@@ -35,6 +35,8 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 <br>
 
 - Onboard sensors:
+  - BMP280 Atmospheric Pressure Sensor
+  - ENS160 TrueVOC sensor;
   - LFSP-8 AD5683 nano DAC for 16-bit data acquisition;
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
   - DFN-8 AHT20 humidity sensor;
