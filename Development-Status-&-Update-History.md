@@ -12,8 +12,7 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   </p>
 
 ### Update History
-- hardware revision 10-2023 for both The 12-Bit and 16-bit data measurements resolution now includes: a Digital Metal Oxide Multi-Gas Sensor. This enables TrueVOC air quality measurements with multiple outputs e.g. CO2, TVOC and, AQIs in compliance with worldwide IAQ3. This sensor has an independent sensor heater control for
-highest selectivity (e.g. to ethanol, toluene, acetone, NO2) with background discrimination. Read in full the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf). The data 
+- hardware revision 10-2023 for both The 12-Bit and 16-bit data measurements resolution now includes: a Digital Metal Oxide Multi-Gas Sensor. This enables TrueVOC air quality measurements with multiple outputs e.g. CO2, TVOC and, AQIs in compliance with worldwide [IAQ3](https://en.wikipedia.org/wiki/Indoor_air_quality). This sensor has an independent sensor heater control for highest selectivity (e.g. to ethanol, toluene, acetone, NO2) with background discrimination. Read in full the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf). The data 
 collected from this sensor is now part of the [Unique Fingerprint Identification](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) when hashing an experimental data record.
 
 -   :white_check_mark: The 12-Bit Smart DAQ is now fully tested and working.  <br>
