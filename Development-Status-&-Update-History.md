@@ -1,3 +1,7 @@
+[Index](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)   >>  Development Status & Update History
+
+<br>
+
 ### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png) Status
   
   :white_check_mark: The 12-Bit Smart DAQ is now fully tested and working.  <br>
