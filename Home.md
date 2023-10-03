@@ -142,6 +142,15 @@ Please include in your message the link to your LinkedIn profile. Thank you.
 
 <br>
 
+### Related Literature
+- [Wireless sensor networks for temperature and humidity monitoring within concrete structures](https://doi.org/10.1016/j.conbuildmat.2012.11.087)
+- [Temperature and moisture monitoring in concrete structures using embedded nanotechnology/microelectromechanical systems (MEMS) sensors](https://doi.org/10.1016/j.conbuildmat.2006.05.047)
+- [How accurate is an Arduino Ohmmeter?](https://arxiv.org/abs/1901.03811)
+- [Estimating Soil Moisture and Electrical Conductivity Using Wi-Fi](https://www.microsoft.com/en-us/research/uploads/prod/2018/10/SMURF_TR-1.pdf)
+- [A Review of Advances in Dielectric and Electrical Conductivity Measurement in Soils Using Time Domain Reflectometry](https://www.semanticscholar.org/paper/A-Review-of-Advances-in-Dielectric-and-Electrical-Robinson-Jones/b444e98a95abdc5287f5c7ecca8d9113560d860b)
+
+<br>
+
 ### Open Science elsewhere
 
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Data-Repositories)
