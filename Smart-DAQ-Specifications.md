@@ -24,7 +24,8 @@ To view the full catalog with these open hardware smart data acquisition devices
 <br>
 
 **Onboard Sensors**
-
+  - Air Quality Measurements
+    - [ENS160](https://s.click.aliexpress.com/e/_DDELwZZ)  [[Datasheet with sensor specs](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf)] 
   - Analog Measurements (ADC)
     - 16-bit [AD5693]() [[Datasheet with sensor specs](http://www.analog.com/AD5693R?doc=AD5693R_5692R_5691R_5693.pdf)] 
   - Temperature & Humidity
