@@ -12,7 +12,8 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   </p>
 
 ### Update History
-- hardware revision 10-2023 now includes: a Digital Metal Oxide Multi-Gas Sensor for both The 12-Bit and 16-bit hardware. See the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf).
+- hardware revision 10-2023 now includes: a Digital Metal Oxide Multi-Gas Sensor for both The 12-Bit and 16-bit hardware. This enablesTrueVOC air quality measurements with multiple outputs e.g. CO2, TVOC and, AQIs in compliance with worldwide IAQ3. This sensor has an independent sensor heater control for
+highest selectivity (e.g. to ethanol, toluene, acetone, NO2) with background discrimination. Read in full the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf).
 -   :white_check_mark: The 12-Bit Smart DAQ is now fully tested and working.  <br>
   :white_check_mark: The 16-Bit Smart DAQ is now fully tested and working. 
 
