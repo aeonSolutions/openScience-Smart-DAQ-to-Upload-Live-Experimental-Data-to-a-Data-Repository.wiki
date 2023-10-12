@@ -3,6 +3,8 @@
 
 The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the following:
 
+### [Smart Data Acquisition with a Resistivity Meter](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Smart%20DAQ/README.md)
+
 - [Hardware revision "10-2023"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-10-2023)
 - [Hardware revision "04-2023"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-04-2023)
 - [Hardware revision "03-2023"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Hardware-revision-"03-2023")
