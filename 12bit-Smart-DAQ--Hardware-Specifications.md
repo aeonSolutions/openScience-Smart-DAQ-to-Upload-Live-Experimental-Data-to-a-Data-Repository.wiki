@@ -12,7 +12,7 @@ The hardware specifications for the 12bit PCB with dimensions of 52x46mm are the
 
 <br>
 
-To goto to the 12-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Smart%20DAQ/12-bit).
+To goto to the 16-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Smart%20DAQ/16-bit).
 
 <br>
 
