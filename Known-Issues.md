@@ -1,1 +1,1 @@
-Known Issues
+All hardware previous and including rev "10-2023" using the IC ST1S09 or AUR9118 have a power supply heating issue. This the hardware has a power consumption above to what is expected under normal operation of this IC. In practical terms this means battery life is reduced and with lower duration time. 
