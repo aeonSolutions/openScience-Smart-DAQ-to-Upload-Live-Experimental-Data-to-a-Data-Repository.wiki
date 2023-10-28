@@ -22,7 +22,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 <br>
 
 - Authentication & Security:
-  - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
+  - UDFN-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
 
 <br>
 
