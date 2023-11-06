@@ -81,7 +81,7 @@ Micah Altman [13] UNF is a step forward in the verification of scientific data, 
 
 The proposed Unique Fingerprint Identification (UFPID) utilizes Micah Altman's [13] algorithm with specific data values that are unique to the specimen being tested.  Each SDAD has two static serial numbers, that can only change with the replacement of hardware components, this means regardless of the firmware code installed and running on the proposed open hardware electronics, specific values appended to a UNF those signature values do not change. The OEM firmware code proposed in this work includes, in the generation of a UFPID, sensor data values about the conditions of measurements made during each experimental data record creation. To the sensor data measurements collected at any given point in time, during an experiment, are also added two environmental data values, characteristic of the environment where the experiment is running: the onboard temperature and onboard humidity. A value for motion and yaw with the purpose of motion detection of the specimen itself. Finally, the proposed firmware has the capability to include geo-location data obtained from IP Geo tracing from the internet. The Latitude, Longitude, and the time of request. This is a configurable and optional data value part of the UFPID when disabled is represented with 3 null bytes \000\000\000.
 
-The proposed changes to Micah Altman's [13] UNF algorithm are made to the data vector to be normalized to add and include the following data values:
+The proposed changes to Micah Altman's [13] UNF algorithm are made to the data vector to be normalized to add and include the following data record (between [] is the number of data values):
 - local date & time [1];
 - sensor data array [1...n] (holding a record of collected experimental data;
 - onboard sensor measurements:  
@@ -90,12 +90,12 @@ The proposed changes to Micah Altman's [13] UNF algorithm are made to the data v
   - motion vector [3];
   - yaw vector [3];
   - I.A.Q. sensor data ((T.V.O.C., $`eCO^2`$, A.Q.I.)) [3];
-  - Luminosity;
-  - Ambient pressure;
-- Geo-location data and external IP address resolution:
+  - Luminosity [1];
+  - Ambient pressure [1];
+- Geo-location data and external IP address resolution [3]:
    - Hardware with the ESP32 S3 MCU the geo-location coordinate resolution is obtained from an external public website;  
    - Hardware with the Nordic nRF9160 MCU the geo-location coordinate resolution is obtained directly from the hardware electronics;    
-- 72-bit hardware ID;
+- 72-bit hardware ID [1];
 
 This additional data string added to the data vector holding a single experimental data record is then used to generate a UNF that enables linkage to a specific SDAD by adding specific environmental time-dependent sensor data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it is included information about the motion/displacement of the SDAD itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.
 
