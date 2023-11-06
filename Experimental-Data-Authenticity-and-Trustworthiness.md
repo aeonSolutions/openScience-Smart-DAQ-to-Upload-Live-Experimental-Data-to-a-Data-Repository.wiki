@@ -21,18 +21,18 @@ The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix 
 
 #
 For every $`V_i`$ in V <br>
-Round a vector element, $`V_i`$, to $`N`$ significant digits (IEEE 754) <br>
-$`V_(i,N) = round(V_i,N)`$ <br>
-Convert $`V_(i,N)`$ into a character string in exponential notation, trailing zeros <br>
-$`VCS_i = [+-][d{1}] [.] [d\{N-1\}] [e] [+-] [ d\{N\} ] [\textbackslash n] [\textbackslash 000] `$ <br>
-Concatenate all the individual character strings <br>
-$`V_e = V_e + VCS_i`$   <br>
-Compute the SHA256 hash of $`V_e`$
-$`V_e,hash = SHA256(V_e)`$ <br>
+&emsp; Round a vector element, $`V_i`$, to $`N`$ significant digits (IEEE 754) <br>
+&emsp; $`V_(i,N) = round(V_i,N)`$ <br>
+&emsp; Convert $`V_(i,N)`$ into a character string in exponential notation, trailing zeros <br>
+&emsp; $`VCS_i = [+-][d{1}] [.] [d\{N-1\}] [e] [+-] [ d\{N\} ] [\textbackslash n] [\textbackslash 000] `$ <br>
+&emsp; Concatenate all the individual character strings <br>
+&emsp; $`V_e = V_e + VCS_i`$   <br><br>
+Compute the SHA256 hash of $`V_e`$ <br>
+$`V_e,hash = SHA256(V_e)`$ <br><br>
 Truncate the resulting hash to 128 <br>
-$`V_e,hash128 = Trunc(V_e,128)`$ <br>
+$`V_e,hash128 = Trunc(V_e,128)`$ <br><br>
 Encode the resulting string in base64 <br>
-$`V_e b64 = Base64(V_(e hash 128))`$ <br>
+$`V_e b64 = Base64(V_(e hash 128))`$ <br><br>
 Add the signature header <br>
 $`UNFID = UNF:6:N[N]: + V_(e b64)`$
 #
@@ -84,11 +84,17 @@ The proposed Unique Fingerprint Identification (UFPID) utilizes Micah Altman's [
 The proposed changes to Micah Altman's [13] UNF algorithm are made to the data vector to be normalized to add and include the following data values:
 - local date & time [1];
 - sensor data array [1...n] (holding a record of collected experimental data;
-- onboard temperature [1];
-- onboard humidity [1];
-- onboard motion vector [x, y, z];
-- onboard yaw vector [x, y, z];
-- Geo-location data (external IP address and geo-location coordinate resolution from an external public website)
+- onboard sensor measurements:  
+  - temperature [1];
+  - humidity [1];
+  - motion vector [3];
+  - yaw vector [3];
+  - I.A.Q. sensor data ((T.V.O.C., $`eCO^2`$, A.Q.I.)) [3];
+  - Luminosity;
+  - Ambient pressure;
+- Geo-location data and external IP address address resolution:
+   - Hardware with the ESP32 S3 MCU the geo-location coordinate resolution is obtained from an external public website;  
+   - Hardware with the Nordic nRF9160 MCU the geo-location coordinate resolution is obtained directly form the hardware electronics;    
 
 This additional data string added to the data vector holding a single experimental data record is then used to generate a UNF that enables linkage to a specific SDAD by adding specific environmental time-dependent sensor data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it is included information about the motion/displacement of the SDAD itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory.
 
