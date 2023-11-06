@@ -25,8 +25,4 @@ Early concept versions of the proposed SDAD were simple component assemblies of 
 
 <br>
 
-### References
-
-
-
 </div>
