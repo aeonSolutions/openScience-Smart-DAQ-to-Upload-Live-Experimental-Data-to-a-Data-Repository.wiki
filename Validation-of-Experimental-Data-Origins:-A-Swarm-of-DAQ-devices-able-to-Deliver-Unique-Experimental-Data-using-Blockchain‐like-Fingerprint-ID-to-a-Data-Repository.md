@@ -17,7 +17,7 @@ This paper discusses an innovative experimental setup and procedure for the auto
 Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository (September 5, 2022). Available at [http://dx.doi.org/10.2139/ssrn.4210504](https://dx.doi.org/10.2139/ssrn.4210504)
 #
 
-**Status:**  work in progress   **document revision:** 24-09-2023     **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Data%20Origins%20Validation/paper.docx) with embedded 360 videos<br>*Corresponding author: [+32 471 632 520](https://wa.me/32471632520) (WhatsApp only)  **short URL address**: https://tinyurl.com/ValidationDataOrigins
+**Status:**  work in progress   **document revision:** 06-11-2023     **Original document**: [MS Word docX](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Scientific%20Publications/Data%20Origins%20Validation/paper.docx) with embedded 360 videos<br>*Corresponding author: [+32 471 632 520](https://wa.me/32471632520) (WhatsApp only)  **short URL address**: https://tinyurl.com/ValidationDataOrigins
 
 <br>
 
