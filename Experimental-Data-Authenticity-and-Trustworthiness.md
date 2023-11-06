@@ -74,6 +74,8 @@ Printable UN <br>
 UNF:6:Do5dfAoOOFt4FSj0JcByEw==
 #
 
+<br>
+
 ## 3.2 - Unique Fingerprint Identification
 Micah Altman [13] UNF is a step forward in the verification of scientific data, however, an additional requirement is needed for data measurements themselves to be traced back to their origin.  In particular, the physical location where measurements are collected and transformed into an experimental data record.
 
