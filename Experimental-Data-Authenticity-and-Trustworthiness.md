@@ -15,10 +15,30 @@ The proposed SDAD has onboard a cryptographic integrated circuit, the ATSHA204. 
 ## 3.1 - Universal Numerical Fingerprint 
 The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix or digital object produced in one format is correctly interpreted when moved to a different environment and format. This algorithm is described in detail in the work by Micah Altman “A Fingerprint Method for Verification of Scientific Data”[13] and summarized in Algorithm 1 below.
 
-<p align="center">
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/algorithm%201.png" height="450px">
+<br>
 
-</p>
+<div align="center">Algorithm 1 - Pseudocode (simplified) for calculation of a single UNF signature for a data record</div>
+
+#
+
+For every $`V_i`$ in V <br>
+Round a vector element, $`V_i`$, to $`N`$ significant digits (IEEE 754) <br>
+$`V_(i,N)=round(V_i,N)`$ <br>
+Convert $`V_(i,N)`$ into a character string in exponential notation, trailing zeros <br>
+$`VCS_i=[+-][d{1}] ["."] [d\{N-1\}] ["e"] [+-] [ d\{N\} ] [\textbackslash n] [\textbackslash 000] `$ <br>
+Concatenate all the individual character strings <br>
+$`V_e=V_e+VCS_i`$   <br>
+Compute the SHA256 hash of $`V_e`$
+$`V_e,hash=SHA256(V_e)`$ <br>
+Truncate the resulting hash to 128 <br>
+$`V_e,hash128=Trunc(V_e,128)`$ <br>
+Encode the resulting string in base64 <br>
+$`V_e b64=Base64(V_(e hash 128))`$ <br>
+Add the signature header <br>
+$`UNFID="UNF:6:N[N]:"+V_(e b64)`$
+#
+
+<br>
 
 To determine the UNF of a vector the first step consists in calculating a rounded number of each sensor data value with a precision of N, converted to a character string, VCSi, and terminated with a POSIX end-of-line character, \n, plus a null byte \000.  Zero values use the notation +0.e+  for a positive zero and -0.e+ for a negative zero. When a data value is NULL is added as a missing value represented with 3 null bytes \000\000\000.  Boolean values are integer representations of 0 and 1. If an element is an IEEE 754, non-finite, special floating-point value, the corresponding value representation is made using lowercase +inf, -inf, or +nan.  For cases where value Vi is a character string, it needs to be in Unicode UTF-8 bit encoding and truncated to the number of bytes used to hash. The default value is 128. In regards to date and time values, the date follows the zero-padded form YYYY-MM-DD, YYYY, or YYYY-MM. The ISO 8601 is used for the representation of Time using the format hh:mm:ss.fffff with 2 digits, zero-padded numbers except for fffff must contain no non-significant zeros, to represent fractions of a second. To format a combined date and time value is done by concatenating a date representation, a single letter “T”, and a time representation to form a single character string value (partial date representations are not allowed). Finally, to represent a date-time interval is done by concatenating two date-time values separated by a slash “/”. 
 
