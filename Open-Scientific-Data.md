@@ -58,7 +58,7 @@ In 2023, storing experimental data makes more sense by doing it in an individual
 <div align="center"> 
 
 <p>
-Table 1 List of data repositories with an API
+Table 1 List of data repositories with an API (jan 2023)
 
 Cloud Host | API | Open Source
 -- | -- | --
