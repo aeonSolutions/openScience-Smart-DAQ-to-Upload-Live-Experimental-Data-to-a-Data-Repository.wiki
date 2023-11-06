@@ -22,19 +22,19 @@ The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix 
 #
 For every $`V_i`$ in V <br>
 Round a vector element, $`V_i`$, to $`N`$ significant digits (IEEE 754) <br>
-$`V_(i,N)=round(V_i,N)`$ <br>
+$`V_(i,N) = round(V_i,N)`$ <br>
 Convert $`V_(i,N)`$ into a character string in exponential notation, trailing zeros <br>
-$`VCS_i=[+-][d{1}] ["."] [d\{N-1\}] ["e"] [+-] [ d\{N\} ] [\textbackslash n] [\textbackslash 000] `$ <br>
+$`VCS_i = [+-][d{1}] [.] [d\{N-1\}] [e] [+-] [ d\{N\} ] [\textbackslash n] [\textbackslash 000] `$ <br>
 Concatenate all the individual character strings <br>
-$`V_e=V_e+VCS_i`$   <br>
+$`V_e = V_e + VCS_i`$   <br>
 Compute the SHA256 hash of $`V_e`$
-$`V_e,hash=SHA256(V_e)`$ <br>
+$`V_e,hash = SHA256(V_e)`$ <br>
 Truncate the resulting hash to 128 <br>
-$`V_e,hash128=Trunc(V_e,128)`$ <br>
+$`V_e,hash128 = Trunc(V_e,128)`$ <br>
 Encode the resulting string in base64 <br>
-$`V_e b64=Base64(V_(e hash 128))`$ <br>
+$`V_e b64 = Base64(V_(e hash 128))`$ <br>
 Add the signature header <br>
-$`UNFID="UNF:6:N[N]:"+V_(e b64)`$
+$`UNFID = UNF:6:N[N]: + V_(e b64)`$
 #
 
 <br>
