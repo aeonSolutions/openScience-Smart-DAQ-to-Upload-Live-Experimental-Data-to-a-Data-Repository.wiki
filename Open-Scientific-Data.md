@@ -62,7 +62,7 @@ Table 1 List of data repositories with an API
 
 Cloud Host | API | Open Source
 -- | -- | --
-Zonodo | ReST | Yes
+Zenodo | ReST | Yes
 OSF | Yes | Yes
 Harvard's Dataverse | Yes | Yes
 DRYAD | No | No
