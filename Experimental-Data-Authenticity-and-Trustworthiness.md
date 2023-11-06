@@ -20,7 +20,6 @@ The Universal Numeric Fingerprint (UNF) is an algorithm to ensure a data matrix 
 <div align="center">Algorithm 1 - Pseudocode (simplified) for calculation of a single UNF signature for a data record</div>
 
 #
-
 For every $`V_i`$ in V <br>
 Round a vector element, $`V_i`$, to $`N`$ significant digits (IEEE 754) <br>
 $`V_(i,N)=round(V_i,N)`$ <br>
@@ -42,13 +41,38 @@ $`UNFID="UNF:6:N[N]:"+V_(e b64)`$
 
 To determine the UNF of a vector the first step consists in calculating a rounded number of each sensor data value with a precision of N, converted to a character string, VCSi, and terminated with a POSIX end-of-line character, \n, plus a null byte \000.  Zero values use the notation +0.e+  for a positive zero and -0.e+ for a negative zero. When a data value is NULL is added as a missing value represented with 3 null bytes \000\000\000.  Boolean values are integer representations of 0 and 1. If an element is an IEEE 754, non-finite, special floating-point value, the corresponding value representation is made using lowercase +inf, -inf, or +nan.  For cases where value Vi is a character string, it needs to be in Unicode UTF-8 bit encoding and truncated to the number of bytes used to hash. The default value is 128. In regards to date and time values, the date follows the zero-padded form YYYY-MM-DD, YYYY, or YYYY-MM. The ISO 8601 is used for the representation of Time using the format hh:mm:ss.fffff with 2 digits, zero-padded numbers except for fffff must contain no non-significant zeros, to represent fractions of a second. To format a combined date and time value is done by concatenating a date representation, a single letter “T”, and a time representation to form a single character string value (partial date representations are not allowed). Finally, to represent a date-time interval is done by concatenating two date-time values separated by a slash “/”. 
 
+<br>
+
+<div align="center">Example 1 – example of a values normalization</div>
+
+#
+$` 1 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; +1.e+`$ <br>
+$`Pi`$ at 5 digits &emsp; &rarr;  &emsp;&emsp;&emsp; $`+3.1415e+`$ <br>
+$`  -300 &emsp;&emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; -3.e+2`$ <br>
+$`  0.00073 &emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; +7.3e-4`$ <br>
+Positive infinity $` &emsp; &rarr;  &emsp; +inf`$ <br>
+$` 1.23456789 `$ for N=7 &emsp; &rarr;  &emsp; $`+1.234568e+`$ <br>
+#
+
 The next step consists of concatenating, Ve, with all the individual character strings, VCSi, to compute the SHA256 hash of the combined string truncated to the number of bytes used to hash it.  The final step consists of encoding the hash string using a base64 algorithm, for improved readability purposes, and prepending it with the signature header “UNF:Y:”  where Y indicates the current version of the algorithm in use (see [www.dataverse.org](http://www.dataverse.org/)). Example 2 shows this procedure in a more visual manner for a numeric vector {1.23456789, <MISSING VALUE>, 0} and a default normalization of N=7.
 
-<p align="center">
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%201.png" height="190px">
+<br>
 
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/paper1/example%202.png" height="250px">
-</p>
+<div align="center">Example 2 – example of a vector normalization</div>
+
+#
+Normalized elements <br>
+ “+1.234568e+”, “\000\000\000”, “+0.e+”
+
+Combined string <br>
+ “+1.234568e+\n\000\000\000\000+0.e+\n\000”
+
+SHA256 hash. truncated to the default 128-bit <br>
+Do5dfAoOOFt4FSj0JcByEw==
+
+Printable UN <br>
+UNF:6:Do5dfAoOOFt4FSj0JcByEw==
+#
 
 ## 3.2 - Unique Fingerprint Identification
 Micah Altman [13] UNF is a step forward in the verification of scientific data, however, an additional requirement is needed for data measurements themselves to be traced back to their origin.  In particular, the physical location where measurements are collected and transformed into an experimental data record.
