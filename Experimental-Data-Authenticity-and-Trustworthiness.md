@@ -46,12 +46,12 @@ To determine the UNF of a vector the first step consists in calculating a rounde
 <div align="center">Example 1 – example of a values normalization</div>
 
 #
-$` 1 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; +1.e+`$ <br>
-$`Pi`$ at 5 digits &emsp; &rarr;  &emsp;&emsp;&emsp; $`+3.1415e+`$ <br>
-$`  -300 &emsp;&emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; -3.e+2`$ <br>
-$`  0.00073 &emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; +7.3e-4`$ <br>
-Positive infinity $` &emsp; &rarr;  &emsp; +inf`$ <br>
-$` 1.23456789 `$ for N=7 &emsp; &rarr;  &emsp; $`+1.234568e+`$ <br>
+$`1 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &rarr;  &emsp; +1.e+`$ <br>
+$`Pi`$ at 5 digits &emsp;&emsp;&emsp;&emsp; &rarr; &emsp; $`+3.1415e+`$ <br>
+$`-300 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &rarr; &emsp; -3.e+2`$ <br>
+$`0.00073`$ &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &rarr; &emsp; $`+7.3e-4`$ <br>
+Positive infinity $` &emsp;&emsp;&emsp; &rarr; &emsp; +inf`$ <br>
+$`1.23456789 `$ for N=7 &emsp; &rarr; &emsp; $`+1.234568e+`$ <br>
 #
 
 The next step consists of concatenating, Ve, with all the individual character strings, VCSi, to compute the SHA256 hash of the combined string truncated to the number of bytes used to hash it.  The final step consists of encoding the hash string using a base64 algorithm, for improved readability purposes, and prepending it with the signature header “UNF:Y:”  where Y indicates the current version of the algorithm in use (see [www.dataverse.org](http://www.dataverse.org/)). Example 2 shows this procedure in a more visual manner for a numeric vector {1.23456789, <MISSING VALUE>, 0} and a default normalization of N=7.
