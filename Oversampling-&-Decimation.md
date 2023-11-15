@@ -1,3 +1,8 @@
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-11-2023
+</p>
+
 (original content [here](https://thecavepearlproject.org/2017/02/27/enhancing-arduinos-adc-resolution-by-dithering-oversampling/) and [here](https://hackaday.com/2015/01/25/when-adding-noise-helps/) )
 
 In oversampling, instead of taking the bare minimum number of samples you need you take extra samples and average them together. But as was demonstrated, this only works if you’ve got enough noise in the system already. If you don’t, you can actually make your output more accurate by adding noise on the input. That’s the counterintuitive bit. If you’re curious about [oversampling](https://en.wikipedia.org/wiki/Oversampling).
