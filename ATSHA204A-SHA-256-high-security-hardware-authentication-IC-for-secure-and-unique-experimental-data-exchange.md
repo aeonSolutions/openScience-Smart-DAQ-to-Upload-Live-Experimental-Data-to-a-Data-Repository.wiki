@@ -1,3 +1,8 @@
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-11-2023
+</p>
+
 The smart DAQ has an onboard high security data authentication chip. The  IC ATSHA204A uses SHA-256 encryption to do experimental data authentication and validation. This is necessary so any sensor data measurements made with this smart DAQ can be traced back to its origins on the laboratory where experimental testing was made, combined with a Unique 72-bit Serial Number.  This kind of experimental data validation is unique to each experimental data measurement made and uploaded to any data repository, for instance, a [dataverse](http://www.dataverse.otg).
 
 Some features of the ATSHA204A  chip:
