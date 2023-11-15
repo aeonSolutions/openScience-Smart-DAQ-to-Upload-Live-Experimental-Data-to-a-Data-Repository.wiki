@@ -1,3 +1,8 @@
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-11-2023
+</p>
+
 To do firmware download is required a USB to UART TTL device. There's a purposely designed firmware burner on [this repository](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL). This device is able to do firmware download on any MCUs running at 3.0V or 5.0V.
 Features voltage selection : 3.0V 250mA/500mA or 5.0V 500mA and automatic reset and automatic boot. It can fit an enclosure with dimensions of 35x35x4 mm. Other devices are available and are compatible with the Smart DAQ.
 
