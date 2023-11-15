@@ -1,3 +1,8 @@
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-11-2023
+</p>
+
 The DAC on the ESP32 microcontroller is not an exact linear response curve, especially at the ends of its operating range (around 0V and 3.3V). When setting up an experimental setup is required to generate a lookup table,  to correct non-linearities, before stating any experimental data measurements. 
 
 <p aling="center">
