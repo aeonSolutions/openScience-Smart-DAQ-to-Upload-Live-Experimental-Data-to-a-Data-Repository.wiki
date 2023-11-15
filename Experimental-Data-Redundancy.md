@@ -1,7 +1,9 @@
 [Home](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki) >> Connect Multiple DAQ devices for the same Experimental Setup / Project >> Experimental Data Redundancy
 
-<br>
-<br>
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-11-2023
+</p>
 
 Experimental Data Redundancy during an experiment is made on every dataset uploaded to a data repository, for instance, a [dataverse](http://www.dataverse.org), where previously uploaded dataset values are reuploaded on each subsequent dataset with newer data.  On the repository side, as an experiment advances, the number of dataset files available increases, with overlapping measured sensor data values between consecutive files.  
 
