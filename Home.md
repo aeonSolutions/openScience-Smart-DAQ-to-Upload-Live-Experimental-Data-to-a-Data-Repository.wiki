@@ -22,7 +22,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 12-11-2023
+Last update: 30-11-2023
 </p>
 
 ## A brief history of how an idea of a smart device turned into an Open Science Project
@@ -105,6 +105,15 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   </p>
 
 See [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History) for a more detailed information about the status of a particular hardware electronics. Thank you.
+
+<br>
+
+### Assembly costs and hardware testing 
+The total cost of assembly of one S.D.A.D. (the most recent hardware revision) excluding local taxes and licensing fees is around 270 euros.
+
+<p align="center">
+   <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/sdad_costs.png">
+</p>
 
 <br>
 
