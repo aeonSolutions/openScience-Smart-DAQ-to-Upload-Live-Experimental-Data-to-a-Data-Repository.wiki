@@ -115,7 +115,7 @@ The total cost of assembly of one S.D.A.D. (the most recent hardware revision) e
    <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/sdad_costs.png">
 </p>
 
-On the cost below is not included the cost of firmware and software development and programing. Is not included the costs of IT support. 
+On the cost above is not included the cost of firmware and software development and programing that runs on the S.D.A.D, and it is not included the cost of IT support given to the S.D.A.D. (remote support using chat messenger apps or video meeting apps). 
 
 <br>
 
