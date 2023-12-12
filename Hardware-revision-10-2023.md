@@ -11,18 +11,13 @@ Last update: 15-11-2023
  <img src="https://github.com/aeonSolutions/aeonlabs-12bit-Smart-DAQ-Device-unique-data-fingerprint-and-a-1.69-TFT-LCD-45x55-ABS-rev-09-2023/blob/main/media/revision_10_2023_12bit_lcd.png" height="300">
 </p>
 
-This page describes all hardware specifications for the 09-2023 revision. To goto to the Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Smart%20DAQ/12-bit).
+This page describes all hardware specifications for the 09-2023 revision. To goto to the Smart DAQ repository where the KiCad Files are, click [here]().
 
-- QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
+- QFN Xtensa LX7 Single Core Processor running up to 160MHz
   - RISC V ultra-low power co-processor
-  - 512Kb RAM
-  - 16MB PSRAM (max 1 Gb);
-  - 2.4GHz ISM wireless connectivity;
-
-<br>
-
-- Onboard Storage:
-  - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
+  - 400Kb RAM
+  - 4MB PSRAM;
+  - wireless connectivity disabled on the hardware;
 
 <br>
 
@@ -33,9 +28,6 @@ This page describes all hardware specifications for the 09-2023 revision. To got
 
 - Power management
   - DFN-6 AUR9718/ST1S09 high efficiency step-down 3.3V 1.5A DC converter;
-  - CN3065 4.2V Lipo Battery Management System
-  - USB-C connection for 5.0V 1.0A power supply from any power charger found on smartphones or tablets.
-  - JST SH 2 pin 1.0mm for specific power supply applications (3.3V to 5.0V 1.0A DC)    
 
 <br>
 
@@ -45,51 +37,10 @@ This page describes all hardware specifications for the 09-2023 revision. To got
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
   - DFN-8 AHT20 humidity sensor;
   - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
-  - TEMT6000 Luminosity Sensor;
-  - SOT 23-3 reference voltage sensor;
-  - Hard reset of all onboard sensors and also all external sensors connected
 
 <br>
 
 - Connectivity
-  - 2.4GHz WIFI
-  - Bluetooth & BLE
-  - USB-C serial communication
-  - Serial UART connector
-
-<br>
-
-- External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
-  -  1x I2C pin terminal connector (4 pin)
-  -  1x ADC with 12-bit resolution (plus oversampling & digitization) digital terminal connector (3 pin)
-  -  1x ADC Ohmmeter connection with 12-bit resolution (plus oversampling & digitization) with manual scale selection via dip switch
- 
-<br>
-
-## Display
-  - 1.69" TFT LCD Display with a resolution of 320x280 px 
-
-<br>
-
-### Channel 1 & 2
-- Connector Power: MCU IO ??
-- Voltage Reference: MCU IO ??
-  
-- Channel 1 ADC: MCU IO ??
-  - 3 pins JST SH 1.0mm connector: 3.31V DC , GND, ADC
-
-- Channel 2 I2C: MCU IO 8 (SDA); MCU IO 9 (SCK)
-  - 4 pins JST SH 1.0mm connector : SDA, SCK, 3.31V DC, GND
-
-<br>
-
-### Power Source
-
-#### Battery
-- Battery Level : MCU IO ??
-
-- 2x 2-pin battery JST SH 1.0mm connector
-  - Max input 5.0V DC
-
-#### USB-C connector
-standard 5.0V DC USB-C connector, max 1A
+  - CAN BUS
+  - USB-C serial communication, standard 5.0V DC USB-C connector, max 1A
+  - Serial UART communication
