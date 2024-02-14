@@ -56,8 +56,12 @@ Current scientific methods use traditional dataloggers (DAQ) for doing experimen
 
 <br>
 
-## The idea
+## Summary 
+The overall objective for this open project is to provide open hardware electronics for sensor data measurments acquisition capable of being used in a controlled environment, such as a scientific research laboratory and also outside, on-site. These smart DAQs have the capability to generate a *Unique Fingerprint ID* on all sensor data measurements collected for a more Trustworthy and authentic collection of experimental data. Dubbed S.D.A.D., these devices have the required specifications and capabilities to enable real-time validation of Experimental Data Origins. For a more detailed explanation on how this smart device is used please navigate to the document (paper) currently being written "*Real time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repositor*".
 
+<br>
+
+## Proof-of-concept
 This Sci. research presents an innovative method for experimental data acquisition and management of collected data in real-time and is compatible with any open environment. The proposed smart DAQ device prototype has the minimum hardware characteristics to handle data measurements collected from sensors locally connected to it, store it on a local CSV or SQLite database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a Dataverse.
 
 These Smart DAQ devices are of type "Internet of Everything" (IoE) Smart Devices and are able to connect with each other using swarm intelligence. The main purpose is to increase data integrity and trustworthiness among DAQ devices connected and on all experimental data collected during an experiment or research project.
