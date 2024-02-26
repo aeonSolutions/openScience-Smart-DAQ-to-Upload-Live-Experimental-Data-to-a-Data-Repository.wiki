@@ -25,6 +25,7 @@ Last update: 21-02-2024
 </p>
 
 ## A brief history of how an idea of a smart device turned into an Open Science Project
+🆕 There's a new Discord Server for this all other projects. to Join [click here](https://discord.gg/nYe9YMKf).<br>
 
  The initial idea for a smart device able to do live data measurements happened during an informal Google Meet meeting, first with [Alexandre S. Vargas](https://www.facebook.com/profile.php?id=100014014782880), next with [Carlos Jesus](https://www.linkedin.com/in/carlos-jesus-b2099b1b7/) on WhatsApp voice and later with [Gihad Mohamad](https://www.linkedin.com/in/gihad-mohamad-73277b46/) and [Liseane Thives](https://www.linkedin.com/in/liseane-thives-39862b3a/) also on Google meet. All meetings happened over the course of 2020 and 2021, amidst Covid19 and lockdown. During those days we also got the time and opportunity to record an informal podCast about [current trends and technology in the construction industry](https://studio.youtube.com/video/xDHdV8-RLlY/edit) where we talked about concerns and challenges scientific research in civil engineering faces, in particular excesses of automation.
   
@@ -183,5 +184,23 @@ Please include in your message the link to your LinkedIn profile. Thank you.
 - [Open Science Projects Worth Mention](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Projects-Worth-Mention)
 
 <br>
-<br>
+
+### Legend
+🟢 **Hardware or firmware fully tested and working** <br>
+A green circle means the hardware electronics or the firmware programming code was fully tested, each of its functionalities and capabilities. And it can be installed in a vehicle. Keep in mind this does not mean errors won't happen. As in everything related to electronics and software, there are revisions and updates. This open hardware is no different.
+
+🟡 **Hardware or firmware not tested. Working capability is unknown, it may work or not.** <br>
+A yellow circle means the hardware electronics or the firmware programming code was not fully tested, each of its functionalities and capabilities. This does not mean it not working , it simply means testing is needed before giving a green circle of approval.  
+
+🔴 **Hardware or firmware fully tested but not working.** <br>
+A red circle means the hardware electronics or the firmware programming code was fully tested, and found some kind of critical error or fault. This means the electronics or firmware code cannot be used in a vehicle. 
+
+⌛ **Hardware Design / firmware programming not started.** <br>
+The hour glass means the hardware electronics or the firmware programming hasn't started. Most likely because is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
+
+🆕 **New updated contents** <br>
+The new icon means the link next to it was recently updated with new contents 
+
+💬  **Comments on the Discussion page** <br>
+The comments icon means there are usefeul and even new comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) important for what you are seeing or reading.
 
