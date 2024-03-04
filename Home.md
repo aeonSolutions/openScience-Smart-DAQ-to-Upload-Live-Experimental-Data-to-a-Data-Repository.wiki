@@ -103,6 +103,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 &nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics is now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics is available in PDF format.
 
 <p align="center">
+  <img width="45%" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/LDAD_LCD_test.jpeg">  <br>
 <strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/">Interactive view of the PCB Layout</a> </strong> &nbsp;
   <strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
  <sup>Click to view the latest revision</sup>
