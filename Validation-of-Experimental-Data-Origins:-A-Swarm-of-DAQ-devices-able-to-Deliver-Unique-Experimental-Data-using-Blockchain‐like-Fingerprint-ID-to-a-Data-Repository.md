@@ -35,13 +35,7 @@ Miguel T., Validation of Experimental Data Origins: A Swarm of DAQ devices able 
 
 <p align="center">
 
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/20230906_094201.jpg" width="30%">
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/20230906_094214.jpg" width="30%">
-
-<br>
-
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/20230906_094249.jpg" width="30%">
-  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/20230906_094240.jpg" width="30%">
+  <img width="45%" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/LDAD_LCD_test.jpeg"> 
 
   <div align="center">
      <a  href="https://www.youtube.com/watch?v=Qza00RdzPU8">360 view on Youtube of the 12-bit Smart DAQ inside a waterproof acrylic enclosure</a>
