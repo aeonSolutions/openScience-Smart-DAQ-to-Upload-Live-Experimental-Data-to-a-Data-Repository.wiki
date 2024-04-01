@@ -113,7 +113,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 
 ### <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> Status
 
-revision 03-2024 for the S.D.A.D., currently for fabrication, will include improvements in power management that allow the device to consume only 60nA  when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
+revision 03-2024 for the S.D.A.D., currently waiting for components before first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume only 60nA  when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
   
 **Current available revision is 12-2023**. See the hardware specifications on the Index below, to view a specific hardware revision operational status. 
   
