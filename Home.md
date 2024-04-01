@@ -113,7 +113,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 
 ### <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> Status
 
-revision 03-2024 for the S.D.A.D., currently waiting for components before first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume around ~60nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
+The S.D.A.D. revision 03-2024 is currently waiting for components before the first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume around ~60nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
   
 **Current available revision is 12-2023**. See the hardware specifications on the Index below, to view a specific hardware revision operational status. 
   
@@ -135,7 +135,6 @@ The current PCB design layout is made to fit a well-known [waterproof acrylic en
 ### ToDo List
 To view a list of work scheduled to be done on all these open hardware smart data acquisition devices see this page [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List).
 
-<br>
 
 See [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History) for more detailed information about the status of a particular hardware electronics. Thank you.
 
