@@ -24,10 +24,10 @@
 Last update: 01-04-2024
 </p>
 
-## A brief history of how an idea of a smart device turned into an Open Science Project
+## 🔸 A brief history of how an idea of a smart device turned into an Open Science Project
 🆕 There's a new Discord Server for all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
 
- The initial idea for a smart device able to do live data measurements happened during an informal Google Meet meeting, first with [Alexandre S. Vargas](https://www.facebook.com/profile.php?id=100014014782880), next with [Carlos Jesus](https://www.linkedin.com/in/carlos-jesus-b2099b1b7/) on WhatsApp voice and later with [Gihad Mohamad](https://www.linkedin.com/in/gihad-mohamad-73277b46/) and [Liseane Thives](https://www.linkedin.com/in/liseane-thives-39862b3a/) also on Google meet. All meetings happened over the course of 2020 and 2021, amidst Covid19 and lockdown. During those days we also got the time and opportunity to record an informal podcast about [current trends and technology in the construction industry](https://studio.youtube.com/video/xDHdV8-RLlY/edit) where we talked about concerns and challenges scientific research in civil engineering faces, in particular excesses of automation.
+ The initial idea for a smart device able to do live data measurements happened during an informal Google Meet meeting, first with [Alexandre S. Vargas](https://www.facebook.com/profile.php?id=100014014782880), next with [Carlos Jesus](https://www.linkedin.com/in/carlos-jesus-b2099b1b7/) on WhatsApp voice and later with [Gihad Mohamad](https://www.linkedin.com/in/gihad-mohamad-73277b46/) and [Liseane Thives](https://www.linkedin.com/in/liseane-thives-39862b3a/) also on Google Meet. All meetings happened over the course of 2020 and 2021, amidst Covid19 and lockdown. During those days we also got the time and opportunity to record an informal podcast about [current trends and technology in the construction industry](https://studio.youtube.com/video/xDHdV8-RLlY/edit) where we talked about concerns and challenges scientific research in civil engineering faces, in particular excesses of automation.
   
  Early concept versions of this smart DAQ were simple component assemblies of ready-to-buy and install modules for the Arduino Nano series. Finally, I decided to put my effort into it and design from the ground up a new layout PCB using the well-known ESP32 microcontroller from [ExpressIF systems](https://www.espressif.com). For the next (almost) 2 years, the PCB design and initial concept went through many changes and revisions before it matured into the current state of development.  March 2023 PCB revision, utilizes a Tensilica XTensa LX7 32bit MCU with the capability to store locally up to 4GB of data. It is capable of LIVE experimental data measurements, storing them with a blockchain-like **unique FingerPrint ID**. Do LIVE dataset uploads to a data repository, in particular into a [dataverse](https://dataverse.org) (compatibility with other open repositories will be added in the future) In such a way never seen before. 
 
@@ -49,7 +49,7 @@ If you like this open science project, consider contributing by [raising an issu
 
 Below is the index with all the information needed to start and deploy this smart DAQ in any Laboratory and do LIVE experimental research. 
 
-## My 2007 Vision 
+## 🔸 My 2007 Vision 
 
 I can already see students in a laboratory all dressed up and equipped with their tablets and smart device kits, all sending the experimental data to a public data repository while at the same time receiving experimental data from other students.  All inside that tablet cooperating and without the need to get to know each other.
 
@@ -57,13 +57,13 @@ I can already see students in a laboratory all dressed up and equipped with thei
   <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/Design/man-at-desk-writing-on-ipad-with-stylus-portrait_2000x2000.webp" height=350>
 </p>
 
-## The problem
+## 🔸The problem
 Current scientific methods use traditional dataloggers (DAQ) for doing experimental data measurements and collection. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worse, forgery of experimental data. To this date, there are no dataloggers able to automate experimental data acquisition in a scientific experiment, making it transparent and trustworthy beyond common critiques found nowadays. 
 
-## Summary 
+## 🔸Summary 
 The overall objective for this open project is to provide open hardware electronics for sensor data measurement acquisition capable of being used in a controlled environment, such as a scientific research laboratory and also outside, on-site. These smart DAQs have the capability to generate a *Unique Fingerprint ID* on all sensor data measurements collected for a more Trustworthy and authentic collection of experimental data. Dubbed S.D.A.D., these devices have the required specifications and capabilities to enable real-time validation of Experimental Data Origins. For a more detailed explanation of how this smart device is used please navigate to the document (paper) currently being written "*Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repositor*".
 
-## Proof-of-concept
+## 🔸Proof-of-concept
 This Sci. research presents an innovative method for experimental data acquisition and management of collected data in real time and is compatible with any open environment. The proposed smart DAQ device prototype has the minimum hardware characteristics to handle data measurements collected from sensors locally connected to it, store it on a local CSV or SQLite database file, and finally connect and synchronize data measurements collected with a data repository hosted remotely on a Dataverse.
 
 These Smart DAQ devices are of type "Internet of Everything" (IoE) Smart Devices and are able to connect with each other using swarm intelligence. The main purpose is to increase data integrity and trustworthiness among DAQ devices connected and on all experimental data collected during an experiment or research project.
@@ -98,7 +98,7 @@ This is the main principle of operation behind blockchain technologies, to make 
 
 A document is currently being written, vis-à-vis a "paper", in an open-environment format. See the Index below to access it. Is also available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504, and as a MS Word .docX document with embedded 360 videos of both hardware electronics and test specimens.  To access it click [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/Scientific%20Publications/Data%20Origins%20Validation).
 
-## Open Hardware Electronics [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
+## 🔸Open Hardware Electronics [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
 
 &nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics is now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics is available in PDF format.
 
@@ -128,12 +128,10 @@ The C firmware code now includes SRAM support for temporary storage of measured 
 
 The current PCB design layout is made to fit a well-known [waterproof acrylic enclosure](https://s.click.aliexpress.com/e/_Dmudkjt) and is available with new DAQ capabilities. This new PCB design dimension is the one selected to move forward on this sci. research project. See the photos below.
 
-## ToDo List
+### ToDo List
 To view a list of work scheduled to be done on all these open hardware smart data acquisition devices see this page [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List).
 
 <br>
-
-
 
   <p align="center">
     <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
@@ -154,7 +152,7 @@ The cost above does not include the cost of firmware and software development an
 
 <br>
 
-## Index of Contents
+## 🔸Index of Contents
 - [ToDo List](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List)
 - [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History)
 - [Known Issues](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Known-Issues)
