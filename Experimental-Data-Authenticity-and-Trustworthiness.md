@@ -91,7 +91,7 @@ The proposed changes to Micah Altman's [13] UNF algorithm are made to the data v
   - yaw vector {3};
   - I.A.Q. sensor data (T.V.O.C., $`eCO^2`$, A.Q.I.) {3};
   - Luminosity {1};
-  - Atomospheticpressure {1};
+  - Atomosphetic pressure {1};
 - Geo-location data and external IP address resolution {3}:
    - Hardware with the ESP32 S3 MCU the geo-location coordinate resolution is obtained from an external public website;  
    - Hardware with the Nordic nRF9160 MCU the geo-location coordinate resolution is obtained directly from the hardware electronics;    
