@@ -15,6 +15,10 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   </p>
 
 ### Update History
+- Hardware revision 03-2024 for [16-bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) resolution of data measurements now includes: 
+
+<br>
+
 - Hardware revision 10-2023 for both [12-Bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) and [16-bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) resolution of data measurements now includes: 
   - A Digital Metal Oxide Multi-Gas Sensor. This enables TrueVOC air quality measurements with multiple outputs e.g. CO2, TVOC and, AQIs in compliance with worldwide [IAQ3](https://en.wikipedia.org/wiki/Indoor_air_quality). This sensor has an independent sensor heater control for highest selectivity (e.g. to ethanol, toluene, acetone, NO2) with background discrimination. Read in full the datasheet [here](https://www.mouser.com/datasheet/2/1081/SC_001224_DS_1_ENS160_Datasheet_Rev_0_95-2258311.pdf). 
   - An absolute barometric pressure sensor with a relative accuracy of ±0.12 hPa. Read in full the datasheet [here](https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)
