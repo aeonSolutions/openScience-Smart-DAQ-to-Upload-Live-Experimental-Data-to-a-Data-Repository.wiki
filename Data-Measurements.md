@@ -2,7 +2,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 15-11-2023
+Last update: 13-04-2024
 </p>
 
 ### Data Measurements
@@ -10,6 +10,7 @@ Last update: 15-11-2023
 **Data Measurements Accuracy**
 
   - [12-Bit Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Accuracy-for-the-12-bit-Smart-DAQ)
+  - 16-bit Smart DAQ
   - 24-Bit Smart DAQ
   - Oversampling and Digitization Sampling Optimizations
 
