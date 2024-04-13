@@ -25,6 +25,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
   - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
 
 <br>
+
 - Date and Time 
   - RV1805-C3 IC Extreme Low Power Real-Time Clock and Calendar Module (replaces the 32.738KHz crystal on previous hardware revisions)
 
@@ -40,7 +41,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
   - CN3065 4.2V Lipo Battery Management System
   - USB-C connection for 5.0V 1.0A power supply from any power charger found on smartphones or tablets.
   - JST SH 2 pin 1.0mm for specific power supply applications (3.3V to 5.0V 1.0A DC) 
-  - Deep Sleep with a power consumption of around 360 nA   
+  - RV1805-C3 Deep Sleep with a power consumption of around 1uA   
 
 <br>
 
