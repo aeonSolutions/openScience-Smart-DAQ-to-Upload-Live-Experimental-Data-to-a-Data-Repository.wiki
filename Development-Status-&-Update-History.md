@@ -15,8 +15,16 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   </p>
 
 ### Update History
-- Hardware revision 03-2024 for [16-bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) resolution of data measurements now includes: 
+- Hardware revision 03-2024 for [16-bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) resolution of data measurements now include the following onboard sensors:
+  - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
+  - DFN-8 AHT20 humidity sensor;
+  - LGA-14 LSM6DS3 a 6-axis accelerometer and gyroscope;
+  - TEMT6000 Luminosity Sensor;
+  - SOT 23-3 reference voltage sensor;
+  - BMP280 Atmospheric pressure sensor;
+  - ENS120 TVOC sensor;
 
+The sensors listed above are utilized to calculate the "Fingerprint ID" for an individual sensor value measurement during an experiment. 
 <br>
 
 - Hardware revision 10-2023 for both [12-Bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) and [16-bit](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications) resolution of data measurements now includes: 
