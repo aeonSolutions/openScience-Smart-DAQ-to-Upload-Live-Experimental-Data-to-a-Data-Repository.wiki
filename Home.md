@@ -21,7 +21,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 13-04-2024
+Last update: 30-04-2024
 </p>
 
 ## 🔸 A brief history of how an idea of a smart device turned into an Open Science Project
@@ -101,7 +101,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 
 ## 🔸Open Hardware Electronics [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
 
-&nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics is now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics is available in PDF format.
+&nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics are now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics is available in PDF format.
 
 <p align="center">
   <img width="45%" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/LDAD_LCD_test.jpeg">  <br>
