@@ -96,7 +96,7 @@ The proposed changes to Micah Altman's [13] UNF algorithm are made to the data v
    - Hardware with the ESP32 S3 MCU the geo-location coordinate resolution is obtained from an external public website;  
    - Hardware with the Nordic nRF9160 MCU the geo-location coordinate resolution is obtained directly from the hardware electronics;    
 - 72-bit hardware ID {1};
-- The Unique ID of a scientific researcher {1}; 
+- The Unique ID of a scientific researcher {n}; 
 
 This additional data string added to the data vector holding a single experimental data record is then used to generate a UNF that enables linkage to a specific SDAD by adding specific environmental time-dependent sensor data, varying over time during an experiment, reducing even further the possibility of data forgery. Furthermore, it includes information about the motion/displacement of the SDAD itself, which can be utilized for verification of unwanted handling when the experiment is left unattended in a laboratory. To finalize, it is added to the data vector the unique Identification of the scientific researchers responsible for the experimental data collection during an experiment. Well-accepted and well-known IDs can be, for instance, the ORCID, the Web of Science ID, Scopus ID, or any other with the same purpose and intent. 
 
