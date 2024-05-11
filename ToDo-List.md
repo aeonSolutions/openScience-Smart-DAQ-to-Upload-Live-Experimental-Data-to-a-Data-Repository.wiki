@@ -1,15 +1,21 @@
 [Index](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>  ToDo List
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 22-12-2023
+Last update: 11-05-2024
 </p>
+
+**Next revision for the Hardeare Electronics** <br>
+The next revision planned for the hardware electronics of the SDAD will be a complete redesign of the component's placement on the PCB with the purpose of improving, immensely, power consumption during operation. With that purpose will be added additional circuitry and components that will allow extreme low power consumption of around 320 nano Ampere when waiting between data measurements.  This hardware upgrade will enable a scientific experiment to run non-stop on battery power for up to one year.
+
+This hw revision, now being planned, is expected to be ready for fabrication and initial testing same time during the month of July (2024). 
+<br>
 
 **Smart DAQ Firmware:**
   - Remote real-time visualization of the task logs a S.D.A.D. is outputting
      - upload the logs to a data repository in a SQLite format
-     - View each S.D.A.D. logs in a LIVE stream
+     - View S.D.A.D. logs in a LIVE stream
 
-  - Calc MD5 hash of the dataset file to compare with json result on upload 
+  - Calc MD5 hash of the dataset file to compare with JSON result on upload 
   - ✓ ~~OTA firmware update~~
   - Remove the lock on a dataset (by an admin)
   - ✓ ~~Validate Json received on a new dataset upload~~
@@ -30,7 +36,7 @@ Last update: 22-12-2023
   - ✓ ~~Smart Device Language Pack Downloader and Language Selection~~
   - ✓ ~~Github Certificate of Authority (CA) Updater~~
   - ✓ ~~Dataverse Certificate of Authority (CA) Updater~~
-  - Implement other cypher algorithms different of the current SHA256. For instance AES, DES, etc ...
+  - Implement other cipher algorithms different from the current SHA256. For instance AES, DES, etc ...
   -  [issue 9687: Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 
 <br>
@@ -44,7 +50,7 @@ Last update: 22-12-2023
 
 **[4D Science Project - beyond static research communications](https://github.com/aeonSolutions/Aeonlabs-4D-Science-Project---beyond-static-research-communications/tree/main)**
 
-The main idea foe this project is to develop a work environment using Unreal Engine 5.x where is possible to work experimental data beyond a 2D spread sheet , in particular  time dependent experimental data that requires motion graphics and animated chart plots. 
+The main idea for this project is to develop a work environment using Unreal Engine 5.x where is possible to work experimental data beyond a 2D spreadsheet, in particular time-dependent experimental data that requires motion graphics and animated chart plots. 
 
 **Smart DAQ setup and configuration**
 - Multi-environment smart DAQ manager coded in QT6 (Android, Windows, Linux,...)  for setup and configuration of individual smart DAQ devices to each specimen or sample (using RFID NFC technologies).
