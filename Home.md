@@ -61,6 +61,11 @@ I can already see students in a laboratory all dressed up and equipped with thei
 ## 🔸The problem
 Current scientific methods use traditional dataloggers (DAQ) for doing experimental data measurements and collection. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worse, forgery of experimental data. To this date, there are no dataloggers able to automate experimental data acquisition in a scientific experiment, making it transparent and trustworthy beyond common critiques found nowadays. 
 
+<p align="center">
+   <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/the_first_prototype_sdad.jpg"> <br>
+<sup> The very first prototype for a Smart Data Acquisition Device (SDAD) back in 2021</sup>
+</p>
+
 ## 🔸Summary 
 The overall objective for this open project is to provide open hardware electronics for sensor data measurement acquisition capable of being used in a controlled environment, such as a scientific research laboratory and also outside, on-site. These smart DAQs have the capability to generate a *Unique Fingerprint ID* on all sensor data measurements collected for a more Trustworthy and authentic collection of experimental data. Dubbed S.D.A.D., these devices have the required specifications and capabilities to enable real-time validation of Experimental Data Origins. For a more detailed explanation of how this smart device is used please navigate to the document (paper) currently being written "*Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repositor*".
 
