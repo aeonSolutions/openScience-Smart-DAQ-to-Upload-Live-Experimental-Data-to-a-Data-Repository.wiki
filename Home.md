@@ -110,11 +110,11 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It has available for usage all GPIO pins the original ESP32 C3 MCU offers.
 
 <p align="center">
-  <img width="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-top.jpg">
+  <img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-top.jpg">
 <img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-back.jpg">
   <br>
-<strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/">Interactive view of the PCB Layout</a> </strong> &nbsp;
-  <strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+<strong> <a href="https://aeonsolutions.github.io/sponsor/ufid_module/esp32-c3/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/ufid_module/esp32-c3/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
  <sup>Click to view the latest revision</sup>
 </p>
 
