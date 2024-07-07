@@ -105,6 +105,20 @@ This is the main principle of operation behind blockchain technologies, to make 
 A document is currently being written, vis-à-vis a "paper", in an open-environment format. See the Index below to access it. Is also available as a preprint draft document at Elsevier's SSRN platform, here:  https://ssrn.com/abstract=4210504, and as a MS Word .docX document with embedded 360 videos of both hardware electronics and test specimens.  To access it click [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/Scientific%20Publications/Data%20Origins%20Validation).
 
 ## 🔸Open Hardware Electronics [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
+<sup> 07-2024 update </sup> <br>
+&nbsp; I've designed a module with built-in "Unique Fingerprint Identification" **UFID** using [Espressif Systems](https://www.espressif.com) ESP32-C3 microcontroller, to expedite and facilitate the design and deployment of smart hardware electronics capable of delivering validated sensor data that can be used for publishing on higher-ranked sci. journals and also for usage in cases of legal dispute. <br>
+This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It has available for usage all GPIO pins the original ESP32 C3 MCU offers.
+
+<p align="center">
+  <img width="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-top.jpg">
+<img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-back.jpg">
+  <br>
+<strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
+<br>
 
 &nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics are now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics is available in PDF format.
 
