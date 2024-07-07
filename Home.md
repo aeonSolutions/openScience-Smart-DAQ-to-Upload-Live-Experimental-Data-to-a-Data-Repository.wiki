@@ -19,7 +19,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 11-05-2024
+Last update: 07-07-2024
 </p>
 
 ## 🔸 A brief history of how an idea of a smart device turned into an Open Science Project
@@ -119,7 +119,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 
 ### <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> Status
 
-The S.D.A.D. revision 03-2024 is currently waiting for components before the first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume around ~60nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
+The S.D.A.D. revision 03-2024 is currently waiting for components before the first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume around ~400nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
   
 **Current available revision is 12-2023**. See the hardware specifications on the Index below, to view a specific hardware revision operational status. 
   
