@@ -133,7 +133,7 @@ A document is currently being written, vis-à-vis a "paper", in an open-environm
 
 ### <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> Status
 
-The S.D.A.D. revision 03-2024 is currently waiting for components before the first assembly and testing. This hardware electronics includes improvements in power management that allow the device to consume around ~400nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life.
+The next PCB revision of the S.D.A.D. is a complete redesign of the electronics and component placement in the PCB. This hardware electronics includes improvements in power management that allow the device to consume around ~400nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life. This will be the last final PCB revision for the current PCB layout. Next, I'll be moving to 24-bit data acquisition capabilities. 
   
 **Current available revision is 12-2023**. See the hardware specifications on the Index below, to view a specific hardware revision operational status. 
   
@@ -141,7 +141,7 @@ The S.D.A.D. revision 03-2024 is currently waiting for components before the fir
 
 **Most recent update**
 
-The L.D.A.D. was renamed to S.D.A.D. and the latest hardware electronics revision has one channel with 16-bit precision and a power consumption of around ~60nA  only! 
+The L.D.A.D. was renamed to S.D.A.D. and the latest hardware electronics revision has one channel with 16-bit precision and power consumption of around ~400nA, only! 
 The very first release candidate of the firmware, on this code revision, the electrical resistance and voltage and measurements are being correctly measured by the built-in multimeter. This means the smart DAQ is now ready to be installed on all specimens in an experimental campaign after configuration with the correct calibration curves (temperature compensated). From now on all changes will be towards improving usability and user experience in a laboratory.
 
   <p align="center">
@@ -167,7 +167,7 @@ The total cost of assembly of one S.D.A.D. (the most recent hardware revision) e
    <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/sdad_costs.png">
 </p>
 
-The cost above does not include the cost of the firmware (software development and programming) that runs on the S.D.A.D, and the cost of IT support given to the S.D.A.D. (remote support using chat messenger apps or video meeting apps). Finally, it does not include the cost of packaging and expediting to a destination address including customs taxes at the destination country. 
+The cost above does not include the cost of the firmware (software development and programming) that runs on the S.D.A.D., and the cost of IT support given to the S.D.A.D. (remote support using chat messenger apps or video meeting apps). Finally, it does not include the cost of packaging and expediting to a destination address including customs taxes at the destination country. 
 
 <br>
 
