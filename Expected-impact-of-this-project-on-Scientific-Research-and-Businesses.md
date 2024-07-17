@@ -14,18 +14,18 @@ The proposed Smart Open hardware electronics for Data Acquisition uses a UDFID b
 
 The key characteristic of the proposed method for data acquisition of values from sensors set up in a specimen is in the distributed nature of the Data acquisition system required for an experimental setup. The proposed DAQ system requires one SDAD for each specimen and its advantages over traditional shared DAQ systems can be summarized as follows:
 
-In case of malfunction of an SDAD, the experiment is not interrupted and can continue to collect sensor measurements from all other specimens.
+- In case of malfunction of an SDAD, the experiment is not interrupted and can continue to collect sensor measurements from all other specimens.
 having several SDADs in the same experiment makes the DAQ system more resilient to external attacks, tampering, and mishandling during the collection of measurements in an experiment.
-Allow real-time experimental data validation of its origins and on-site authoring with swarm intelligence among SDADs. using UDFID
-The proposed method is capable of real-time uploads of individual data records to a data repository after the collection of measurements during an experiment.
-allows remote auditing of an experiment and reduces the time necessary to detect any anomalies or malfunctions during an experiment
-allows third-party automated auditing of the experimental data produced during an experiment
+- Allow real-time experimental data validation of its origins and on-site authoring with swarm intelligence among SDADs. using UDFID
+- The proposed method is capable of real-time uploads of individual data records to a data repository after the collection of measurements during an experiment.
+- allows remote auditing of an experiment and reduces the time necessary to detect any anomalies or malfunctions during an experiment
+- allows third-party automated auditing of the experimental data produced during an experiment
 
 in short, the open hardware electronics being prototyped and the open firmware code being programmed by this project allows 
 
-a scientific researcher to publish in higher-ranked scientific journals;
-scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
-businesses and institutions to use collected data in cases of legal dispute and court of law;
+- a scientific researcher to publish in higher-ranked scientific journals;
+- scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
+- businesses and institutions to use collected data in cases of legal dispute and court of law;
 
 
 
