@@ -61,7 +61,7 @@ in short, the open hardware electronics being prototyped and the open firmware c
 - [brief history of how an idea of a smart device turned into an Open Science Project](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/A-brief-history-of-how-an-idea-of-a-smart-device-turned-into-an-Open-Science-Project)
 - [Proof of Concept](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proof-of-Concept)
 
-### Business Plan
+### Investment Plan
 - [Expected impact of this project on Scientific Research and Businesses](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Expected-impact-of-this-project-on-Scientific-Research-and-Businesses)
 - [How this project contributes to advance open technologies and open solutions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/How-this-project-contributes-to-advance-open-technologies-and-open-solutions)
 - [Operational mode of the Openness of the Processes, and Foreseen Contribution to Open Scientific Research](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Operational-mode-of-the-Openness-of-the-Processes,-and-Foreseen-Contribution-to-Open-Scientific-Research)
