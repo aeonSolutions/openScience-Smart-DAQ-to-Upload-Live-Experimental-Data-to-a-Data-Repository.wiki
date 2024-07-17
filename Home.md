@@ -60,60 +60,6 @@ Current scientific methods use traditional dataloggers (DAQ) to collect and meas
 ## 🔸Summary 
 The overall objective for this open project is to provide open hardware electronics for sensor data measurement acquisition capable of being used in a controlled environment, such as a scientific research laboratory and also outside, on-site. These smart DAQs have the capability to generate a *Unique Fingerprint ID* on all sensor data measurements collected for a more Trustworthy and authentic collection of experimental data. Dubbed S.D.A.D., these devices have the required specifications and capabilities to enable real-time validation of Experimental Data Origins. For a more detailed explanation of how this smart device is used please navigate to the document (paper) currently being written "*Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repositor*".
 
-
-## 🔸Open Hardware Electronics [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
-<sup> 07-2024 update </sup> <br>
-&nbsp; To expedite the deployment of this type of data origins validation, I've designed and made available this month of July, some of the EDA design files for a module with built-in "Unique Fingerprint Identification" **UFID** using [Espressif Systems](https://www.espressif.com) ESP32-C3 microcontroller, to expedite and facilitate the design and deployment of smart hardware electronics capable of delivering validated sensor data that can be used for publishing on higher-ranked sci. journals and also for usage in cases of legal dispute. This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It has available for usage all GPIO pins the original ESP32 C3 MCU offers. Anyone can download the Footprint and Symbol for KiCad EDA in the folder ["KiCad Footprints & Symbols"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/KiCad%20Footprints%20%26%20Symbols/ESP32-C3-UFID) of this repository.
-
-<p align="center">
-  <img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-top.jpg">
-<img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-back.jpg">
-  <br>
-<strong> <a href="https://aeonsolutions.github.io/sponsor/ufid_module/esp32-c3/">Interactive view of the PCB Layout</a> </strong> &nbsp;
-  <strong> <a href="https://aeonsolutions.github.io/sponsor/ufid_module/esp32-c3/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
- <sup>Click to view the latest revision</sup>
-</p>
-
-<br>
-
-&nbsp; **The KiCad Project files for the most recent revision (rev. 12-2023) of this open hardware electronics are now available!** Find it on the Index below "[Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)". This revision is fully tested and fully working with known hardware #bugs listed. If you're not into KiCad, the circuit schematics are available in PDF format.
-
-<p align="center">
-  <img width="45%" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/LDAD_LCD_test.jpeg">  <br>
-<strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/">Interactive view of the PCB Layout</a> </strong> &nbsp;
-  <strong> <a href="https://aeonsolutions.github.io/sponsor/sdad/2ch/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
- <sup>Click to view the latest revision</sup>
-</p>
-
-<br>
-
-### <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> Status
-
-The next PCB revision of the S.D.A.D. is a complete redesign of the electronics and component placement in the PCB. This hardware electronics includes improvements in power management that allow the device to consume around ~400nA when waiting between sensor measurements during an experiment. For cases where the S.D.A.D. is only battery powered, this will improve immensely battery life. This will be the last final PCB revision for the current PCB layout. Next, I'll be moving to 24-bit data acquisition capabilities. 
-  
-**Current available revision is 12-2023**. See the hardware specifications on the Index below, to view a specific hardware revision operational status. 
-  
-<br>
-
-**Most recent update**
-
-The L.D.A.D. was renamed to S.D.A.D. and the latest hardware electronics revision has one channel with 16-bit precision and power consumption of around ~400nA, only! 
-The very first release candidate of the firmware, on this code revision, the electrical resistance and voltage and measurements are being correctly measured by the built-in multimeter. This means the smart DAQ is now ready to be installed on all specimens in an experimental campaign after configuration with the correct calibration curves (temperature compensated). From now on all changes will be towards improving usability and user experience in a laboratory.
-
-  <p align="center">
-    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
-  </p>
-
-The C firmware code now includes SRAM support for temporary storage of measured data in RAM  ( 64Mbit IC) before flushing it into the onboard Flash storage. See [this](https://stackoverflow.com/questions/75004548/multidimensional-char-string-array-initialization-and-usage-for-esp32-mcus-with/75004549#75004549) stack overflow question for more info. The [1.69" Display](https://s.click.aliexpress.com/e/_DklsWrB) is now also available and a standard layout design and configuration are now shown when the smart DAQ is powered.
-
-The current PCB design layout is made to fit a well-known [waterproof acrylic enclosure](https://s.click.aliexpress.com/e/_Dmudkjt) and is available with new DAQ capabilities. This new PCB design dimension is the one selected to move forward on this sci. research project. See the photos below.
-
-### ToDo List
-To view a list of work scheduled to be done on all these open hardware smart data acquisition devices see this page [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List).
-
-
-See [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History) for more detailed information about the status of a particular hardware electronics. Thank you.
-
 <br>
 
 ## 🔸Index of Contents
@@ -132,6 +78,7 @@ See [Development Status & Update History](https://github.com/aeonSolutions/openS
 - [Known Issues](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Known-Issues)
 
 ### Smart Data Acquisition Device (S.D.A.D.)
+- [Open Hardware Electronics](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Hardware-Electronics) [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)]
 - [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)
 - [Setup and Configure the Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Setup-and-Configure-the-Smart-DAQ)
 - [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
