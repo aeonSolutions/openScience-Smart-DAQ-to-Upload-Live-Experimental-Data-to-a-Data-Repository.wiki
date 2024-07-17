@@ -7,7 +7,9 @@ Last update: 17-07-2024 <br>
 </p>
 
 <div align="justify">
-Logging of  KPI statistical data began on October 9, 2022. and is provided by the GitHub platform itself. For more easy and simple access, the KPIs are available at the top of the readme.md page of this project's repository, link below:https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki
+
+Logging of  KPI statistical data began on October 9, 2022. and is provided by the GitHub platform itself. For more easy and simpler access, the KPIs are available at the top of the readme.md page of this project's repository, link below:
+https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki
 
 Current KPI statistics, 15-07-2024, account:
 
