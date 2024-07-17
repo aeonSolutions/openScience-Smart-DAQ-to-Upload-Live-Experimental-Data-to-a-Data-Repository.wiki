@@ -7,7 +7,7 @@ Last update: 17-07-2024 <br>
 </p>
 
 <div align="justify">
-The total cost of assembly of one S.D.A.D. (the most recent hardware revision) excluding local taxes and licensing fees is around 270 euros.
+The total cost of assembly of one S.D.A.D. ( hardware revision 12-2023) excluding local taxes and licensing fees is around 270 euros.
 
 <p align="center">
    <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/sdad_costs.png">
