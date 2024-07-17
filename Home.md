@@ -172,6 +172,10 @@ The cost above does not include the cost of the firmware (software development a
 <br>
 
 ## 🔸Index of Contents
+- [Expected impact of this project on Scientific Research and Businesses](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Expected-impact-of-this-project-on-Scientific-Research-and-Businesses)
+- [How this project contributes to advance open technologies and open solutions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/How-this-project-contributes-to-advance-open-technologies-and-open-solutions)
+
+### Current status
 - [ToDo List](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List)
 - [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History)
 - [Known Issues](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Known-Issues)
