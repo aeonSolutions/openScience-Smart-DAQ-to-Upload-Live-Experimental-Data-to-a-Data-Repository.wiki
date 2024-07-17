@@ -93,8 +93,8 @@ Available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Class
 
 <br>
 
-### Research Laboratories currently using the S.D.A.D.  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
-Research Laboratories currently currently using these open software and open hardware technologies:
+### Research Laboratories using the S.D.A.D.  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
+Research Laboratories currently scheduled to use these open software and open hardware technologies:
 - ⌛ [Civil Engineering Department of Federal University of Santa Maria](https://www.ufsm.br/cursos/graduacao/santa-maria/engenharia-civil), Brazil;
 - ⌛ [Civil Engineering Department of Federal University of Santa Catarina](https://ecv.ufsc.br), Brazil;
 - ⌛ [Civil Engineering Department of Beira Interior University](https://www.ubi.pt/entidade/Departamento_de_Engenharia_Civil_e_Arquitectura), Portugal;
