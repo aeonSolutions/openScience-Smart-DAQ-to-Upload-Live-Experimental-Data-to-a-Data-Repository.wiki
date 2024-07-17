@@ -69,7 +69,7 @@ in short, the open hardware electronics being prototyped and the open firmware c
 - [Assembly Costs and Hardware Testing](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Assembly-Costs-and-Hardware-Testing)
 - [Measurable KPIs](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Measurable-KPIs)
 
-### Current status
+### Current Status of the Project
 - [ToDo List](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List)
 - [Development Status & Update History](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History)
 - [Known Issues](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Known-Issues)
@@ -80,12 +80,12 @@ in short, the open hardware electronics being prototyped and the open firmware c
 - [Setup and Configure the Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Setup-and-Configure-the-Smart-DAQ)
 - [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
 
-### Access Remotely LIVE Experimental Data
+### Access Remotely to Experimental Data in Real-Time
   - [MS Excel Power Query Tutorials](https://www.youtube.com/watch?v=6lBqYInBldk&list=PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-) on YouTube by [Leila Gharani](https://www.youtube.com/@LeilaGharani)
   - [Jupiter Notebooks tutorials](https://www.youtube.com/watch?v=Rc4JQWowG5I&list=PL1m-6MPBNAZfF-El7BzqaOrCrTBRgH1Nk) on YouTube by [Roshan](https://www.youtube.com/@Tcsaroshan)
   - [How to code in Python](https://www.youtube.com/watch?v=kqtD5dpn9C8) on YouTube by [Programming with Mosh](https://www.youtube.com/@programmingwithmosh)
   
-### Work-in-progress writing of future publications
+### Work-in-progress Writing of Future Publications
  - [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)
 
 
