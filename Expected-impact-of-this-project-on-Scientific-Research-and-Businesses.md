@@ -1,3 +1,13 @@
+[Main Page](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>   Expected impact of this project on Scientific Research and Businesses
+
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 17-07-2024 <br>
+<sup> <a href="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History"> Development Status & Update History </a> </sup>
+</p>
+
+<div align="justify">
+
 This research project focuses on prototyping smart open hardware electronics for data acquisition for innovative experimental setup and procedure for the automation and management of collected experimental data in real-time and compatible with any open environment. It is being conceptualized and prototyped as a Swarm Learning (SL) architecture (hardware and software),  a fully decentralized algorithm principle to improve the trustworthiness of sensor measurements in an experiment, experimental campaign, or scientific research project. Conceptually, SL is a decentralized approach to validate and maintain a trustworthy database of experimental data in real-time, publicly accessible, through data redundancy, validation, and authentication of data records across multiple smart data acquisition devices (SDAD) connected locally or remotely. Every participating SDAD is a node in the Swarm network with the purpose of performing data validation and authentication tasks by sharing local hardware resources. Data trustworthiness and sovereignty are ensured with the real-time generation of a Unique Data Fingerprint Identification (UDFID) for a single experimental data record. New SDADs can enter a Swarm Network via a blockchain smart contract, regulating access and operational conditions in a fully autonomous way. New Swarm nodes agree to the collaboration terms, obtain the model, and perform local validation and authentication until all tasks are completed. This allows the acquisition of much larger experimental datasets, validated and authenticated publicly, while at the same time enabling data analysis from sources outside the primary scientific research of a given specific site or laboratory. This offers new opportunities to overcome the limitations of collaborative work in science, by enabling any research site to easily connect and join a swarm network increasing experimental data trustworthiness from unknown sources.
 
 The proposed Smart Open hardware electronics for Data Acquisition uses a UDFID based on Micah Altman's [13] UNF algorithm and adds minimum hardware electronics requirements onboard each SDAD  to add the proposed "Unique Data Fingerprint Identification" (UDFID) for the creation of new data records after each collection of measurements from external sensors connected to a specimen.
@@ -22,3 +32,5 @@ businesses and institutions to use collected data in cases of legal dispute and 
 References
 
 [13] Altman, M. (2008). A Fingerprint Method for Scientific Data Verification. In: Sobh, T. (eds) Advances in Computer and Information Sciences and Engineering. Springer, Dordrecht. https://doi.org/10.1007/978-1-4020-8741-7_57
+
+</div>
