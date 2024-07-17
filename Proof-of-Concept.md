@@ -29,7 +29,10 @@ This is the main principle of operation behind blockchain technologies, to make 
 
 **In everyday science at a laboratory these Smart DAQ devices are able to connect among each other, in a swarm-like manner, and when doing so, increase experimental data trustworthiness and authenticity in an experiment part of a research project or experimental campaign.** Setting up a Swarm network of smart DAQ devices not only increases the quality of research results, by tagging each individual piece of experimental data collected from each individual sensor, with a unique data fingerprint ID (hash) at the exact same moment of data collection, broadcast it to other nearby smart DAQ devices and finally do data upload to a repository where a new, additional data fingerprint is added to existing ones (generated locally). This way is maintained and guarantees data collection integrity locally, from the laboratory, until the moment is received and stored in a data repository in a cloud server.     
 
-<br>
+<p align="center">
+   <img height="250" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/the_first_prototype_sdad.jpg"> <br>
+<sup> The very first prototype for a Smart Data Acquisition Device (SDAD) back in 2021</sup>
+</p>
 
 **Summary of advantages of these Smart Data Acquisition Devices (S.D.A.D.)**
 - Ability to collect sensor measurements in real-time / LIVE and generate a unique fingerprint identification (UFPID) from and for a sensor data record;
