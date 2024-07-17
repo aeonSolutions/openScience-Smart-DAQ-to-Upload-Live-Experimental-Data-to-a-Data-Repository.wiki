@@ -17,6 +17,9 @@ The work plan for the 6 months ahead includes the following milestones and deliv
 
 The open hardware electronics prototyped during this project's duration and timeline will be put on sale as MVP at a fair price with the intent to fund further this project's expenses towards research and deployment of open hardware and open source code solutions capable of delivering validated sensor data measurements using UDFID.
 
-The author of this project will be actively looking to promote this project at scientific conferences, online workshops, and Exposition Events:- to this date, it is scheduled to visit TechEx's [IoT Tech Expo Europe 2024](https://www.iottechexpo.com/europe) at RAI, Amsterdam on 1-2 October 2024other events will be added over the course of 6 months and until completion of the milestones stated above.
+The author of this project will be actively looking to promote this project at scientific conferences, online workshops, and Exposition Events:
+- to this date, it is scheduled to visit TechEx's [IoT Tech Expo Europe 2024](https://www.iottechexpo.com/europe) at RAI, Amsterdam on 1-2 October 2024
+
+other events will be added over the course of 6 months and until completion of the milestones stated above.
 
 </div>
