@@ -85,7 +85,7 @@ in short, the open hardware electronics being prototyped and the open firmware c
   - [Jupiter Notebooks tutorials](https://www.youtube.com/watch?v=Rc4JQWowG5I&list=PL1m-6MPBNAZfF-El7BzqaOrCrTBRgH1Nk) on YouTube by [Roshan](https://www.youtube.com/@Tcsaroshan)
   - [How to code in Python](https://www.youtube.com/watch?v=kqtD5dpn9C8) on YouTube by [Programming with Mosh](https://www.youtube.com/@programmingwithmosh)
   
-### Open Writing of Scientific Communications 
+### Work-in-progress writing of future publications
  - [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)
 
 
