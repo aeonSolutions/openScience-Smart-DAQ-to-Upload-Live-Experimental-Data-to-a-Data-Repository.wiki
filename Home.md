@@ -23,15 +23,12 @@ Last update: 16-07-2024 <br>
 <sup> <a href="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History"> Development Status & Update History </a> </sup>
 </p>
 
-## 🔸 A brief history of how an idea of a smart device turned into an Open Science Project
+## 🔸 Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository
 **current project Total: > 8000 work.h** <br>
 🆕 There's a new Discord Server for all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
 
 **I start working again on this project later this year in 2024**. In the meantime looking for sponsors to pay for the required work necessary for the successful completion of this project. 
 
- 
-
-**Support all these open hardware projects and become a GitHub sponsor for this project** <br>  
 If you like this open science project, consider contributing by [raising an issue](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/issues), here on GitHub, or [sponsoring](https://github.com/sponsors/aeonSolutions) it with a small donation. If nothing else for a [cup of coffee](https://www.buymeacoffee.com/migueltomas) or a [slice of pizza](https://www.buymeacoffee.com/migueltomas). Thank you.
 
 <p align="center">
@@ -44,10 +41,6 @@ If you like this open science project, consider contributing by [raising an issu
 </p>
 
 <br> 
-
-Below is the index with all the information needed to start and deploy this smart DAQ in any Laboratory and do LIVE experimental research. 
-
-
 
 ## 🔸The problem
 Current scientific methods use traditional dataloggers (DAQ) to collect and measure experimental data. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worse, forgery of experimental data. To this date, no dataloggers can automate experimental data acquisition in a scientific experiment, making it less transparent and less trustworthy. 
