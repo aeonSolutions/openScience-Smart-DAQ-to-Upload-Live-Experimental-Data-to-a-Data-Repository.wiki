@@ -31,6 +31,7 @@ Nowadays, I've been coding the firmware for the first public beta stable release
   - ENS120 TVOC sensor;
 
 The sensors listed above are utilized to calculate the "Fingerprint ID" for an individual sensor value measurement during an experiment. 
+-   :white_check_mark: The 16-bit Smart DAQ is now fully tested and working. 
 
 <br>
 
@@ -42,7 +43,7 @@ The sensors listed above are utilized to calculate the "Fingerprint ID" for an i
 The data collected from these sensors is now part of the [Unique Fingerprint Identification](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) when hashing an experimental data record.
 
 -   :white_check_mark: The 12-bit Smart DAQ is now fully tested and working.  <br>
-  :white_check_mark: The 16-bit Smart DAQ is now fully tested and working. 
+
 
 <br>
 <br>
