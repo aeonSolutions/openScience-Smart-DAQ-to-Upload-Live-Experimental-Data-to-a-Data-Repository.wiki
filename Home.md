@@ -75,7 +75,7 @@ in short, the open hardware electronics being prototyped and the open firmware c
 - [Known Issues](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Known-Issues)
 
 ### Smart Data Acquisition Device (S.D.A.D.)
-- [Open Hardware Electronics](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Hardware-Electronics) [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)]
+- [Open Hardware Electronics](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Open-Hardware-Electronics) ![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)
 - [Smart DAQ Specifications](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Smart-DAQ-Specifications)
 - [Setup and Configure the Smart DAQ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Setup-and-Configure-the-Smart-DAQ)
 - [Data Measurements](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Data-Measurements) 
