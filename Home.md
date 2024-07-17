@@ -64,8 +64,10 @@ in short, the open hardware electronics being prototyped and the open firmware c
 ### Business Plan
 - [Expected impact of this project on Scientific Research and Businesses](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Expected-impact-of-this-project-on-Scientific-Research-and-Businesses)
 - [How this project contributes to advance open technologies and open solutions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/How-this-project-contributes-to-advance-open-technologies-and-open-solutions)
+- [Operational mode of the Openness of the Processes, and Foreseen Contribution to Open Scientific Research](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Operational-mode-of-the-Openness-of-the-Processes,-and-Foreseen-Contribution-to-Open-Scientific-Research)
 - [Workplan with the envisioned timeline and milestones ( deliverables / reports / participations etc.) ](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Workplan-with-the-envisioned-timeline-and-milestones-(-deliverables---reports---participations-etc.))
 - [Assembly Costs and Hardware Testing](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Assembly-Costs-and-Hardware-Testing)
+-[Measurable KPIs](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Measurable-KPIs)
 
 ### Current status
 - [ToDo List](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/ToDo-List)
