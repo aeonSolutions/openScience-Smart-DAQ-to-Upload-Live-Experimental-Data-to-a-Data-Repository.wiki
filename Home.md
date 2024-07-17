@@ -50,7 +50,7 @@ Current scientific methods use traditional dataloggers (DAQ) to collect and meas
 ## 🔸Summary 
 The overall objective for this open project is to provide open hardware electronics for sensor data measurement acquisition capable of being used in a controlled environment, such as a scientific research laboratory and also outside, on-site. These smart DAQs have the capability to generate a *Unique Fingerprint ID* on all sensor data measurements collected for a more Trustworthy and authentic collection of experimental data. Dubbed S.D.A.D., these devices have the required specifications and capabilities to enable real-time validation of Experimental Data Origins. For a more detailed explanation of how this smart device is used please navigate to the document (paper) currently being written "*Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repositor*".
 
-in short, the open hardware electronics being prototyped and the open firmware code being programmed by this project allows 
+in short, the open hardware electronics being prototyped and the open firmware code being programmed by this project allow...
 - a scientific researcher to publish in higher-ranked scientific journals;
 - scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
 - businesses and institutions to use collected data in cases of legal dispute and court of law;
