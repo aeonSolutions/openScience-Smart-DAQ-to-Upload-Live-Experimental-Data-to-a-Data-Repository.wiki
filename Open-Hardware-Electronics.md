@@ -2,13 +2,14 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 17-07-2024 <br>
+Last update: 02-08-2024 <br>
 <sup> <a href="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History"> Development Status & Update History </a> </sup>
 </p>
 
 <div align="justify">
 <sup> 07-2024 update </sup> <br>
-&nbsp; To expedite the deployment of this type of data origins validation, I've designed and made available this month of July, some of the EDA design files for a module with built-in "Unique Fingerprint Identification" **UFID** using [Espressif Systems](https://www.espressif.com) ESP32-C3 microcontroller, to expedite and facilitate the design and deployment of smart hardware electronics capable of delivering validated sensor data that can be used for publishing on higher-ranked sci. journals and also for usage in cases of legal dispute. This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It has available for usage all GPIO pins the original ESP32 C3 MCU offers. Anyone can download the Footprint and Symbol for KiCad EDA in the folder ["KiCad Footprints & Symbols"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/KiCad%20Footprints%20%26%20Symbols/ESP32-C3-UFID) of this repository.
+
+&nbsp; Since this project does not have enough funding to design and prototype a silicon-based microcontroller with embedded sensors necessary for data validation,  the next best thing to expedite the deployment of this type of data origins validation, was to design and make available, part of the EDA design files for a module with built-in "Unique Fingerprint Identification" **UFID** using [Espressif Systems](https://www.espressif.com) ESP32-C3 microcontroller, to expedite and facilitate the design and deployment of smart hardware electronics capable of delivering validated sensor data that can be used for publishing on higher-ranked sci. journals and also for usage in cases of legal dispute. This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It has available for usage all GPIO pins the original ESP32 C3 MCU offers. Anyone can download the Footprint and Symbol for KiCad EDA in the folder ["KiCad Footprints & Symbols"](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/tree/main/KiCad%20Footprints%20%26%20Symbols/ESP32-C3-UFID) of this repository.
 
 <p align="center">
   <img height="150" src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/esp32-c3-ufid-top.jpg">
