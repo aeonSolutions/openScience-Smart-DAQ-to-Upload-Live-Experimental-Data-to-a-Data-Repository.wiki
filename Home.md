@@ -55,6 +55,10 @@ in short, the open hardware electronics being prototyped and the open firmware c
 - scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
 - businesses and institutions to use collected data in cases of legal dispute and court of law;
 
+This project also highlights the importance and requirement for open hardware electronics to have minimum hardware specifications to allow advertising and identification by unknown third-party individuals and authorities, in real time and during the operation of a device. This requirement is based on improving the safety and security of hardware electronics in society and in everyday usage, in particular smart and intelligent devices capable of interacting with the environment and/or capable of interacting with machinery. An example easier to understand this need, and safety requirement, is autonomous vehicles.  
+
+The hardware electronics being prototyped on this project have the main objective to research safer smart hardware electronics, with the ability to self-identify to other nearby devices and also when a human is querying the surrounding environment for IoE devices nearby. The main objective focuses on the requirement for microcontrollers to have part of the IC a minimum amount of sensors, to allow automatic self-identification when queried to do so, and at the same time, to allow validation of sensor data and exchange with other devices in more trustworthy type of way. When a built-in sensor into the microcontroller IC starts to malfunction, and self-identification is no longer possible, it will automatically disable the malfunctioning hardware electronics where is installed.
+
 <br>
 
 ## 🔸Index of Contents
