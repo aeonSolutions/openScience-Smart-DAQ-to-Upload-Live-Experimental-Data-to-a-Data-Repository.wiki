@@ -1,13 +1,16 @@
 [Index](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>  ToDo List
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 11-05-2024
+Last update: 02-08-2024
 </p>
 
 **Next revision for the Hardeare Electronics** <br>
-The next revision planned for the hardware electronics of the SDAD will be a complete redesign of the component's placement on the PCB with the purpose of improving, immensely, power consumption during operation. With that purpose will be added additional circuitry and components that will allow extreme low power consumption of around 320 nano Ampere when waiting between data measurements.  This hardware upgrade will enable a scientific experiment to run non-stop on battery power for up to one year.
+The next revision planned for the hardware electronics of the SDAD will be a complete redesign of the component's placement on the PCB with the purpose of improving, immensely, power consumption during operation. With that purpose will be added additional circuitry and components that will allow extreme low power consumption of around 320 nano Ampere when waiting between data measurements.  This hardware upgrade will enable a scientific experiment to run non-stop on battery power for up to one year. 
 
-This hw revision, now being planned, is expected to be ready for fabrication and initial testing same time during the month of July (2024). 
+Other important hardware updates:
+- isolated DC/DC converter
+
+This hw revision, now being planned, is expected to be ready for fabrication and initial testing same time during the month of ~July~, October (2024). 
 <br>
 
 **Smart DAQ Firmware:**
