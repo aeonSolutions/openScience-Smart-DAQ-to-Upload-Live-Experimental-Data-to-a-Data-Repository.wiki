@@ -12,7 +12,7 @@
 
 <br>
 
-**Keywords:** Live Experimental testing; Open Environments; Data Authenticity; Data Repository
+**Keywords:** Safe hardware electronics, self-identify, Unique Data Fingerprint Identification, Internet of Everything Solutions 
 
 #
 **Suggested Citation**
