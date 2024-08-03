@@ -6,7 +6,7 @@
 <div align="justify"> 
 
 ## Abstract
-
+ToDo
 
 
 
@@ -25,7 +25,7 @@ Miguel T., Research and prototype Hardware Electronics with Built‐in Unique Da
 <br>
 
 ## Index
-1.
+1. ToDo
 
 
 <br>
