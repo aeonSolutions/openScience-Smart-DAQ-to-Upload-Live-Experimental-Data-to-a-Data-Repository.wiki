@@ -24,10 +24,10 @@ Last update: 03-08-2024 <br>
 </p>
 
 ## 🔸 Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository
-**current project Total: > 8000 work.h** <br>
+**current project Total: > 8100 work.h** <br>
 🆕 There's a new Discord Server for all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
 
-**I start working again on this project later this year in 2024**. In the meantime looking for sponsors to pay for the required work necessary for the successful completion of this project. 
+**I will start working again on this project later this year in 2024**. In the meantime looking for sponsors to pay for the required work necessary for the successful completion of this project. 
 
 If you like this open science project, consider contributing by [raising an issue](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/issues), here on GitHub, or [sponsoring](https://github.com/sponsors/aeonSolutions) it with a small donation. If nothing else for a [cup of coffee](https://www.buymeacoffee.com/migueltomas) or a [slice of pizza](https://www.buymeacoffee.com/migueltomas). Thank you.
 
