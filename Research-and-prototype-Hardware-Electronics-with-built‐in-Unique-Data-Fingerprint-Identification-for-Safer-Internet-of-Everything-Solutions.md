@@ -1,4 +1,4 @@
-<sup> [Main Page](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)   >>  Research and prototyping on safe hardware electronics for the Internet of Everything Solutions
+<sup> [Main Page](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)   >>  Research and prototype Hardware Electronics with built-in Unique Data Fingerprint Identification for Safer Internet of Everything Solutions
 </sup>
 ## Miguel Tomás<sup>1*</sup>, Kiera Tabatha<sup>2</sup>
 <sup>1,2</sup> ~~Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona~~
