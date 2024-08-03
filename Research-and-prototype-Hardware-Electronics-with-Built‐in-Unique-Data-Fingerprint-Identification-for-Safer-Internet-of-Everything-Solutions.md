@@ -20,7 +20,7 @@ Miguel T., Research and prototype Hardware Electronics with Built‐in Unique Da
 #
 
 **Status:**  work in progress   **document revision:** 03-08-2024     **Original document**: [MS Word docX]() with embedded 360 videos<br>*Corresponding author: [+32 471 632 520](https://wa.me/32471632520) (WhatsApp only)  <br>
-**short URL address to this document here on GitHub**: 
+**short URL address to this document here on GitHub**:  https://tinyurl.com/SaferHardwareElectronics
 
 <br>
 
