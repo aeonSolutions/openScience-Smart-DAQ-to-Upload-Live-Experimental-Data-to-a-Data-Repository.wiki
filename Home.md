@@ -93,8 +93,6 @@ The hardware electronics being prototyped on this project has the **main objecti
  - [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)
 - [Research and prototype Hardware Electronics with Built‐in Unique Data Fingerprint Identification for Safer Internet of Everything Solutions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Research-and-prototype-Hardware-Electronics-with-Built‐in-Unique-Data-Fingerprint-Identification-for-Safer-Internet-of-Everything-Solutions)
 
-Available [here](https://github.com/aeonSolutions/AeonLabs--Writing-Styles-Classification-Using-Stylometric-Analysis), an intelligent system that takes a single document and classifies different writing styles within the document using stylometric analysis, that is worth having a run in python. 
-
 <br>
 
 ### Research Laboratories using the S.D.A.D.  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
