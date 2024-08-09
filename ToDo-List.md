@@ -1,7 +1,7 @@
 [Index](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>  ToDo List
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 02-08-2024
+Last update: 08-08-2024
 </p>
 
 **Next revision for the Hardeare Electronics** <br>
@@ -14,6 +14,7 @@ This hw revision, now being planned, is expected to be ready for fabrication and
 <br>
 
 **Smart DAQ Firmware:**
+  - Integrate ORCID API with the SDAD firmware, for authentication of a sci. researcher before a test experiment about to start 
   - Remote real-time visualization of the task logs a S.D.A.D. is outputting
      - upload the logs to a data repository in a SQLite format
      - View S.D.A.D. logs in a LIVE stream
