@@ -16,7 +16,7 @@ Nowadays, I've been coding the firmware for the first public beta stable release
 
 ### Update History
 **10-2024** <br>
-I'm designing the hardware revision "10-2024" for the 16-bit S.D.A.D. . On top of the hardware specifications of the previous revision, this revision features 2x independent 2.4GHz antennas. See the full hardware specifications [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/16‐bit-Smart-DAQ-Hardware-revision-"10‐2024"). 
+I'm designing the hardware revision "10-2024" for the 16-bit S.D.A.D. . On top of the hardware specifications of the previous revision, this revision features 2x independent 2.4GHz antennas and [Sparkfun's QWIIC connector system](https://www.sparkfun.com/qwiic) See the full hardware specifications [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/16‐bit-Smart-DAQ-Hardware-revision-"10‐2024"). 
 
 <br>
 
