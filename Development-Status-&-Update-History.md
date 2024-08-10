@@ -18,6 +18,8 @@ Nowadays, I've been coding the firmware for the first public beta stable release
 **10-2024** <br>
 I'm designing the hardware revision "10-2024" for the 16-bit S.D.A.D. . On top of the hardware specifications of the previous revision, this revision features 2x independent 2.4GHz antennas. See the full hardware specifications [here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/16‐bit-Smart-DAQ-Hardware-revision-"10‐2024"). 
 
+<br>
+
 **07-2024** <br>
 :white_check_mark: I've designed a module with built-in "Unique Fingerprint Identification" UFID using [Espressif Systems](https://www.espressif.com/) ESP32-C3 microcontroller, to expedite and facilitate the design and deployment of smart hardware electronics capable of delivering validated sensor data that can be used for publishing on higher-ranked sci. journals and also for usage in cases of legal dispute. This module is only 26x19mm and it can be soldered into an existing PCB as any other component. It is available all GPIO pins the original ESP32 C3 MCU offers. For more information go to the main page. <br>
 
