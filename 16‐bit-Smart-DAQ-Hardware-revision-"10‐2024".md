@@ -11,13 +11,12 @@ Last update: 10-08-2024
  <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_10_2024_16bit_lcd.png" height="300">
 </p>
 
-This page describes all hardware specifications for the 16-bit 10-2024 revision. To go to to the 16-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Smart%20DAQ/16-bit/readme.md).
+This page describes all hardware specifications for the 16-bit 10-2024 revision. To go to the 16-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Smart%20DAQ/16-bit/readme.md).
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   - RISC V ultra-low power co-processor
   - 512Kb RAM
   - 16MB PSRAM (max 1 Gb);
-  - 2.4GHz ISM wireless connectivity;
 
 <br>
 
