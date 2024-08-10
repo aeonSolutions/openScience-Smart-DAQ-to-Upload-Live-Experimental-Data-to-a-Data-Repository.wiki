@@ -52,8 +52,8 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 <br>
 
 - Connectivity
-  - 1x independent 2.4GHz WIFI
-  - 1x independent Bluetooth & BLE
+  - 1x independent 2.4GHz antenna for WIFI
+  - 1x independent Bluetooth & BLE antenna 
   - USB-C serial communication
   - Serial UART connector
 
