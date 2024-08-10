@@ -7,11 +7,11 @@ Last update: 10-08-2024
 </p>
 
 <p align="center">
- <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_10_2023_16bit.png" height="300">
- <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_10_2023_16bit_lcd.png" height="300">
+ <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_10_2024_16bit.png" height="300">
+ <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/revision_10_2024_16bit_lcd.png" height="300">
 </p>
 
-This page describes all hardware specifications for the 16-bit 10-2023 revision. To goto to the 16-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Smart%20DAQ/16-bit/readme.md).
+This page describes all hardware specifications for the 16-bit 10-2023 revision. To go to to the 16-bit Smart DAQ repository where the KiCad Files are, click [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Smart%20DAQ/16-bit/readme.md).
 
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   - RISC V ultra-low power co-processor
@@ -34,7 +34,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 - Power management
   - DFN-6 AUR9718/ST1S09 high efficiency step-down 3.3V 1.5A DC converter;
   - CN3065 4.2V Lipo Battery Management System
-  - USB-C connection for 5.0V 1.0A power supply from any power charger found on smartphones or tablets.
+  - USB-C connection for 5.0V 1.0A power supply from any power charger for smartphones or tablets.
   - JST SH 2 pin 1.0mm for specific power supply applications (3.3V to 5.0V 1.0A DC)    
 
 <br>
@@ -53,8 +53,8 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 <br>
 
 - Connectivity
-  - 2.4GHz WIFI
-  - Bluetooth & BLE
+  - 1x independent 2.4GHz WIFI
+  - 1x independent Bluetooth & BLE
   - USB-C serial communication
   - Serial UART connector
 
@@ -63,7 +63,7 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 - External connectivity for up to 118 sensors using I2C, 1x 16-bit ADC with onboard reference voltage analyzer with temperature compensation and automatic ADC calibration:
   -  1x channel for I2C with [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 4-pin / JST SH 1.0mm pitch
   -  1x channel for ADC with 16-bit resolution (plus oversampling & digitization) and [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 3-pin / JST SH 1.0mm pitch
-  -  onboard Ohmmeter with 16-bit resolution (plus oversampling & digitization) with manual scale selection via dip switch
+  -  onboard Ohmmeter with 16-bit resolution (plus oversampling & digitization) with programmable scale selection via firmware
  
 <br>
 
