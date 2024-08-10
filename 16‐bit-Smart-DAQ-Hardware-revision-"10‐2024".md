@@ -60,8 +60,8 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 <br>
 
 - External connectivity for up to 118 sensors using I2C, 1x 16-bit ADC with onboard reference voltage analyzer with temperature compensation and automatic ADC calibration:
-  -  1x channel for I2C with [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 4-pin / JST SH 1.0mm pitch
-  -  1x channel for ADC with 16-bit resolution (plus oversampling & digitization) and [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 3-pin / JST SH 1.0mm pitch
+  -  1x channel for I2C fully compatible with [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 4-pin / JST SH 1.0mm pitch
+  -  1x channel for ADC with 16-bit resolution (plus oversampling & digitization) fully compatible with [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 3-pin / JST SH 1.0mm pitch
   -  onboard Ohmmeter with 16-bit resolution (plus oversampling & digitization) with programmable scale selection via firmware
  
 <br>
