@@ -60,9 +60,9 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 
 <br>
 
-- External connectivity for up to 118 sensors 12 to 16bit with onboard voltage reference analyzer with temperature compensation and automatic ADC calibration:
-  -  1x I2C pin terminal connector (4 pin)
-  -  1x ADC with 16-bit resolution (plus oversampling & digitization) digital terminal connector (3 pin)
+- External connectivity for up to 118 sensors using I2C, 1x 16-bit ADC with onboard reference voltage analyzer with temperature compensation and automatic ADC calibration:
+  -  1x channel for I2C with [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 4-pin / JST SH 1.0mm pitch
+  -  1x channel for ADC with 16-bit resolution (plus oversampling & digitization) and [Sparkfun QWIIC connector](https://www.sparkfun.com/qwiic) 3-pin / JST SH 1.0mm pitch
   -  1x ADC Ohmmeter connection with 16-bit resolution (plus oversampling & digitization) with manual scale selection via dip switch
  
 <br>
@@ -72,6 +72,8 @@ This page describes all hardware specifications for the 16-bit 10-2023 revision.
 
 <br>
 
+
+ToDo ===================
 ### Channel 1 & 2
 - Connector Power: MCU IO ??
 - Voltage Reference: MCU IO ??
