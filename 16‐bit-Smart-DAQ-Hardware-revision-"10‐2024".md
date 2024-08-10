@@ -38,7 +38,7 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 
 <br>
 
-- Onboard sensors for the Unique Data Fingerprint Identification (U.D.F.ID.)
+- Onboard sensors for hashing Unique Data Fingerprint Identification (U.D.F.ID.)
   - BMP280 Atmospheric Pressure Sensor
   - ENS160 TrueVOC sensor;
   - LFSP-8 AD5683 nano DAC for 16-bit data acquisition;
