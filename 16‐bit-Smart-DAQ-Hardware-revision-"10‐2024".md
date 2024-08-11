@@ -33,6 +33,7 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 - Power management
   - DFN-6 AUR9718/ST1S09 high efficiency step-down 3.3V 1.5A DC converter;
   - CN3065 4.2V Lipo Battery Management System
+  - LFCSP-10 ADP5304 Ultralow Power Step-Down Regulator
   - USB-C connection for 5.0V 1.0A power supply from any power charger for smartphones or tablets.
   - JST SH 2 pin 1.0mm for specific power supply applications (3.3V to 5.0V 1.0A DC)    
 
