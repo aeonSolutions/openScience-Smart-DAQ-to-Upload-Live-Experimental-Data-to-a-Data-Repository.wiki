@@ -3,7 +3,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 10-08-2024
+Last update: 11-08-2024
 </p>
 
 <p align="center">
@@ -16,12 +16,12 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 - QFN 56 Dual Xtensa LX7 Core Processors running up to 240MHz
   - RISC V ultra-low power co-processor
   - 512Kb RAM
-  - 16MB PSRAM
+  - 16MB WSON-8 SPI PSRAM
 
 <br>
 
 - Onboard Storage:
-  - 16Mb SOIC 8 NOR SPI Flash Memory (max 1Gb);
+  - 16Mb WSON-8 NOR SPI Flash Memory (max 1 Gbit)
 
 <br>
 
