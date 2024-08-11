@@ -30,6 +30,11 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
 
 <br>
 
+- Time and Date Management
+  - RV-1805-C3 Extreme Low Power Real Time Clock / Calendar Module
+
+<br>
+
 - Power management
   - DFN-6 AUR9718/ST1S09 high efficiency step-down 3.3V 1.5A DC converter;
   - CN3065 4.2V Lipo Battery Management System
