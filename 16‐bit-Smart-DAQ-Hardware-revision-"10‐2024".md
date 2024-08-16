@@ -54,7 +54,7 @@ This page describes all hardware specifications for the 16-bit 10-2024 revision.
   - TEMT6000 Luminosity Sensor;
   - SOT 23-3 reference voltage sensor;
   - Hard reset of all onboard sensors and also all external sensors connected
-  - MSOP-10 ADS1115 - Electromagnetic Activity & monitoring of the surrounding environment during an experiment ( V/m and Joules )
+  - MSOP-10 ADS1115 Electromagnetic Activity & monitoring of the surrounding environment during an experiment ( V/m and Joules )
 
 <br>
 
