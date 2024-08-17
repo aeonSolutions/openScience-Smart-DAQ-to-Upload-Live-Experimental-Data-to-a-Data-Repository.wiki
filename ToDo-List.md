@@ -14,7 +14,7 @@ This hw revision, now being planned, is expected to be ready for fabrication and
 <br>
 
 **Smart DAQ Firmware:**
-  - Integrate ORCID API with the SDAD firmware, for authentication of a sci. researcher before a test experiment about to start 
+  - Integrate [ORCID API](https://info.orcid.org/documentation/features/public-api/) with the SDAD firmware, for authentication of a sci. researcher before a test experiment about to start 
   - Remote real-time visualization of the task logs a S.D.A.D. is outputting
      - upload the logs to a data repository in a SQLite format
      - View S.D.A.D. logs in a LIVE stream
