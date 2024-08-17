@@ -23,6 +23,8 @@ Last update: 10-08-2024 <br>
 <sup> <a href="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Development-Status-&-Update-History"> Development Status & Update History </a> </sup>
 </p>
 
+<div align="justify">
+
 ## 🔸 Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository
 **current project Total: > 8100 work.h** <br>
 🆕 There's a new Discord Server for all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
@@ -57,7 +59,7 @@ In short, the open hardware electronics being prototyped and the open firmware c
 - scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
 - businesses and institutions to use collected data in cases of legal dispute and court of law;
 
-The hardware electronics being prototyped on this project has the **main objective to research safer smart hardware electronics**, with the ability to self-identify to other nearby devices and also when a human is querying the surrounding environment for IoE devices nearby. The main objective focuses on the requirement for microcontrollers to have part of the IC a minimum number of sensors, to allow automatic self-identification when queried to do so, and at the same time, to allow validation of sensor data and exchange with other devices in more trustworthy type of way. When a built-in sensor into the microcontroller IC starts to malfunction, and self-identification is no longer possible, it will automatically disable the malfunctioning hardware electronics where is installed.
+The hardware electronics being prototyped on this project have the **main objective to research safer smart hardware electronics**, with the ability to self-identify to other nearby devices and also when a human is querying the surrounding environment for IoE devices nearby. The main objective focuses on the requirement for microcontrollers to have part of the IC a minimum number of sensors, to allow automatic self-identification when queried to do so, and at the same time, to allow validation of sensor data and exchange with other devices in more trustworthy type of way. When a built-in sensor into the microcontroller IC starts to malfunction, and self-identification is no longer possible, it will automatically disable the malfunctioning hardware electronics where is installed. In regard to regulations and legality, the minimum hardware specifications of the smart data acquisition devices prototyped "*ensure that cybersecurity elements of research US security programs meet the objectives*" as defined in the [NSPM-33 guidelines for scientific research](https://www.whitehouse.gov/wp-content/uploads/2022/01/010422-NSPM-33-Implementation-Guidance.pdf). 
 
 <br>
 
@@ -102,7 +104,7 @@ Research Laboratories currently scheduled to use these open software and open ha
 - ⌛ [Civil Engineering Department of Beira Interior University](https://www.ubi.pt/entidade/Departamento_de_Engenharia_Civil_e_Arquitectura), Portugal;
 
 Want to join this open science project and start using these technologies? <br> Send an email to mtpsilva@gmail.com or a WhatsApp message to +32 471 632 520. 
-Please include in your message the link to your LinkedIn profile. Thank you.
+Please include the link to your LinkedIn profile in your message. Thank you.
 
 <br>
 
@@ -141,4 +143,6 @@ The new icon means the link next to it was recently updated with new contents
 
 💬  **Comments on the Discussion page** <br>
 The comments icon means there are useful and even new comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) important for what you are seeing or reading.
+
+</div>
 
