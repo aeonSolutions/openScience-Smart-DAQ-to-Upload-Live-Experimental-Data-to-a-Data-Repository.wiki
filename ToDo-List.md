@@ -14,7 +14,7 @@ This hw revision, now being planned, is expected to be ready for fabrication and
 
 <br>
 
-### Smart DAQ Firmware
+### Smart DAQ Firmware  <sup> status: paused </sup>
   - Integrate [ORCID API](https://info.orcid.org/documentation/features/public-api/) with the SDAD firmware, for authentication of a sci. researcher before a test experiment starts 
   - Remote real-time visualization of the task logs a S.D.A.D. is outputting
      - upload the logs to a data repository in a SQLite format
@@ -51,7 +51,12 @@ This hw revision, now being planned, is expected to be ready for fabrication and
 - [issue 9687: Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 - [issue 8956: DAQ smart devices: API to automate publishing of live data collected on my research experiments ](https://github.com/IQSS/dataverse/issues/8956)
 
-<br>
+### Android App  <sup> status: paused </sup>
+The Mobile App programmed for setup & managing the Smart DAQ devices (SDAD) can be found on [this repository](https://github.com/aeonSolutions/aeonlabs-Android-Mobile-App-for-managing-LDAD-Smart-DAQ-devices).
+
+The SDAD uses RFID NFC technology for fast identification and connection to nearby authorized devices, such as smartphones, tablets, or any other that uses Bluetooth BLE or WiFi technologies. Custom software applications are being developed for handling and managing collected data from devices compatible with SDAD in accordance with the latest guidelines on Open Data available at the European Commission website and also following the latest guidelines available on open-source development and maintenance (see snapshot below of the Android App under development).
+
+#
 
 **[4D Science Project - beyond static research communications](https://github.com/aeonSolutions/Aeonlabs-4D-Science-Project---beyond-static-research-communications/tree/main)**
 
