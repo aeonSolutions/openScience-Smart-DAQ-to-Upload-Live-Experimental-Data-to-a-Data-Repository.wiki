@@ -5,6 +5,12 @@
 Last update: 17-08-2024
 </p>
 
+<br>
+
+The most recent hardware revision has a built-in USB-C port, and this means it is not necessary for a USB to UART adapter. One still needs to install the device drivers first! 
+
+
+#### Hardware revisions below 03-2024
 To do firmware download, a USB to UART TTL device. There's a purposely designed firmware burner on [this repository](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL). This device is able to do firmware download on any MCUs running at 3.0V or 5.0V.
 Features voltage selection: 3.0V 250mA/500mA or 5.0V 500mA and automatic reset and automatic boot. It can fit an enclosure with dimensions of 35x35x4 mm. Other devices are available and are compatible with the Smart DAQ.
 
