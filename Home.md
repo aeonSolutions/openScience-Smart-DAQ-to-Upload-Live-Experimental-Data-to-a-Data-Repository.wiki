@@ -61,7 +61,7 @@ In short, the open hardware electronics being prototyped and the open firmware c
 
 The hardware electronics being prototyped on this project have the **main objective to research safer smart hardware electronics**, with the ability to self-identify to other nearby devices and also when a human is querying the surrounding environment for IoE devices nearby. The main objective focuses on the requirement for microcontrollers to have part of the IC a minimum number of sensors, to allow automatic self-identification when queried to do so, and at the same time, to allow validation of sensor data and exchange with other devices in more trustworthy type of way. When a built-in sensor into the microcontroller IC starts to malfunction, and self-identification is no longer possible, it will automatically disable the malfunctioning hardware electronics where it is installed. 
 
-Regarding regulations and legality in science, the minimum hardware specifications of the smart data acquisition devices prototyped "*ensure that cybersecurity elements of research US security programs meet the objectives*" as defined in the [NSPM-33 guidelines for scientific research](https://www.whitehouse.gov/wp-content/uploads/2022/01/010422-NSPM-33-Implementation-Guidance.pdf), page 20, by requiring the *researcher ID* of the person responsible to oversight before and starting an experiment, and during collection of sensor data values from samples\specimens on each data record creation appended with a "*[Unique Data Fingerprint Identification](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)*" token string.  
+Regarding regulations and legality in science, the minimum hardware specifications of the smart data acquisition devices prototyped "*ensure that cybersecurity elements of research US security programs meet the objectives*" as defined in the [NSPM-33 guidelines for scientific research](https://www.whitehouse.gov/wp-content/uploads/2022/01/010422-NSPM-33-Implementation-Guidance.pdf), page 20, by requiring the *researcher ID* of the person responsible to oversight before and starting an experiment, for instance ORCID, and during the collection of sensor data values from samples\specimens on each data record creation appended with a "*[Unique Data Fingerprint Identification](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Experimental-Data-Authenticity-and-Trustworthiness)*" token string.  
 
 <br>
 
@@ -111,6 +111,8 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 <br>
 
 ### Related Literature
+[1] [Case Study: Stanford University Integrates ORCID into a Centralized Identity Management System](https://info.orcid.org/case-study-stanford-university-integrates-orcid-into-a-centralized-identity-management-system/)
+
 - [Wireless sensor networks for temperature and humidity monitoring within concrete structures](https://doi.org/10.1016/j.conbuildmat.2012.11.087)
 - [Temperature and moisture monitoring in concrete structures using embedded nanotechnology/microelectromechanical systems (MEMS) sensors](https://doi.org/10.1016/j.conbuildmat.2006.05.047)
 - [How accurate is an Arduino Ohmmeter?](https://arxiv.org/abs/1901.03811)
