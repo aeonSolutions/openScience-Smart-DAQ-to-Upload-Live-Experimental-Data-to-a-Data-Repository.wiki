@@ -1,22 +1,22 @@
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 15-11-2023
+Last update: 17-08-2024
 </p>
 
-To do firmware download is required a USB to UART TTL device. There's a purposely designed firmware burner on [this repository](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL). This device is able to do firmware download on any MCUs running at 3.0V or 5.0V.
-Features voltage selection : 3.0V 250mA/500mA or 5.0V 500mA and automatic reset and automatic boot. It can fit an enclosure with dimensions of 35x35x4 mm. Other devices are available and are compatible with the Smart DAQ.
+To do firmware download, a USB to UART TTL device. There's a purposely designed firmware burner on [this repository](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL). This device is able to do firmware download on any MCUs running at 3.0V or 5.0V.
+Features voltage selection: 3.0V 250mA/500mA or 5.0V 500mA and automatic reset and automatic boot. It can fit an enclosure with dimensions of 35x35x4 mm. Other devices are available and are compatible with the Smart DAQ.
 
 - [CP2102 Programmer ](https://s.click.aliexpress.com/e/_Dname6B)
 - [CH340x Programmer](https://s.click.aliexpress.com/e/_DCwUzgB)
 
-if the reader opts for any of the ones above (or other), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. This clip has dimensions of a SOIC 8.  One can buy one on AliExpress (below) or elsewhere:
+if the reader opts for any of the ones above (or another), make sure the programmer has RTS and DTS lines. Another requirement is the Firmware connector clip. This clip has the dimensions of a SOIC 8.  One can buy one on AliExpress (below) or elsewhere:
  
 - [Programmer Testing Clip](https://s.click.aliexpress.com/e/_DkctWzV)
 
 <br>
 
 ## How to connect
-This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB where is available a 8 PIN: 4 on the top and 4 on the bottom of the PCB. A silkscreen marking indicates the 3V3 Pin. See clamp pinout below.  
+This firmware programmer connects via USB-A to any USB port available on a computer. The connector clip is to be connected to the smart DAQ PCB where is available a 8 PIN: 4 on the top and 4 on the bottom of the PCB. A silkscreen marking indicates the 3V3 Pin. See the clamp pinout below.  
 
 ### ICSP UART Clamp pinout
 
@@ -35,7 +35,7 @@ RST &emsp; DTR &emsp;  - &emsp; 3V3 &emsp; Bottom
 <br>
 
 ## Firmware Programmer Serial Drivers
-In order for the firmware programmer to be detected on Windows is required installation of the corresponding chip IC driver. For chip ICs based on the CH340x has been tested on:
+In order for the firmware programmer to be detected on Windows, installation of the corresponding chip IC driver. For chip ICs based on the CH340x has been tested on:
 
 - Windows 7/10
 - Mac OSX
@@ -55,7 +55,7 @@ These operating systems have the CDC drivers pre-installed, which means you shou
 - [Mac (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_MAC.ZIP) : Driver v1.5 (2018-07-04)
 - [Linux (ZIP)](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER_LINUX.ZIP) : Driver v1.5 (2018-03-18)
 
-The CH340 is made by WCH. You can find the latest version of their drivers in their [English translated website](http://www.wch-ic.com/downloads/CH341SER_ZIP.html).
+The CH340 is made by WCH. You can find the latest version of their drivers on their [English-translated website](http://www.wch-ic.com/downloads/CH341SER_ZIP.html).
 
 <br>
  
@@ -66,7 +66,7 @@ The firmware code available can be opened on the following software studios
 - Visual Code
 - Platform IO
  
-There are a plethora of tutorials on Google on how to do firmware download for each of the studios above. 
+There are a plethora of tutorials on Google on how to do firmware downloads for each of the studios above. 
 
 <br>
  
@@ -74,16 +74,24 @@ There are a plethora of tutorials on Google on how to do firmware download for e
 
 <br>
 
-## Q&A WhatsApp Group
-If you have any Questions join the WhatsApp Group for a quicker response
-[LDAD Lab & Prototyping](https://chat.whatsapp.com/FkNC7u83kuy2QRA5sqjBVg)
+## Q&A Free Discord Server
+If you have any questions join the free Discord Server for a quicker response
 
+<div align="center">
 
-There are useful answers on stack Exchange about this topic I recommend reading. One is [ESP-WROOM-32 layout USB-UART](https://electronics.stackexchange.com/questions/429812/esp-wroom-32-layout-usb-uart/601827#601827) and [ESP32 with FTDI programmer](https://electronics.stackexchange.com/questions/448187/esp32-with-ftdi-programmer/601761#601761)
+[![](https://dcbadge.vercel.app/api/server/hw3j3RwfJf) ](https://discord.gg/hw3j3RwfJf)
+
+</div>
+
+There are useful answers on Stack Exchange about this topic I recommend reading. One is [ESP-WROOM-32 layout USB-UART](https://electronics.stackexchange.com/questions/429812/esp-wroom-32-layout-usb-uart/601827#601827) and [ESP32 with FTDI programmer](https://electronics.stackexchange.com/questions/448187/esp32-with-ftdi-programmer/601761#601761)
 
 <br>
 
 ## Fully assembled ready to use Smart DAQ device
 Alternatively, and if you do not want to build a PCB by yourself, you can buy here:
 
-[![](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/tindie_sell.png)](https://www.tindie.com/stores/aeonlabs/)
+<div align="center">
+
+[![](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/tindie_sell.png)](https://www.tindie.com/stores/aeonlabs/)
+
+</div>
