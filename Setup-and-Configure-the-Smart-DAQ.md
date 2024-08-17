@@ -2,7 +2,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 15-11-2023
+Last update: 17-08-2024
 </p>
 
 ### Setup and Configure the Smart DAQ
@@ -14,6 +14,7 @@ Last update: 15-11-2023
   - [Do Firmware Download for the First Time](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Download-Firmware-Code-for-the-First-Time)
   - Do Over the Air (OTA) Firmware Update
   - [1Gbit NAND Flash C++ Library](https://github.com/squaresausage/WinbondW25N) 
+  - [ORCID REST API](https://info.orcid.org/documentation/features/public-api/)
 
 <br>
 
