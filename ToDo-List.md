@@ -1,10 +1,10 @@
 **Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Open Scientific Research](https://github.com/aeonSolutions/Open-Scientific-Research)  >>  [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository) >> [Wiki](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>   ToDo List
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 08-08-2024
+Last update: 17-08-2024
 </p>
 
-**Next revision for the Hardeare Electronics** <br>
+**Next revision for the Hardware Electronics** <br>
 The next revision planned for the hardware electronics of the SDAD will be a complete redesign of the component's placement on the PCB with the purpose of improving, immensely, power consumption during operation. With that purpose will be added additional circuitry and components that will allow extreme low power consumption of around 320 nano Ampere when waiting between data measurements.  This hardware upgrade will enable a scientific experiment to run non-stop on battery power for up to one year. 
 
 Other important hardware updates:
@@ -14,7 +14,7 @@ This hw revision, now being planned, is expected to be ready for fabrication and
 <br>
 
 **Smart DAQ Firmware:**
-  - Integrate [ORCID API](https://info.orcid.org/documentation/features/public-api/) with the SDAD firmware, for authentication of a sci. researcher before a test experiment about to start 
+  - Integrate [ORCID API](https://info.orcid.org/documentation/features/public-api/) with the SDAD firmware, for authentication of a sci. researcher before a test experiment starts 
   - Remote real-time visualization of the task logs a S.D.A.D. is outputting
      - upload the logs to a data repository in a SQLite format
      - View S.D.A.D. logs in a LIVE stream
@@ -62,6 +62,6 @@ The main idea for this project is to develop a work environment using Unreal Eng
 
 
 **Experimental Data Media Manager**
-- Multi environment experimental files media manager coded in QT6 (Android, Windows, Linux,...) able to upload an Edit metadata of photos and video files to a dataverse repository.
+- Multi environment experimental files media manager coded in QT6 (Android, Windows, Linux,...) able to upload and Edit metadata of photos and video files to a dataverse repository.
 
 <br>
