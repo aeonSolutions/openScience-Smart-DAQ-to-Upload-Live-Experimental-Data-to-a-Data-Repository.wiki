@@ -1,4 +1,4 @@
-<sup> [Main Page](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)   >>  Validation of Experimental Data Origins
+<sup> **Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Open Scientific Research](https://github.com/aeonSolutions/Open-Scientific-Research)  >>  [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository) >> [Wiki](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>   Validation of Experimental Data Origins
 </sup>
 ## Miguel Tomás<sup>1*</sup>, Kiera Tabatha<sup>2</sup>
 <sup>1,2</sup> ~~Department of Computer Sciences, Blekinge Tekniska Högskola, 371 79 Karlskrona~~
