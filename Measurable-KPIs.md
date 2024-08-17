@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>   Measurable KPIs
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Open Scientific Research](https://github.com/aeonSolutions/Open-Scientific-Research)  >>  [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository) >> [Wiki](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  >>  Measurable KPIs
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
@@ -8,7 +8,7 @@ Last update: 17-07-2024 <br>
 
 <div align="justify">
 
-Logging of  KPI statistical data began on October 9, 2022. and is provided by the GitHub platform itself. For more easy and simpler access, the KPIs are available at the top of the readme.md page of this project's repository, link below:
+Logging of  KPI statistical data began on October 9, 2022. and is provided by the GitHub platform itself. For easier and simpler access, the KPIs are available at the top of the readme.md page of this project's repository, link below:
 https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki
 
 Current KPI statistics, 15-07-2024, account:
