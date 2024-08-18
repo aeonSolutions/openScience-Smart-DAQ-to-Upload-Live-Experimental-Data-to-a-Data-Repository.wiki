@@ -55,14 +55,14 @@ The overall objective for this open project is to provide open hardware electron
 This project also highlights the importance and requirement for open hardware electronics to have minimum hardware specifications to allow advertising and identification by unknown third-party individuals and authorities, in real time and during the operation of a device. This minimum hardware specification for microcontrollers is one that will enforce improved safety and security of hardware electronics in society in everyday usage, in particular smart and intelligent devices capable of interacting with the environment and/or capable of interacting with machinery. An example easier to understand this need, and safety requirement, is autonomous vehicles.  
 
 In short, the open hardware electronics being prototyped and the open firmware code being programmed by this project allow...
-- a scientific researcher to remotely audit experimental data records directly from an Excel workbook using Execel's Power Query functionality;
+- a scientific researcher to remotely audit experimental data records directly from an Excel workbook using Excel's Power Query functionality;
 - third-party sci. researchers and teams to remotely audit experimental data records directly from an Excel workbook using Execel's Power Query functionality;
 - Editors for sci. Journals to follow an ongoing project while at the same time audit, remotely, experimental data records produced;
 
-the major advantages of sci. researchers using this smart DAQ on their experimental campaigns are:
+The major advantages of sci. researchers using this smart DAQ on their experimental campaigns are:
 - publish in higher-ranked scientific journals;
-- scientific researchers from outside academia and sci. research enterprise or business to publish in high-ranked scientific journals;
-- businesses and institutions can use collected data in cases of legal dispute and court of law;
+- scientific researchers from outside academia and sci. research made by enterprise businesses to publish in high-ranked scientific journals;
+- Enable businesses and institutions to use collected data in cases of legal dispute and court of law;
 
 The hardware electronics being prototyped on this project have the **main objective to research safer smart hardware electronics**, with the ability to self-identify to other nearby devices and also when a human is querying the surrounding environment for IoE devices nearby. The main objective focuses on the requirement for microcontrollers to have part of the IC a minimum number of sensors, to allow automatic self-identification when queried to do so, and at the same time, to allow validation of sensor data and exchange with other devices in more trustworthy type of way. When a built-in sensor into the microcontroller IC starts to malfunction, and self-identification is no longer possible, it will automatically disable the malfunctioning hardware electronics where it is installed. 
 
