@@ -123,6 +123,7 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 <br> [4] [Integrity at the Heart of Healthy and Effective Research Cultures](https://www.scienceeurope.org/media/b0qlo5ms/202407_statement_research_integrity.pdf)
 <br> [5] [Practical Guide to Supporting Diversity in Research Environments](https://www.scienceeurope.org/media/zqai44sd/202402_practical_guide_to_diversity.pdf)
 <br> [6] [Australian Code for the Responsible Conduct of Research](https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018)
+<br> [7] [Guidelines and codes of conduct in Japan](https://www.jst.go.jp/kousei_p/en/guidelines.html)
 
 <br>
 
@@ -132,6 +133,7 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 - [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
 - [Open Science Projects Worth Mention](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Projects-Worth-Mention)
 - [https://www.scienceeurope.org/](https://www.scienceeurope.org/)
+- [Japan Science and Technology Agency - research Integrity Portal](https://www.jst.go.jp/kousei_p/en/guidelines.html)
 
 <br>
 
