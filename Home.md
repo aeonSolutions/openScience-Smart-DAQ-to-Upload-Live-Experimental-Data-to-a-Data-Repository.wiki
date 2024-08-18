@@ -120,12 +120,15 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 <br> [1] [Case Study: Stanford University Integrates ORCID into a Centralized Identity Management System](https://info.orcid.org/case-study-stanford-university-integrates-orcid-into-a-centralized-identity-management-system/)
 <br> [2] [NSPM-33 guidelines for scientific research](https://www.whitehouse.gov/wp-content/uploads/2022/01/010422-NSPM-33-Implementation-Guidance.pdf)
 <br> [3] [The European Code of Conduct for Research Integrity](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/european-code-of-conduct-for-research-integrity_horizon_en.pdf)
+<br> [4] [Integrity at the Heart of Healthy and Effective Research Cultures](https://www.scienceeurope.org/media/b0qlo5ms/202407_statement_research_integrity.pdf)
+<br> [5] [Practical Guide to Supporting Diversity in Research Environments](https://www.scienceeurope.org/media/zqai44sd/202402_practical_guide_to_diversity.pdf)
 
 - [Wireless sensor networks for temperature and humidity monitoring within concrete structures](https://doi.org/10.1016/j.conbuildmat.2012.11.087)
 - [Temperature and moisture monitoring in concrete structures using embedded nanotechnology/microelectromechanical systems (MEMS) sensors](https://doi.org/10.1016/j.conbuildmat.2006.05.047)
 - [How accurate is an Arduino Ohmmeter?](https://arxiv.org/abs/1901.03811)
 - [Estimating Soil Moisture and Electrical Conductivity Using Wi-Fi](https://www.microsoft.com/en-us/research/uploads/prod/2018/10/SMURF_TR-1.pdf)
 - [A Review of Advances in Dielectric and Electrical Conductivity Measurement in Soils Using Time Domain Reflectometry](https://www.semanticscholar.org/paper/A-Review-of-Advances-in-Dielectric-and-Electrical-Robinson-Jones/b444e98a95abdc5287f5c7ecca8d9113560d860b)
+
 
 <br>
 
@@ -134,6 +137,7 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 - [Data Repositories](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Data-Repositories)
 - [Open Science Networks](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Networks)
 - [Open Science Projects Worth Mention](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Projects-Worth-Mention)
+- [https://www.scienceeurope.org/](https://www.scienceeurope.org/)
 
 <br>
 
