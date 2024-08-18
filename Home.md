@@ -122,6 +122,7 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 <br> [3] [The European Code of Conduct for Research Integrity](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/european-code-of-conduct-for-research-integrity_horizon_en.pdf)
 <br> [4] [Integrity at the Heart of Healthy and Effective Research Cultures](https://www.scienceeurope.org/media/b0qlo5ms/202407_statement_research_integrity.pdf)
 <br> [5] [Practical Guide to Supporting Diversity in Research Environments](https://www.scienceeurope.org/media/zqai44sd/202402_practical_guide_to_diversity.pdf)
+<br> [6] [Australian Code for the Responsible Conduct of Research](https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018)
 
 <br>
 
