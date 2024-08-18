@@ -72,7 +72,7 @@ Regarding regulations and legality in science, the minimum hardware specificatio
 <br>
 
 ## 🔸Index of Contents
-- [brief history of how an idea of a smart device turned into an Open Science Project](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/A-brief-history-of-how-an-idea-of-a-smart-device-turned-into-an-Open-Science-Project)
+- [Brief history of how an idea of a smart device turned into an Open Science Project](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/A-brief-history-of-how-an-idea-of-a-smart-device-turned-into-an-Open-Science-Project)
 - [Proof of Concept](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Proof-of-Concept)
 
 ### Investment Plan
