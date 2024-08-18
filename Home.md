@@ -134,6 +134,7 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 - [Open Science Projects Worth Mention](https://github.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/wiki/Open-Science-Projects-Worth-Mention)
 - [https://www.scienceeurope.org/](https://www.scienceeurope.org/)
 - [Japan Science and Technology Agency - research Integrity Portal](https://www.jst.go.jp/kousei_p/en/guidelines.html)
+- [Chinese Academy of Sciences](https://english.cas.cn/research/rec/)
 
 <br>
 
