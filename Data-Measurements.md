@@ -42,4 +42,12 @@ Last update: 13-04-2024
      - Blockchain-like data storage and exchange of experimental data collected
 
 <br>
+
+### Useful links
+- [Wireless sensor networks for temperature and humidity monitoring within concrete structures](https://doi.org/10.1016/j.conbuildmat.2012.11.087)
+- [Temperature and moisture monitoring in concrete structures using embedded nanotechnology/microelectromechanical systems (MEMS) sensors](https://doi.org/10.1016/j.conbuildmat.2006.05.047)
+- [How accurate is an Arduino Ohmmeter?](https://arxiv.org/abs/1901.03811)
+- [Estimating Soil Moisture and Electrical Conductivity Using Wi-Fi](https://www.microsoft.com/en-us/research/uploads/prod/2018/10/SMURF_TR-1.pdf)
+- [A Review of Advances in Dielectric and Electrical Conductivity Measurement in Soils Using Time Domain Reflectometry](https://www.semanticscholar.org/paper/A-Review-of-Advances-in-Dielectric-and-Electrical-Robinson-Jones/b444e98a95abdc5287f5c7ecca8d9113560d860b)
+
 <br>
