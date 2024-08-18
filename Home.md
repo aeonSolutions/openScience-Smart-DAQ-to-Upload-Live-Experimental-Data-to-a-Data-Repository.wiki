@@ -116,8 +116,8 @@ Please include the link to your LinkedIn profile in your message. Thank you.
 
 <br>
 
-### Related Literature
-<br> [1] [Case Study: Stanford University Integrates ORCID into a Centralized Identity Management System](https://info.orcid.org/case-study-stanford-university-integrates-orcid-into-a-centralized-identity-management-system/)
+### References & Related Literature
+[1] [Case Study: Stanford University Integrates ORCID into a Centralized Identity Management System](https://info.orcid.org/case-study-stanford-university-integrates-orcid-into-a-centralized-identity-management-system/)
 <br> [2] [NSPM-33 guidelines for scientific research](https://www.whitehouse.gov/wp-content/uploads/2022/01/010422-NSPM-33-Implementation-Guidance.pdf)
 <br> [3] [The European Code of Conduct for Research Integrity](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/european-code-of-conduct-for-research-integrity_horizon_en.pdf)
 <br> [4] [Integrity at the Heart of Healthy and Effective Research Cultures](https://www.scienceeurope.org/media/b0qlo5ms/202407_statement_research_integrity.pdf)
