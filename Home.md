@@ -57,7 +57,7 @@ This project also highlights the importance and requirement for open hardware el
 In short, the open hardware electronics being prototyped and the open firmware code being programmed by this project allow...
 - a scientific researcher to remotely audit experimental data records directly from an Excel workbook using Execel's Power Query functionality;
 - third-party sci. researchers and teams to remotely audit experimental data records directly from an Excel workbook using Execel's Power Query functionality;
-- Editors for sci. Journals to follow an ongoing project while at the same time audits, remotely, and experimental data records produced;
+- Editors for sci. Journals to follow an ongoing project while at the same time audit, remotely, experimental data records produced;
 
 the major advantages of sci. researchers using this smart DAQ on their experimental campaigns are:
 - publish in higher-ranked scientific journals;
