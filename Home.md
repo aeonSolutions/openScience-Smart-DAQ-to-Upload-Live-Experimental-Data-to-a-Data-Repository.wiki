@@ -45,7 +45,7 @@ If you like this open science project, consider contributing by [raising an issu
 <br> 
 
 ## 🔸The problem
-Current scientific methods use traditional dataloggers (DAQ) to collect and measure experimental data. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worse, forgery of experimental data. To this date, no dataloggers can automate experimental data acquisition in a scientific experiment, making it less transparent and less trustworthy. 
+Current scientific methods use traditional dataloggers (DAQ) to collect and measure experimental data. This means collected data many times is stored in a paper format, and most of the time in a conventional CSV Excel data file. This is prone to errors and even worse, forgery of experimental data. To this date, no *dataloggers* can automate experimental data acquisition in a scientific experiment in such a way that is possible to do remote validation of its origins, making it less transparent and less trustworthy. 
 
 <br>
 
