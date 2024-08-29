@@ -106,6 +106,12 @@ Regarding regulations and legality in science, the minimum hardware specificatio
 
 <br>
 
+### Automation of Scientific Research
+One of the grand challenges of artificial intelligence is developing agents capable of conducting scientific research and discovering new knowledge. While frontier models have already been used to aid human scientists, e.g. for brainstorming ideas or writing code, they still require extensive manual supervision or are heavily constrained to a specific task.
+- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://github.com/SakanaAI/AI-Scientist)
+
+<br>
+
 ### Research Laboratories using the S.D.A.D.  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
 Research Laboratories currently scheduled to use these open software and open hardware technologies:
 - ⌛ [Civil Engineering Department of Federal University of Santa Maria](https://www.ufsm.br/cursos/graduacao/santa-maria/engenharia-civil), Brazil;
