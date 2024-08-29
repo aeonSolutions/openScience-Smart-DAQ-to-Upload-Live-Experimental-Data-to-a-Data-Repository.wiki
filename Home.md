@@ -107,8 +107,8 @@ Regarding regulations and legality in science, the minimum hardware specificatio
 <br>
 
 ### Automation of Scientific Research
-One of the grand challenges of artificial intelligence is developing agents capable of conducting scientific research and discovering new knowledge. While frontier models have already been used to aid human scientists, e.g. for brainstorming ideas or writing code, they still require extensive manual supervision or are heavily constrained to a specific task. When S.D.A.D. DAQ devices are connected with AI-Scientist type of algorithms will allow further automation with automated inclusion of experimental data into the document being written by AI. In short, it will be possible to automate the analysis and discussion of experimental results, and in the end, a scientific researcher will only need to perform document revision before submitting to a journal.
-- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://github.com/SakanaAI/AI-Scientist)
+One of the grand challenges of artificial intelligence is developing agents capable of conducting scientific research and discovering new knowledge. While frontier models have already been used to aid human scientists, e.g. for brainstorming ideas or writing code, they still require extensive manual supervision or are heavily constrained to a specific task[1]. When S.D.A.D. DAQ devices are connected with AI-Scientist type of algorithms will allow further automation with automated inclusion of experimental data into the document being written by AI. In short, it will be possible to automate the analysis and discussion of experimental results, and in the end, a scientific researcher will only need to perform document revision before submitting to a journal.
+- [1][The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://github.com/SakanaAI/AI-Scientist)
 
 <br>
 
