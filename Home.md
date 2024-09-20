@@ -103,7 +103,7 @@ Regarding regulations and legality in science, the minimum hardware specificatio
 ### Work-in-progress Writing of Future Publications
  - [Real-time validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)
 - [Research and prototype Hardware Electronics with Built‐in Unique Data Fingerprint Identification for Safer Internet of Everything Solutions](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Research-and-prototype-Hardware-Electronics-with-Built‐in-Unique-Data-Fingerprint-Identification-for-Safer-Internet-of-Everything-Solutions)
-
+- [Open & Trustworthy Publishing: Open Data Acquisition Devices Able to Deliver Unique Experimental Data to a Scientific Journal in real-time]()
 <br>
 
 ### Automation of Scientific Research
