@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
 <img src="https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/blob/main/media/sdad_banner.jpg" width="100%">
 </p>
 
@@ -11,7 +11,9 @@
 [![GitHub stars](https://img.shields.io/github/stars/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/stargazers/)
 [![GitHub watchers](https://img.shields.io/github/watchers/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo.svg?style=social&label=Watch&maxAge=2592000)](https://GitHub.com/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo/watchers/)
 [![GitHub followers](https://img.shields.io/github/followers/aeonSolutions.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/aeonSolutions?tab=followers) 
-</p>
+
+<a href="https://info.flagcounter.com/7wrm"><img src="https://s11.flagcounter.com/count/7wrm/bg_FFFFFF/txt_000000/border_FFFFFF/columns_8/maxflags_16/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
+</div>
 
 <br>
 
